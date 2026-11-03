@@ -19,11 +19,11 @@
 - 의존성: 정확한 버전, `npm ci`, `.npmrc`의 `ignore-scripts=true`, 새 버전은 7일 묵힌 뒤(`scripts/check-release-age.mjs`)
 - `use cache`, `next/image` 최적화, Server Actions는 쓰지 않음 (2026-10 Next.js 취약점)
 - CSP nonce: `src/proxy.ts`. 레이아웃이 `headers()`를 읽어 페이지를 요청마다 그려야 Next.js 스크립트에 nonce가 붙음
-- 색은 CSS 변수만, 라이트/다크 둘 다 정의. 접근성: 터치 영역 44px, 최소 글자 12px, `prefers-reduced-motion` 존중
+- 색은 CSS 변수 사용. 사용자가 지정한 검정 배경을 기본으로 유지. 접근성: 터치 영역 44px, 최소 글자 12px, `prefers-reduced-motion` 존중
 - 커밋 메시지·PR에 AI 작성 표시를 넣지 않음
 
 ## 단계
 1. 수집기 ✅ (2026-11-03): 출처 6곳, 규칙 기반 종류 분류, 데이터 검사, 매일 07:00 KST 자동 커밋
-2. 화면: 한 문장 요약 + 회사별 레인 타임라인(최근 14일) + 카드 목록, 출처별 상태 표시
+2. 화면(B안): 자동 이동 주요 소식 → 최근 7일 업데이트 목록(8개씩) → 기업별 14일 흐름 → 접힌 집계. 상세는 목록 안에서 펼침. 수집 예외만 우측 하단 알림.
 3. 한국어 한 줄 요약: Claude API(Haiku) — 저장소 비밀값 `ANTHROPIC_API_KEY`가 필요 (주인이 등록)
 4. 3D 주간 리캡(조건부): 중급 휴대폰 실측 초당 50프레임 미만이면 하지 않음. 회사 로고 사용 금지(상표)
