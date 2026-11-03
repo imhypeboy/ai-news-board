@@ -1,0 +1,54 @@
+# 매일 07:00 KST: 공식 출처 6곳 → 검사 → public/data/news.json · sources.json 커밋
+# - 같은 작업 안에서 데이터 검사(npm test)와 빌드를 통과해야 커밋해요.
+# - 데이터 파일 말고 다른 파일이 바뀌면 커밋하지 않고 실패해요.
+# - main에 푸시되면 Vercel이 배포해요. (GITHUB_TOKEN 푸시는 다른 워크플로를 깨우지 않아 검사는 여기서 대신 돌려요)
+name: Collect daily
+
+on:
+  schedule:
+    - cron: '0 22 * * *' # 22:00 UTC = 07:00 KST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: collect-daily
+  cancel-in-progress: false
+
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Collect
+        run: npm run collect
+      - name: Validate
+        run: |
+          npm test
+          npm run build
+      - name: Commit data only
+        run: |
+          changed=$(git status --porcelain | awk '{print $2}')
+          if [ -z "$changed" ]; then echo "변경 없음"; exit 0; fi
+          unexpected=$(echo "$changed" | grep -vE '^public/data/(news|sources)\.json$' || true)
+          if [ -n "$unexpected" ]; then
+            echo "::error::데이터 파일 외 변경이 있어 커밋하지 않아요: $unexpected"
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/news.json public/data/sources.json
+          git commit -m "data: AI 공식 발표 $(TZ=Asia/Seoul date +%F)"
+          git push

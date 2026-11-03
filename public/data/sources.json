@@ -1,0 +1,44 @@
+{
+ "openai-news": {
+  "ok": true,
+  "count": 1166,
+  "lastSuccess": "2026-11-03T14:08:25.166Z",
+  "lastRun": "2026-11-03T14:08:25.166Z",
+  "error": null
+ },
+ "anthropic-news": {
+  "ok": true,
+  "count": 22,
+  "lastSuccess": "2026-11-03T14:08:25.166Z",
+  "lastRun": "2026-11-03T14:08:25.166Z",
+  "error": null
+ },
+ "google-gemini": {
+  "ok": true,
+  "count": 18,
+  "lastSuccess": "2026-11-03T14:08:25.166Z",
+  "lastRun": "2026-11-03T14:08:25.166Z",
+  "error": null
+ },
+ "google-deepmind": {
+  "ok": true,
+  "count": 17,
+  "lastSuccess": "2026-11-03T14:08:25.166Z",
+  "lastRun": "2026-11-03T14:08:25.166Z",
+  "error": null
+ },
+ "xai-release-notes": {
+  "ok": true,
+  "count": 25,
+  "lastSuccess": "2026-11-03T14:08:25.166Z",
+  "lastRun": "2026-11-03T14:08:25.166Z",
+  "error": null
+ },
+ "deepseek-updates": {
+  "ok": true,
+  "count": 24,
+  "lastSuccess": "2026-11-03T14:08:25.166Z",
+  "lastRun": "2026-11-03T14:08:25.166Z",
+  "error": null
+ }
+}

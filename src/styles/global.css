@@ -1,0 +1,54 @@
+/* 1단계 확인용 최소 스타일. 색은 변수만 쓰고, 라이트/다크 모두 정의해요. */
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --surface: #f4f4f5;
+  --ink: #18181b;
+  --sub: #52525b;
+  --muted: #8a8a93;
+  --line: #e4e4e7;
+  --accent: #f16b46;
+  --ok: #2f7a52;
+  --hot: #c2410c;
+  --font: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #0f0f10;
+    --surface: #1b1b1e;
+    --ink: #f4f4f5;
+    --sub: #c4c4cc;
+    --muted: #8a8a93;
+    --line: #2a2a2e;
+    --accent: #f47b55;
+    --ok: #6cc59a;
+    --hot: #ff8a5c;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.7 var(--font); word-break: keep-all; }
+a { color: inherit; }
+ul { list-style: none; margin: 0; padding: 0; }
+h1, h2, p { margin: 0; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 48px max(16px, env(safe-area-inset-right, 0px)) 80px max(16px, env(safe-area-inset-left, 0px)); display: grid; gap: 40px; }
+.head { display: grid; gap: 8px; }
+.eyebrow { font-size: 13px; font-weight: 700; color: var(--accent); }
+.head h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.3; letter-spacing: -0.02em; }
+.sub { color: var(--sub); }
+.sources h2, .date { font-size: 14px; color: var(--muted); font-weight: 700; margin-bottom: 10px; font-variant-numeric: tabular-nums; }
+.sources ul { display: grid; gap: 6px; }
+.sources li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 14px; background: var(--surface); border-radius: 12px; font-size: 14px; }
+.sources li.ok span:last-child { color: var(--ok); }
+.sources li.fail span:last-child { color: var(--hot); }
+.day ul { display: grid; gap: 4px; }
+.item { display: grid; grid-template-columns: 88px 76px minmax(0, 1fr); gap: 10px; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.company { font-size: 13px; font-weight: 700; }
+.kind { font-size: 12px; color: var(--muted); }
+.kind-model .kind { color: var(--accent); font-weight: 700; }
+.item a { text-decoration: none; }
+.item a:hover, .item a:focus-visible { text-decoration: underline; }
+@media (max-width: 560px) {
+  .item { grid-template-columns: auto auto; }
+  .item a { grid-column: 1 / -1; }
+}

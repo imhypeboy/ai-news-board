@@ -1,0 +1,1552 @@
+[
+ {
+  "id": "openai-grid-protectors-program",
+  "company": "openai",
+  "title": "Introducing the Grid Protectors Program",
+  "url": "https://openai.com/index/grid-protectors-program",
+  "date": "2026-11-03",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-preparing-our-next-security-sprint-to-harden-openai",
+  "company": "openai",
+  "title": "Preparing our next security sprint to harden OpenAI",
+  "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
+  "date": "2026-11-03",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-rewarding-defenders-with-bigger-bug-bounties",
+  "company": "openai",
+  "title": "Rewarding defenders with bigger bug bounties",
+  "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
+  "date": "2026-11-03",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-scaling-git-at-openai",
+  "company": "openai",
+  "title": "Scaling Git at OpenAI",
+  "url": "https://openai.com/index/scaling-git-at-openai",
+  "date": "2026-11-03",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-lifeval",
+  "company": "openai",
+  "title": "LifeVal",
+  "url": "https://openai.com/index/lifeval",
+  "date": "2026-11-02",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-dan-driscoll-joins-openai",
+  "company": "openai",
+  "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
+  "url": "https://openai.com/index/dan-driscoll-joins-openai",
+  "date": "2026-11-02",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-updated-model-spec",
+  "company": "openai",
+  "title": "An updated Model Spec for more capable and beneficial AI",
+  "url": "https://openai.com/index/updated-model-spec",
+  "date": "2026-10-30",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-community-safety-report-and-new-protections-for-teens",
+  "company": "openai",
+  "title": "Community safety report and new protections for teens",
+  "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
+  "date": "2026-10-30",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-fair-use-benefits-everyone",
+  "company": "openai",
+  "title": "Fair use benefits everyone",
+  "url": "https://openai.com/index/fair-use-benefits-everyone",
+  "date": "2026-10-30",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-helping-websites-express-ai-training-preferences",
+  "company": "openai",
+  "title": "Making it easier for websites to express AI training preferences",
+  "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
+  "date": "2026-10-30",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-edit-files-directly",
+  "company": "google",
+  "title": "You can now generate, preview, and edit documents, PDFs, presentations, spreadsheets, and more directly in Gemini.",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly/",
+  "date": "2026-10-30",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "openai-how-we-detect-frontier-model-misalignment",
+  "company": "openai",
+  "title": "How we detect frontier model misalignment",
+  "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+  "date": "2026-10-29",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-connected-apps-one-place",
+  "company": "google",
+  "title": "Build and manage Connected Apps in one place",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/connected-apps-one-place/",
+  "date": "2026-10-29",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-immersive-explorations-student-hub",
+  "company": "google",
+  "title": "Dive into new topics with immersive explorations in the Gemini app.",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub/",
+  "date": "2026-10-29",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-introducing-gemini-4-carbon",
+  "company": "google",
+  "title": "Gemini 4 Carbon: our next frontier model",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+  "date": "2026-10-29",
+  "kind": "model",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-update-resume-with-gemini",
+  "company": "google",
+  "title": "How to use Gemini to update your resume",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/",
+  "date": "2026-10-29",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-xreal-aura",
+  "company": "google",
+  "title": "XREAL AURA: Wired XR glasses to watch, work, and play",
+  "url": "https://blog.google/products-and-platforms/platforms/android/xreal-aura/",
+  "date": "2026-10-29",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "openai-openai-servicenow-partnership-expansion",
+  "company": "openai",
+  "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
+  "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
+  "date": "2026-10-28",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-the-future-of-the-firm",
+  "company": "openai",
+  "title": "The future of the firm",
+  "url": "https://openai.com/index/the-future-of-the-firm",
+  "date": "2026-10-28",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-ai-for-science-expands-foundations-research-institutions",
+  "company": "anthropic",
+  "title": "AI for Science expands to foundations and research institutions",
+  "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+  "date": "2026-10-28",
+  "kind": "research",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-4-argon-in-action",
+  "company": "google",
+  "title": "8 examples of Gemini 4 Argon in action",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-4-argon-in-action/",
+  "date": "2026-10-28",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-introducing-genie-4",
+  "company": "google",
+  "title": "We’re announcing Genie 4, our new world model for real-time interactive simulation.",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/",
+  "date": "2026-10-28",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "openai-oracle-apps-in-chatgpt",
+  "company": "openai",
+  "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
+  "url": "https://openai.com/index/oracle-apps-in-chatgpt",
+  "date": "2026-10-27",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-s1-sec",
+  "company": "anthropic",
+  "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+  "url": "https://www.anthropic.com/news/s1-sec",
+  "date": "2026-10-27",
+  "kind": "company",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-expanding-partnership-gsa",
+  "company": "anthropic",
+  "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+  "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+  "date": "2026-10-27",
+  "kind": "policy",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "google-college-student-favorite-features",
+  "company": "google",
+  "title": "15 college students share their favorite Gemini features",
+  "url": "https://blog.google/products-and-platforms/products/gemini/college-student-favorite-features/",
+  "date": "2026-10-27",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "xai-custom-moderation-controls",
+  "company": "xai",
+  "title": "Custom moderation controls",
+  "url": "https://docs.x.ai/docs/release-notes#custom-moderation-controls",
+  "date": "2026-10-27",
+  "kind": "feature",
+  "source": "xai-release-notes",
+  "summary": null
+ },
+ {
+  "id": "openai-chatgpt-expanding-world-of-work",
+  "company": "openai",
+  "title": "ChatGPT’s expanding world of work",
+  "url": "https://openai.com/index/chatgpt-expanding-world-of-work",
+  "date": "2026-10-26",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-gpt-6-1-sol-coderabbit-code-security",
+  "company": "openai",
+  "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
+  "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
+  "date": "2026-10-26",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-introducing-gpt-6-1-terra",
+  "company": "openai",
+  "title": "Introducing GPT-6.1 Terra",
+  "url": "https://openai.com/index/introducing-gpt-6-1-terra",
+  "date": "2026-10-26",
+  "kind": "model",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-building-scientific-understanding-with-academic-communities",
+  "company": "openai",
+  "title": "Working with academic communities to build scientific understanding",
+  "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
+  "date": "2026-10-26",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-public-benefit-fund",
+  "company": "anthropic",
+  "title": "Investing in the public benefit",
+  "url": "https://www.anthropic.com/news/public-benefit-fund",
+  "date": "2026-10-26",
+  "kind": "company",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "openai-scaling-storage-one-billion-users-part-two",
+  "company": "openai",
+  "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
+  "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+  "date": "2026-10-24",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-4-argon-builders",
+  "company": "google",
+  "title": "See what 5 builders are making with Gemini 4 Argon",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-4-argon-builders/",
+  "date": "2026-10-24",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "openai-decisions-api",
+  "company": "openai",
+  "title": "Build more responsive apps with the Decisions API",
+  "url": "https://openai.com/index/decisions-api",
+  "date": "2026-10-23",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-openai-nask-ai-safety-security-partnership",
+  "company": "openai",
+  "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
+  "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
+  "date": "2026-10-23",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-securing-our-frontier-model-training-environment",
+  "company": "openai",
+  "title": "Securing our frontier model training environment",
+  "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
+  "date": "2026-10-23",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-broad-access-through-consistent-standards",
+  "company": "openai",
+  "title": "Broad access through consistent standards",
+  "url": "https://openai.com/index/broad-access-through-consistent-standards",
+  "date": "2026-10-22",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-uber-chatgpt-work-rollout",
+  "company": "openai",
+  "title": "Uber brings ChatGPT Work to all employees with OpenAI",
+  "url": "https://openai.com/index/uber-chatgpt-work-rollout",
+  "date": "2026-10-22",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-donating-agent-skills-to-the-agentic-ai-foundation",
+  "company": "anthropic",
+  "title": "Donating Agent Skills to the Agentic AI Foundation",
+  "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+  "date": "2026-10-22",
+  "kind": "company",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-open-call-guest-investigators-life-sciences",
+  "company": "anthropic",
+  "title": "Open call for guest investigators in the life sciences",
+  "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+  "date": "2026-10-22",
+  "kind": "company",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "openai-chatgpt-ads-expands-26-new-countries",
+  "company": "openai",
+  "title": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform",
+  "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
+  "date": "2026-10-21",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-empowering-cyber-defenders",
+  "company": "openai",
+  "title": "Democratic governance of frontier AI, part II: Empowering cyber defenders",
+  "url": "https://openai.com/index/empowering-cyber-defenders",
+  "date": "2026-10-21",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-building-chatgpt-ad-stack",
+  "company": "openai",
+  "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
+  "url": "https://openai.com/index/building-chatgpt-ad-stack",
+  "date": "2026-10-21",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-openai-models-google-cloud",
+  "company": "openai",
+  "title": "OpenAI models are coming to Google Cloud",
+  "url": "https://openai.com/index/openai-models-google-cloud",
+  "date": "2026-10-21",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-coordinated-disclosure-of-critical-vulnerabilities",
+  "company": "openai",
+  "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
+  "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
+  "date": "2026-10-21",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-scaling-ai-research-for-complex-biological-data",
+  "company": "openai",
+  "title": "Using thousands of AI agents to uncover new leads in biological data",
+  "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
+  "date": "2026-10-21",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-christopher-stubbs-joins-long-term-benefit-trust",
+  "company": "anthropic",
+  "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+  "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+  "date": "2026-10-21",
+  "kind": "company",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "google-new-tools-small-business-owners",
+  "company": "google",
+  "title": "New Gemini tools for small business owners",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners/",
+  "date": "2026-10-21",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "openai-openai-to-acquire-orchestra-bio",
+  "company": "openai",
+  "title": "OpenAI acquires Orchestra Bio",
+  "url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
+  "date": "2026-10-20",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-stylist-outfit-tips-gemini",
+  "company": "google",
+  "title": "4 tips for styling outfits with Gemini",
+  "url": "https://blog.google/products-and-platforms/products/gemini/stylist-outfit-tips-gemini/",
+  "date": "2026-10-20",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "openai-low-resource-programming-languages",
+  "company": "openai",
+  "title": "Advancing coding in low‑resource programming languages",
+  "url": "https://openai.com/index/low-resource-programming-languages",
+  "date": "2026-10-19",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "deepseek-2026-10-17-deepseek-v41-flash-1017-update",
+  "company": "deepseek",
+  "title": "DeepSeek-V4.1-Flash-1017 Update",
+  "url": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-1017-update",
+  "date": "2026-10-17",
+  "kind": "model",
+  "source": "deepseek-updates",
+  "summary": null
+ },
+ {
+  "id": "deepseek-2026-10-17-opening-up-the-in-house-search-api",
+  "company": "deepseek",
+  "title": "Opening up the in-house search API",
+  "url": "https://api-docs.deepseek.com/updates#opening-up-the-in-house-search-api",
+  "date": "2026-10-17",
+  "kind": "feature",
+  "source": "deepseek-updates",
+  "summary": null
+ },
+ {
+  "id": "openai-introducing-the-rosalind-academic-plan",
+  "company": "openai",
+  "title": "Bringing GPT-Rosalind to academic research labs",
+  "url": "https://openai.com/index/introducing-the-rosalind-academic-plan",
+  "date": "2026-10-16",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-teaching-students-to-think-and-learn-through-questions",
+  "company": "openai",
+  "title": "Teaching students to think and learn through questions",
+  "url": "https://openai.com/index/teaching-students-to-think-and-learn-through-questions",
+  "date": "2026-10-15",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-an-update-on-independent-evaluators",
+  "company": "anthropic",
+  "title": "An update on independent evaluators",
+  "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+  "date": "2026-10-15",
+  "kind": "policy",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "google-universal-cart-launch",
+  "company": "google",
+  "title": "An intelligent new shopping cart",
+  "url": "https://blog.google/products-and-platforms/products/shopping/universal-cart-launch/",
+  "date": "2026-10-15",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-synthid-time-best-inventions",
+  "company": "google",
+  "title": "TIME has named Google SynthID one of the Best Inventions of 2026.",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synthid-time-best-inventions/",
+  "date": "2026-10-15",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "openai-the-eus-next-chapter-in-ai-is-agentic",
+  "company": "openai",
+  "title": "The EU’s next chapter in AI is agentic",
+  "url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
+  "date": "2026-10-14",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-singapore-office-opening",
+  "company": "anthropic",
+  "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
+  "url": "https://www.anthropic.com/news/singapore-office-opening",
+  "date": "2026-10-14",
+  "kind": "policy",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-2026-us-midterms",
+  "company": "anthropic",
+  "title": "Preparing for the 2026 US midterms",
+  "url": "https://www.anthropic.com/news/2026-us-midterms",
+  "date": "2026-10-14",
+  "kind": "policy",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-4-model-safety-security",
+  "company": "google",
+  "title": "Developing Gemini 4 Argon responsibly and safely",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/",
+  "date": "2026-10-14",
+  "kind": "policy",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-4-argon-availability",
+  "company": "google",
+  "title": "Gemini 4 Argon comes to the Gemini app.",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/",
+  "date": "2026-10-14",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-build-with-gemini-4-argon",
+  "company": "google",
+  "title": "Gemini 4 Argon is now available for developers.",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/",
+  "date": "2026-10-14",
+  "kind": "model",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-introducing-gemini-4-argon",
+  "company": "google",
+  "title": "Gemini 4 Argon: Built to solve your hardest problems",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
+  "date": "2026-10-14",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-were-powering-european-scientific-discovery-with-advanced-ai-compute-and-frontie",
+  "company": "google",
+  "title": "We’re powering European scientific discovery with advanced AI compute and frontier models.",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/were-powering-european-scientific-discovery-with-advanced-ai-compute-and-frontier-models/",
+  "date": "2026-10-14",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "xai-grok-voice-20-deprecation",
+  "company": "xai",
+  "title": "Grok Voice 2.0 deprecation",
+  "url": "https://docs.x.ai/docs/release-notes#grok-voice-20-deprecation",
+  "date": "2026-10-14",
+  "kind": "feature",
+  "source": "xai-release-notes",
+  "summary": null
+ },
+ {
+  "id": "xai-grok-voice-30-is-available",
+  "company": "xai",
+  "title": "Grok Voice 3.0 is available",
+  "url": "https://docs.x.ai/docs/release-notes#grok-voice-30-is-available",
+  "date": "2026-10-14",
+  "kind": "model",
+  "source": "xai-release-notes",
+  "summary": null
+ },
+ {
+  "id": "google-ai-health-research",
+  "company": "google",
+  "title": "Applying technology to understand and treat disease",
+  "url": "https://blog.google/innovation-and-ai/technology/health/ai-health-research/",
+  "date": "2026-10-13",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "anthropic-distillation-defenses",
+  "company": "anthropic",
+  "title": "Strengthening our defenses against distillation attacks",
+  "url": "https://www.anthropic.com/news/distillation-defenses",
+  "date": "2026-10-12",
+  "kind": "policy",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "openai-asana-browser-agent",
+  "company": "openai",
+  "title": "Asana cuts model costs 76x in browser tests with GPT-6.1 Sol",
+  "url": "https://openai.com/index/asana-browser-agent",
+  "date": "2026-10-09",
+  "kind": "pricing",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-disrupting-ai-enabled-false-front-operations",
+  "company": "openai",
+  "title": "Disrupting AI-enabled “false front” operations",
+  "url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
+  "date": "2026-10-08",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-legalon-halves-codex-costs",
+  "company": "openai",
+  "title": "LegalOn halves Codex costs while maintaining development speed",
+  "url": "https://openai.com/index/legalon-halves-codex-costs",
+  "date": "2026-10-08",
+  "kind": "pricing",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-2026-usage-policy-update",
+  "company": "anthropic",
+  "title": "2026 Usage Policy update",
+  "url": "https://www.anthropic.com/news/2026-usage-policy-update",
+  "date": "2026-10-08",
+  "kind": "policy",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-genesis-mission-commitment",
+  "company": "anthropic",
+  "title": "Building on our commitment to American scientific discovery",
+  "url": "https://www.anthropic.com/news/genesis-mission-commitment",
+  "date": "2026-10-08",
+  "kind": "research",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-anthropic-cyber-mission",
+  "company": "anthropic",
+  "title": "Introducing the Anthropic Cyber Mission",
+  "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
+  "date": "2026-10-08",
+  "kind": "policy",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "openai-atlassian-partnership",
+  "company": "openai",
+  "title": "Atlassian and OpenAI expand partnership to turn enterprise knowledge into action",
+  "url": "https://openai.com/index/atlassian-partnership",
+  "date": "2026-10-07",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-gpt-6-for-everyone",
+  "company": "openai",
+  "title": "GPT-6 and Intelligent UI for everyone",
+  "url": "https://openai.com/index/gpt-6-for-everyone",
+  "date": "2026-10-07",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-teens-learn-and-plan",
+  "company": "openai",
+  "title": "Helping teens learn, plan, and shape the future of AI",
+  "url": "https://openai.com/index/teens-learn-and-plan",
+  "date": "2026-10-07",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-embeddinggemma-2",
+  "company": "google",
+  "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/",
+  "date": "2026-10-07",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "google-synth-id-ai-content",
+  "company": "google",
+  "title": "We're making it easier to identify AI-generated content globally.",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synth-id-ai-content/",
+  "date": "2026-10-07",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "openai-advancing-computer-use-with-ironclad",
+  "company": "openai",
+  "title": "Advancing computer use with Ironclad",
+  "url": "https://openai.com/index/advancing-computer-use-with-ironclad",
+  "date": "2026-10-06",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-eu-text-provenance",
+  "company": "openai",
+  "title": "Our approach to EU text provenance rules",
+  "url": "https://openai.com/index/eu-text-provenance",
+  "date": "2026-10-06",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-sharing-ai-progress-in-mathematics",
+  "company": "openai",
+  "title": "Sharing AI progress in mathematics",
+  "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
+  "date": "2026-10-06",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-cyber-verification-program",
+  "company": "anthropic",
+  "title": "Expanding the Cyber Verification Program",
+  "url": "https://www.anthropic.com/news/cyber-verification-program",
+  "date": "2026-10-06",
+  "kind": "policy",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "openai-new-chatgpt-ads-format-and-measurement",
+  "company": "openai",
+  "title": "Building advertising for the way people use AI",
+  "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
+  "date": "2026-10-05",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-practical-guide-building-gpt-6",
+  "company": "openai",
+  "title": "A model guide for the GPT-6 family",
+  "url": "https://openai.com/index/practical-guide-building-gpt-6",
+  "date": "2026-10-03",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-albertsons-reimagining-retail",
+  "company": "openai",
+  "title": "How Albertsons Companies is reimagining retail from the inside out",
+  "url": "https://openai.com/index/albertsons-reimagining-retail",
+  "date": "2026-10-02",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-the-eternal-complement",
+  "company": "openai",
+  "title": "The eternal complement",
+  "url": "https://openai.com/index/the-eternal-complement",
+  "date": "2026-10-02",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-claude-frontier-academy",
+  "company": "anthropic",
+  "title": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
+  "url": "https://www.anthropic.com/news/claude-frontier-academy",
+  "date": "2026-10-02",
+  "kind": "company",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "google-guided-vision-gemini-live",
+  "company": "google",
+  "title": "Guided Vision in Gemini Live: built for accessibility",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/guided-vision-gemini-live/",
+  "date": "2026-10-02",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "xai-grok-voice-transcribe-10-end-of-life",
+  "company": "xai",
+  "title": "grok-voice-transcribe-1.0 end of life",
+  "url": "https://docs.x.ai/docs/release-notes#grok-voice-transcribe-10-end-of-life",
+  "date": "2026-10-02",
+  "kind": "feature",
+  "source": "xai-release-notes",
+  "summary": null
+ },
+ {
+  "id": "anthropic-barclays-scales-claude",
+  "company": "anthropic",
+  "title": "Barclays scales Claude to upgrade operations and improve client experience",
+  "url": "https://www.anthropic.com/news/barclays-scales-claude",
+  "date": "2026-10-01",
+  "kind": "feature",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-4-argon",
+  "company": "google",
+  "title": "Gemini 4 Argon: our next era of frontier intelligence",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+  "date": "2026-10-01",
+  "kind": "model",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-synthid-bio",
+  "company": "google",
+  "title": "We’re introducing SynthID Bio, bringing our watermarking technology to synthetic biology.",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synthid-bio/",
+  "date": "2026-10-01",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "openai-disrupting-a-coordinated-model-distillation-campaign",
+  "company": "openai",
+  "title": "Disrupting a coordinated model-distillation campaign",
+  "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
+  "date": "2026-09-30",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-helping-small-businesses-put-ai-to-work",
+  "company": "openai",
+  "title": "Helping small businesses put AI to work",
+  "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work",
+  "date": "2026-09-30",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-introducing-gpt-6-1-sol",
+  "company": "openai",
+  "title": "Introducing GPT-6.1 Sol",
+  "url": "https://openai.com/index/introducing-gpt-6-1-sol",
+  "date": "2026-09-30",
+  "kind": "model",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-devday-2026-recap",
+  "company": "openai",
+  "title": "DevDay 2026 Recap",
+  "url": "https://openai.com/index/devday-2026-recap",
+  "date": "2026-09-29",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-how-we-will-do-better-for-australia",
+  "company": "openai",
+  "title": "How we will do better for Australia",
+  "url": "https://openai.com/index/how-we-will-do-better-for-australia",
+  "date": "2026-09-29",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-introducing-dots",
+  "company": "openai",
+  "title": "Introducing dots",
+  "url": "https://openai.com/index/introducing-dots",
+  "date": "2026-09-29",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-towards-safety-cases-for-frontier-ai-training",
+  "company": "openai",
+  "title": "Towards safety cases for frontier AI training",
+  "url": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training",
+  "date": "2026-09-29",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-lenfest-ai-collaborative-expansion",
+  "company": "openai",
+  "title": "The Lenfest Institute grows landmark program with expanded OpenAI support",
+  "url": "https://openai.com/index/lenfest-ai-collaborative-expansion",
+  "date": "2026-09-28",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-claude-haiku-5-5",
+  "company": "anthropic",
+  "title": "Introducing Claude Haiku 5.5",
+  "url": "https://www.anthropic.com/claude-haiku-5-5",
+  "date": "2026-09-28",
+  "kind": "model",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-claude-sonnet-5-5",
+  "company": "anthropic",
+  "title": "Introducing Claude Sonnet 5.5",
+  "url": "https://www.anthropic.com/claude-sonnet-5-5",
+  "date": "2026-09-28",
+  "kind": "model",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "openai-two-years-of-openai-academy",
+  "company": "openai",
+  "title": "Two years of OpenAI Academy",
+  "url": "https://openai.com/index/two-years-of-openai-academy",
+  "date": "2026-09-24",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-airbnb-gpt-6-astra",
+  "company": "openai",
+  "title": "Airbnb widens access to GPT-6 Astra and OpenAI frontier models",
+  "url": "https://openai.com/index/airbnb-gpt-6-astra",
+  "date": "2026-09-23",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-better-prompt-caching-for-gpt-6",
+  "company": "openai",
+  "title": "Better prompt caching for GPT-6",
+  "url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
+  "date": "2026-09-23",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-chatgpt-ads-expands-southeast-asia-taiwan",
+  "company": "openai",
+  "title": "ChatGPT Ads expands to Southeast Asia and Taiwan",
+  "url": "https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
+  "date": "2026-09-23",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-grab-openai-ai-skills-southeast-asia",
+  "company": "openai",
+  "title": "Grab and OpenAI bring practical AI skills to Southeast Asia",
+  "url": "https://openai.com/index/grab-openai-ai-skills-southeast-asia",
+  "date": "2026-09-23",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-introducing-gpt-6-sol-and-luna",
+  "company": "openai",
+  "title": "Introducing GPT-6 Sol and Luna",
+  "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
+  "date": "2026-09-23",
+  "kind": "model",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-introducing-mentalhealthbench",
+  "company": "openai",
+  "title": "Introducing MentalHealthBench",
+  "url": "https://openai.com/index/introducing-mentalhealthbench",
+  "date": "2026-09-23",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-openai-extends-cyber-access-to-ukraine-for-civilian-defense",
+  "company": "openai",
+  "title": "OpenAI extends cyber access to Ukraine for civilian defense",
+  "url": "https://openai.com/index/openai-extends-cyber-access-to-ukraine-for-civilian-defense",
+  "date": "2026-09-23",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-sam-altman-un-security-council-remarks",
+  "company": "openai",
+  "title": "Sam Altman’s remarks at the United Nations Security Council",
+  "url": "https://openai.com/index/sam-altman-un-security-council-remarks",
+  "date": "2026-09-23",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-priorities-principles-third-party-assessments",
+  "company": "openai",
+  "title": "Priorities and principles for effective third party assessments",
+  "url": "https://openai.com/index/priorities-principles-third-party-assessments",
+  "date": "2026-09-22",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-claude-opus-5-5",
+  "company": "anthropic",
+  "title": "Introducing Claude Opus 5.5",
+  "url": "https://www.anthropic.com/claude-opus-5-5",
+  "date": "2026-09-22",
+  "kind": "model",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "openai-advisory-group-on-mathematics-and-ai",
+  "company": "openai",
+  "title": "Advisory Group on Mathematics and Artificial Intelligence",
+  "url": "https://openai.com/index/advisory-group-on-mathematics-and-ai",
+  "date": "2026-09-21",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-building-standards-next-phase-ai",
+  "company": "openai",
+  "title": "Building standards for the next phase of AI",
+  "url": "https://openai.com/index/building-standards-next-phase-ai",
+  "date": "2026-09-21",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-expanding-openai-academy-with-new-learning-paths",
+  "company": "openai",
+  "title": "Expanding OpenAI Academy with new learning paths",
+  "url": "https://openai.com/index/expanding-openai-academy-with-new-learning-paths",
+  "date": "2026-09-21",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "xai-grok-47",
+  "company": "xai",
+  "title": "Grok 4.7",
+  "url": "https://docs.x.ai/docs/release-notes#grok-47",
+  "date": "2026-09-21",
+  "kind": "feature",
+  "source": "xai-release-notes",
+  "summary": null
+ },
+ {
+  "id": "openai-australian-youth-safety-blueprint",
+  "company": "openai",
+  "title": "Introducing the Australian Youth Safety Blueprint",
+  "url": "https://openai.com/index/australian-youth-safety-blueprint",
+  "date": "2026-09-18",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-accenture-embedded-evaluation",
+  "company": "anthropic",
+  "title": "Partnering with Accenture on embedded evaluation",
+  "url": "https://www.anthropic.com/news/accenture-embedded-evaluation",
+  "date": "2026-09-18",
+  "kind": "research",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "openai-helping-older-adults-use-ai-in-everyday-life",
+  "company": "openai",
+  "title": "Helping older adults use AI in everyday life",
+  "url": "https://openai.com/index/helping-older-adults-use-ai-in-everyday-life",
+  "date": "2026-09-17",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-astra-for-law",
+  "company": "openai",
+  "title": "Introducing Astra for Law",
+  "url": "https://openai.com/index/astra-for-law",
+  "date": "2026-09-17",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-model-misalignment-reporting-framework",
+  "company": "openai",
+  "title": "Our framework for reporting model misalignment",
+  "url": "https://openai.com/index/model-misalignment-reporting-framework",
+  "date": "2026-09-17",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-life-sciences-verification-program",
+  "company": "anthropic",
+  "title": "Introducing the Life Sciences Verification Program",
+  "url": "https://www.anthropic.com/news/life-sciences-verification-program",
+  "date": "2026-09-17",
+  "kind": "company",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "xai-grok-voice-transcribe-20",
+  "company": "xai",
+  "title": "Grok Voice Transcribe 2.0",
+  "url": "https://docs.x.ai/docs/release-notes#grok-voice-transcribe-20",
+  "date": "2026-09-17",
+  "kind": "feature",
+  "source": "xai-release-notes",
+  "summary": null
+ },
+ {
+  "id": "openai-how-to-connect-ai-usage-to-business-value",
+  "company": "openai",
+  "title": "How to connect AI usage to business value",
+  "url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
+  "date": "2026-09-16",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-unlocking-new-ways-of-working",
+  "company": "openai",
+  "title": "How workers are unlocking new ways of working",
+  "url": "https://openai.com/index/unlocking-new-ways-of-working",
+  "date": "2026-09-16",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-reimagining-advertising-with-ai",
+  "company": "openai",
+  "title": "Reimagining advertising with AI",
+  "url": "https://openai.com/index/reimagining-advertising-with-ai",
+  "date": "2026-09-16",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-using-codex-chatgpt-to-search-for-new-antimicrobials",
+  "company": "openai",
+  "title": "How a researcher uses Codex and ChatGPT to search for new antimicrobial molecules",
+  "url": "https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials",
+  "date": "2026-09-11",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-put-data-to-work",
+  "company": "openai",
+  "title": "Now everyone can put data to work",
+  "url": "https://openai.com/index/put-data-to-work",
+  "date": "2026-09-11",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-scaling-storage-one-billion-users-part-one",
+  "company": "openai",
+  "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
+  "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
+  "date": "2026-09-11",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-introducing-gpt-live-1-in-the-api",
+  "company": "openai",
+  "title": "Build more natural voice experiences with GPT‑Live‑1 in the API",
+  "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api",
+  "date": "2026-09-10",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-expanding-ai-access-us-government",
+  "company": "openai",
+  "title": "Expanding AI access and cyber defense for federal, state, local, and tribal governments",
+  "url": "https://openai.com/index/expanding-ai-access-us-government",
+  "date": "2026-09-10",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-introducing-chatgpt-financial-services",
+  "company": "openai",
+  "title": "Introducing ChatGPT for Financial Services",
+  "url": "https://openai.com/index/introducing-chatgpt-financial-services",
+  "date": "2026-09-10",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-introducing-the-agents-api",
+  "company": "openai",
+  "title": "Introducing the Agents API",
+  "url": "https://openai.com/index/introducing-the-agents-api",
+  "date": "2026-09-10",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-paul-christiano-joins-openai-foundation-board",
+  "company": "openai",
+  "title": "Paul Christiano joins OpenAI Foundation Board",
+  "url": "https://openai.com/index/paul-christiano-joins-openai-foundation-board",
+  "date": "2026-09-10",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-love-rendered-film",
+  "company": "google",
+  "title": "Recreating a 70-year love story frame by frame",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/love-rendered-film/",
+  "date": "2026-09-10",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "deepseek-2026-09-10-deepseek-v41-flash-release",
+  "company": "deepseek",
+  "title": "DeepSeek-V4.1-Flash Release",
+  "url": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-release",
+  "date": "2026-09-10",
+  "kind": "model",
+  "source": "deepseek-updates",
+  "summary": null
+ },
+ {
+  "id": "openai-gpt-6-astra-next-generation-work",
+  "company": "openai",
+  "title": "GPT-6 Astra: The next generation in intelligence for work",
+  "url": "https://openai.com/index/gpt-6-astra-next-generation-work",
+  "date": "2026-09-09",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-codex-quantum-computing-experiments",
+  "company": "openai",
+  "title": "How GPT-5.6 Sol helps run quantum computing experiments",
+  "url": "https://openai.com/index/codex-quantum-computing-experiments",
+  "date": "2026-09-09",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-ai-policy-window",
+  "company": "openai",
+  "title": "The AI policy window is open. We need to act.",
+  "url": "https://openai.com/index/ai-policy-window",
+  "date": "2026-09-09",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-teen-development-research-grants",
+  "company": "openai",
+  "title": "Funding grants for new research into AI and teen development",
+  "url": "https://openai.com/index/teen-development-research-grants",
+  "date": "2026-09-08",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-introducing-chatgpt-images-2-5",
+  "company": "openai",
+  "title": "Introducing ChatGPT Images 2.5",
+  "url": "https://openai.com/index/introducing-chatgpt-images-2-5",
+  "date": "2026-09-08",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-navier-stokes-solution",
+  "company": "openai",
+  "title": "On the Navier–Stokes Millennium Prize Problem",
+  "url": "https://openai.com/index/navier-stokes-solution",
+  "date": "2026-09-08",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-supporting-journalism-from-classrooms-to-newsrooms",
+  "company": "openai",
+  "title": "OpenAI expands initiatives to support journalism from classrooms to newsrooms",
+  "url": "https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms",
+  "date": "2026-09-08",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-the-work-now-within-reach",
+  "company": "openai",
+  "title": "The Work Now Within Reach",
+  "url": "https://openai.com/index/the-work-now-within-reach",
+  "date": "2026-09-08",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-alphagenome-atlas",
+  "company": "google",
+  "title": "AlphaGenome Atlas: a high-resolution map of human DNA",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas/",
+  "date": "2026-09-08",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "openai-supporting-independent-journalism-in-ukraine",
+  "company": "openai",
+  "title": "Supporting independent journalism in Ukraine",
+  "url": "https://openai.com/index/supporting-independent-journalism-in-ukraine",
+  "date": "2026-09-07",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-ai-planet-accelerator-apac",
+  "company": "google",
+  "title": "Backing 16 green AI projects in Asia-Pacific",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-apac/",
+  "date": "2026-09-07",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "openai-an-alien-mind",
+  "company": "openai",
+  "title": "An Alien Mind",
+  "url": "https://openai.com/index/an-alien-mind",
+  "date": "2026-09-06",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-research-acceleration-view-inside-openai",
+  "company": "openai",
+  "title": "Research acceleration: The view inside OpenAI",
+  "url": "https://openai.com/index/research-acceleration-view-inside-openai",
+  "date": "2026-09-06",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-introducing-weathernext-3",
+  "company": "google",
+  "title": "Introducing WeatherNext 3, our most advanced and accurate global weather AI model",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3/",
+  "date": "2026-09-04",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ }
+]
