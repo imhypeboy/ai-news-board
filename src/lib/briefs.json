@@ -1,0 +1,777 @@
+{
+  "openai-grid-protectors-program": {
+    "text": "전력망에 부담이 커질 때 AI 데이터센터의 전력 사용을 줄이는 Grid Protectors Program을 시작합니다. 지역 가정과 기업의 안정적인 전력 공급을 지원하려는 계획입니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/grid-protectors-program/"
+  },
+  "openai-preparing-our-next-security-sprint-to-harden-openai": {
+    "text": "OpenAI의 보안을 강화하기 위한 다음 보안 점검 계획을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai"
+  },
+  "openai-rewarding-defenders-with-bigger-bug-bounties": {
+    "text": "보안 취약점 발견자에게 지급하는 버그 바운티 보상을 확대합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties"
+  },
+  "openai-scaling-git-at-openai": {
+    "text": "OpenAI에서 Git을 대규모로 운영하는 방법을 공유합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/scaling-git-at-openai"
+  },
+  "openai-lifeval": {
+    "text": "LifeVal 연구를 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/lifeval"
+  },
+  "openai-dan-driscoll-joins-openai": {
+    "text": "Dan Driscoll을 국가안보 현대화 부문 수석 고문으로 선임했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/dan-driscoll-joins-openai"
+  },
+  "openai-updated-model-spec": {
+    "text": "AI 모델의 행동 기준인 Model Spec을 개정했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/updated-model-spec"
+  },
+  "openai-community-safety-report-and-new-protections-for-teens": {
+    "text": "커뮤니티 안전 보고서와 청소년 보호 조치를 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/community-safety-report-and-new-protections-for-teens"
+  },
+  "openai-fair-use-benefits-everyone": {
+    "text": "공정 이용에 관한 OpenAI의 입장을 설명합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/fair-use-benefits-everyone"
+  },
+  "openai-helping-websites-express-ai-training-preferences": {
+    "text": "웹사이트가 AI 학습에 대한 선호를 더 쉽게 표시하도록 지원합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/helping-websites-express-ai-training-preferences"
+  },
+  "google-edit-files-directly": {
+    "text": "Gemini 대화 안에서 문서와 PDF 등을 생성하고 미리 보며 직접 수정할 수 있습니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly/"
+  },
+  "openai-how-we-detect-frontier-model-misalignment": {
+    "text": "고성능 AI 모델의 의도와 행동이 어긋나는 문제를 탐지하는 방법을 설명합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/how-we-detect-frontier-model-misalignment"
+  },
+  "google-connected-apps-one-place": {
+    "text": "Search와 Gemini에 연결되는 앱을 하나의 플랫폼에서 개발하고 관리할 수 있습니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/connected-apps-one-place/"
+  },
+  "google-immersive-explorations-student-hub": {
+    "text": "Gemini 앱에서 새로운 주제를 몰입형 탐색으로 살펴볼 수 있습니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub/"
+  },
+  "google-introducing-gemini-4-carbon": {
+    "text": "차세대 모델 Gemini 4 Carbon을 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+  },
+  "google-update-resume-with-gemini": {
+    "text": "Gemini로 경력 메모를 이력서 문장으로 다듬는 방법을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/"
+  },
+  "google-xreal-aura": {
+    "text": "영상 시청과 업무, 게임에 활용하는 유선 XR 안경 XREAL AURA를 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/products-and-platforms/platforms/android/xreal-aura/"
+  },
+  "openai-openai-servicenow-partnership-expansion": {
+    "text": "OpenAI와 ServiceNow가 기업 업무 전반의 협력을 확대합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/openai-servicenow-partnership-expansion"
+  },
+  "openai-the-future-of-the-firm": {
+    "text": "기업의 미래에 관한 글입니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/the-future-of-the-firm"
+  },
+  "anthropic-ai-for-science-expands-foundations-research-institutions": {
+    "text": "AI for Science 프로그램의 대상을 재단과 연구기관으로 확대합니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
+  },
+  "google-gemini-4-argon-in-action": {
+    "text": "Gemini 4 Argon을 활용하는 8가지 사례를 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/gemini-4-argon-in-action/"
+  },
+  "google-introducing-genie-4": {
+    "text": "실시간 상호작용 시뮬레이션을 위한 월드 모델 Genie 4를 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/"
+  },
+  "openai-oracle-apps-in-chatgpt": {
+    "text": "Oracle 앱을 ChatGPT에 연결하기 위한 협력을 확대합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/oracle-apps-in-chatgpt"
+  },
+  "anthropic-s1-sec": {
+    "text": "Anthropic이 기업공개를 위해 미국 SEC에 S-1 서류를 제출했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/s1-sec"
+  },
+  "anthropic-expanding-partnership-gsa": {
+    "text": "미국 GSA와의 협력을 확대해 정부 조직의 Claude 도입을 지원합니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/expanding-partnership-gsa"
+  },
+  "google-college-student-favorite-features": {
+    "text": "대학생 15명이 즐겨 사용하는 Gemini 기능을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/college-student-favorite-features/"
+  },
+  "xai-custom-moderation-controls": {
+    "text": "콘텐츠 검토 기준을 맞춤 설정하는 기능을 안내합니다.",
+    "basis": "title",
+    "sourceUrl": "https://docs.x.ai/docs/release-notes#custom-moderation-controls"
+  },
+  "openai-chatgpt-expanding-world-of-work": {
+    "text": "ChatGPT가 업무에서 활용되는 방식의 변화를 살펴봅니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/chatgpt-expanding-world-of-work"
+  },
+  "openai-gpt-6-1-sol-coderabbit-code-security": {
+    "text": "CodeRabbit이 GPT-6.1 Sol로 복잡한 코드베이스의 보안을 강화한 사례입니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security"
+  },
+  "openai-introducing-gpt-6-1-terra": {
+    "text": "GPT-6.1 Terra를 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-1-terra"
+  },
+  "openai-building-scientific-understanding-with-academic-communities": {
+    "text": "학계와 협력해 과학적 이해를 높이는 활동을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/building-scientific-understanding-with-academic-communities"
+  },
+  "anthropic-public-benefit-fund": {
+    "text": "공익 분야에 대한 Anthropic의 투자를 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/public-benefit-fund"
+  },
+  "openai-scaling-storage-one-billion-users-part-two": {
+    "text": "10억 명 이상의 ChatGPT 이용자를 지원하는 온라인 저장소 확장 사례의 두 번째 글입니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/scaling-storage-one-billion-users-part-two"
+  },
+  "google-gemini-4-argon-builders": {
+    "text": "개발자 5명이 Gemini 4 Argon으로 만드는 결과물을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/gemini-4-argon-builders/"
+  },
+  "openai-decisions-api": {
+    "text": "Decisions API로 반응성이 높은 앱을 만드는 방법을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/decisions-api"
+  },
+  "openai-openai-nask-ai-safety-security-partnership": {
+    "text": "OpenAI와 폴란드 NASK가 AI 안전과 보안 분야에서 협력합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/openai-nask-ai-safety-security-partnership"
+  },
+  "openai-securing-our-frontier-model-training-environment": {
+    "text": "고성능 모델 학습 환경을 보호하는 보안 방식을 설명합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/securing-our-frontier-model-training-environment"
+  },
+  "openai-broad-access-through-consistent-standards": {
+    "text": "일관된 기준을 통한 AI 접근 확대에 관한 입장을 설명합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/broad-access-through-consistent-standards"
+  },
+  "openai-uber-chatgpt-work-rollout": {
+    "text": "Uber가 전 직원에게 ChatGPT Work를 도입합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/uber-chatgpt-work-rollout"
+  },
+  "anthropic-donating-agent-skills-to-the-agentic-ai-foundation": {
+    "text": "Agent Skills를 Agentic AI Foundation에 기부합니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation"
+  },
+  "anthropic-open-call-guest-investigators-life-sciences": {
+    "text": "생명과학 분야의 객원 연구자를 공개 모집합니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences"
+  },
+  "openai-chatgpt-ads-expands-26-new-countries": {
+    "text": "ChatGPT 광고가 26개국에 추가 진출합니다. 발표에 따르면 이용 광고주는 10만 곳을 넘었습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/chatgpt-ads-expands-26-new-countries"
+  },
+  "openai-empowering-cyber-defenders": {
+    "text": "고성능 AI의 거버넌스와 사이버 방어 지원에 관한 두 번째 글입니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/empowering-cyber-defenders"
+  },
+  "openai-building-chatgpt-ad-stack": {
+    "text": "이용자 신뢰와 관련성을 고려한 ChatGPT 광고 시스템의 설계 과정을 공유합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/building-chatgpt-ad-stack"
+  },
+  "openai-openai-models-google-cloud": {
+    "text": "OpenAI 모델을 Google Cloud에서 제공할 예정입니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/openai-models-google-cloud"
+  },
+  "openai-coordinated-disclosure-of-critical-vulnerabilities": {
+    "text": "AI 에이전트가 찾아낸 주요 취약점에 대응하는 국제 협력 방식을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities"
+  },
+  "openai-scaling-ai-research-for-complex-biological-data": {
+    "text": "수천 개 AI 에이전트로 생물학 데이터에서 연구 단서를 찾는 방법을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/scaling-ai-research-for-complex-biological-data"
+  },
+  "anthropic-christopher-stubbs-joins-long-term-benefit-trust": {
+    "text": "물리학자 Christopher Stubbs가 Anthropic의 장기 공익 신탁에 합류합니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust"
+  },
+  "google-new-tools-small-business-owners": {
+    "text": "소상공인을 위한 새로운 Gemini 도구를 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners/"
+  },
+  "openai-openai-to-acquire-orchestra-bio": {
+    "text": "OpenAI가 Orchestra Bio를 인수합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/openai-to-acquire-orchestra-bio"
+  },
+  "google-stylist-outfit-tips-gemini": {
+    "text": "Gemini로 옷차림을 구성하는 4가지 팁을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/stylist-outfit-tips-gemini/"
+  },
+  "openai-low-resource-programming-languages": {
+    "text": "학습 자원이 적은 프로그래밍 언어의 코딩 성능을 개선하는 연구입니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/low-resource-programming-languages"
+  },
+  "deepseek-2026-10-17-deepseek-v41-flash-1017-update": {
+    "text": "DeepSeek-V4.1-Flash의 10월 17일 업데이트를 안내합니다.",
+    "basis": "title",
+    "sourceUrl": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-1017-update"
+  },
+  "deepseek-2026-10-17-opening-up-the-in-house-search-api": {
+    "text": "자체 검색 API를 외부에 공개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://api-docs.deepseek.com/updates#opening-up-the-in-house-search-api"
+  },
+  "openai-introducing-the-rosalind-academic-plan": {
+    "text": "학술 연구실에 GPT-Rosalind를 제공하는 계획을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/introducing-the-rosalind-academic-plan"
+  },
+  "openai-teaching-students-to-think-and-learn-through-questions": {
+    "text": "질문을 통해 학생의 사고와 학습을 돕는 방법을 살펴봅니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/teaching-students-to-think-and-learn-through-questions"
+  },
+  "anthropic-an-update-on-independent-evaluators": {
+    "text": "독립 평가자와 관련된 변경 사항을 안내합니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/an-update-on-independent-evaluators"
+  },
+  "google-universal-cart-launch": {
+    "text": "새로운 지능형 쇼핑 장바구니를 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/shopping/universal-cart-launch/"
+  },
+  "google-synthid-time-best-inventions": {
+    "text": "Google SynthID가 TIME의 2026년 최고의 발명 중 하나로 선정됐습니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synthid-time-best-inventions/"
+  },
+  "openai-the-eus-next-chapter-in-ai-is-agentic": {
+    "text": "EU에서 에이전트 AI가 갖는 의미와 향후 방향을 설명합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic"
+  },
+  "anthropic-singapore-office-opening": {
+    "text": "Anthropic이 싱가포르 사무소를 열고 정부와 양해각서를 체결했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/singapore-office-opening"
+  },
+  "anthropic-2026-us-midterms": {
+    "text": "2026년 미국 중간선거에 대비한 조치를 설명합니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/2026-us-midterms"
+  },
+  "google-gemini-4-model-safety-security": {
+    "text": "Gemini 4 Argon의 안전하고 책임 있는 개발 과정을 설명합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/"
+  },
+  "google-gemini-4-argon-availability": {
+    "text": "Gemini 앱에 Gemini 4 Argon을 도입합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/"
+  },
+  "google-build-with-gemini-4-argon": {
+    "text": "개발자에게 Gemini 4 Argon을 제공합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/"
+  },
+  "google-introducing-gemini-4-argon": {
+    "text": "어려운 문제 해결을 목표로 한 Gemini 4 Argon을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"
+  },
+  "google-were-powering-european-scientific-discovery-with-advanced-ai-compute-and-frontie": {
+    "text": "고급 AI 컴퓨팅과 모델로 유럽의 과학 연구를 지원합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/were-powering-european-scientific-discovery-with-advanced-ai-compute-and-frontier-models/"
+  },
+  "xai-grok-voice-20-deprecation": {
+    "text": "Grok Voice 2.0의 지원 중단 계획을 안내합니다.",
+    "basis": "title",
+    "sourceUrl": "https://docs.x.ai/docs/release-notes#grok-voice-20-deprecation"
+  },
+  "xai-grok-voice-30-is-available": {
+    "text": "Grok Voice 3.0을 사용할 수 있습니다.",
+    "basis": "title",
+    "sourceUrl": "https://docs.x.ai/docs/release-notes#grok-voice-30-is-available"
+  },
+  "google-ai-health-research": {
+    "text": "질병의 이해와 치료를 돕는 기술 활용을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/ai-health-research/"
+  },
+  "anthropic-distillation-defenses": {
+    "text": "모델 증류 공격에 대한 방어를 강화합니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/distillation-defenses"
+  },
+  "openai-asana-browser-agent": {
+    "text": "Asana의 브라우저 테스트에서 GPT-6.1 Sol로 모델 비용을 절감한 사례입니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/asana-browser-agent"
+  },
+  "openai-disrupting-ai-enabled-false-front-operations": {
+    "text": "AI를 활용한 위장 활동을 적발하고 차단한 내용을 공유합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/disrupting-ai-enabled-false-front-operations"
+  },
+  "openai-legalon-halves-codex-costs": {
+    "text": "LegalOn이 개발 속도를 유지하며 Codex 비용을 절감한 사례입니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/legalon-halves-codex-costs"
+  },
+  "anthropic-2026-usage-policy-update": {
+    "text": "2026년 이용 정책 변경 사항을 안내합니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/2026-usage-policy-update"
+  },
+  "anthropic-genesis-mission-commitment": {
+    "text": "미국의 과학 연구를 지원하기 위한 활동을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/genesis-mission-commitment"
+  },
+  "anthropic-anthropic-cyber-mission": {
+    "text": "Anthropic Cyber Mission을 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/anthropic-cyber-mission"
+  },
+  "openai-atlassian-partnership": {
+    "text": "Atlassian과 OpenAI가 기업 지식을 업무에 활용하기 위한 협력을 확대합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/atlassian-partnership"
+  },
+  "openai-gpt-6-for-everyone": {
+    "text": "GPT-6와 Intelligent UI의 이용 범위를 확대합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/gpt-6-for-everyone"
+  },
+  "openai-teens-learn-and-plan": {
+    "text": "청소년의 학습과 계획 수립, AI 참여를 지원하는 활동을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/teens-learn-and-plan"
+  },
+  "google-embeddinggemma-2": {
+    "text": "가볍게 사용할 수 있는 공개 멀티모달 임베딩 모델 EmbeddingGemma 2를 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/"
+  },
+  "google-synth-id-ai-content": {
+    "text": "전 세계에서 AI 생성 콘텐츠를 더 쉽게 식별하도록 지원합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synth-id-ai-content/"
+  },
+  "openai-advancing-computer-use-with-ironclad": {
+    "text": "Ironclad와 함께 컴퓨터 사용 기술을 개선한 사례입니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/advancing-computer-use-with-ironclad"
+  },
+  "openai-eu-text-provenance": {
+    "text": "EU의 텍스트 출처 표기 규정에 대한 접근 방식을 설명합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/eu-text-provenance"
+  },
+  "openai-sharing-ai-progress-in-mathematics": {
+    "text": "AI의 수학 분야 발전 내용을 공유합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/sharing-ai-progress-in-mathematics"
+  },
+  "anthropic-cyber-verification-program": {
+    "text": "Cyber Verification Program을 확대합니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/cyber-verification-program"
+  },
+  "openai-new-chatgpt-ads-format-and-measurement": {
+    "text": "AI를 사용하는 방식에 맞춘 광고 설계 방향을 설명합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/new-chatgpt-ads-format-and-measurement"
+  },
+  "openai-practical-guide-building-gpt-6": {
+    "text": "GPT-6 모델군의 활용 가이드를 제공합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/practical-guide-building-gpt-6"
+  },
+  "openai-albertsons-reimagining-retail": {
+    "text": "Albertsons가 내부 업무에 AI를 적용한 사례를 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/albertsons-reimagining-retail"
+  },
+  "openai-the-eternal-complement": {
+    "text": "AI와 인간의 관계를 다루는 글입니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/the-eternal-complement"
+  },
+  "anthropic-claude-frontier-academy": {
+    "text": "Anthropic이 기업 AI 인력 양성을 위해 엔지니어 교육에 투자합니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/claude-frontier-academy"
+  },
+  "google-guided-vision-gemini-live": {
+    "text": "접근성을 고려한 Gemini Live의 Guided Vision을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/guided-vision-gemini-live/"
+  },
+  "xai-grok-voice-transcribe-10-end-of-life": {
+    "text": "grok-voice-transcribe-1.0의 지원 종료를 안내합니다.",
+    "basis": "title",
+    "sourceUrl": "https://docs.x.ai/docs/release-notes#grok-voice-transcribe-10-end-of-life"
+  },
+  "anthropic-barclays-scales-claude": {
+    "text": "Barclays가 운영 개선과 고객 경험 향상을 위해 Claude 도입을 확대합니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/barclays-scales-claude"
+  },
+  "google-gemini-4-argon": {
+    "text": "Gemini 4 Argon과 고성능 AI의 새로운 방향을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
+  },
+  "google-synthid-bio": {
+    "text": "워터마크 기술을 합성생물학에 적용하는 SynthID Bio를 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synthid-bio/"
+  },
+  "openai-disrupting-a-coordinated-model-distillation-campaign": {
+    "text": "조직적인 모델 증류 활동을 적발하고 차단한 내용을 공유합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign"
+  },
+  "openai-helping-small-businesses-put-ai-to-work": {
+    "text": "소규모 기업이 AI를 업무에 활용하도록 지원합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/helping-small-businesses-put-ai-to-work"
+  },
+  "openai-introducing-gpt-6-1-sol": {
+    "text": "GPT-6.1 Sol을 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-1-sol"
+  },
+  "openai-devday-2026-recap": {
+    "text": "DevDay 2026의 주요 발표를 정리합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/devday-2026-recap"
+  },
+  "openai-how-we-will-do-better-for-australia": {
+    "text": "호주에서의 서비스와 활동 개선 방향을 설명합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/how-we-will-do-better-for-australia"
+  },
+  "openai-introducing-dots": {
+    "text": "dots를 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/introducing-dots"
+  },
+  "openai-towards-safety-cases-for-frontier-ai-training": {
+    "text": "고성능 AI 학습의 안전성을 평가하고 설명하기 위한 방안을 다룹니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training"
+  },
+  "openai-lenfest-ai-collaborative-expansion": {
+    "text": "OpenAI의 지원 확대로 Lenfest Institute의 프로그램을 확대합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/lenfest-ai-collaborative-expansion"
+  },
+  "anthropic-claude-haiku-5-5": {
+    "text": "Claude Haiku 5.5를 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/claude-haiku-5-5"
+  },
+  "anthropic-claude-sonnet-5-5": {
+    "text": "Claude Sonnet 5.5를 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/claude-sonnet-5-5"
+  },
+  "openai-two-years-of-openai-academy": {
+    "text": "OpenAI Academy 운영 2년을 돌아봅니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/two-years-of-openai-academy"
+  },
+  "openai-airbnb-gpt-6-astra": {
+    "text": "Airbnb가 GPT-6 Astra와 OpenAI 고성능 모델의 이용 범위를 넓힙니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/airbnb-gpt-6-astra"
+  },
+  "openai-better-prompt-caching-for-gpt-6": {
+    "text": "GPT-6의 프롬프트 캐시 기능을 개선합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/better-prompt-caching-for-gpt-6"
+  },
+  "openai-chatgpt-ads-expands-southeast-asia-taiwan": {
+    "text": "ChatGPT 광고가 동남아시아와 대만으로 확대됩니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan"
+  },
+  "openai-grab-openai-ai-skills-southeast-asia": {
+    "text": "Grab과 OpenAI가 동남아시아에서 실무 AI 교육을 제공합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/grab-openai-ai-skills-southeast-asia"
+  },
+  "openai-introducing-gpt-6-sol-and-luna": {
+    "text": "GPT-6 Sol과 Luna를 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-sol-and-luna"
+  },
+  "openai-introducing-mentalhealthbench": {
+    "text": "MentalHealthBench를 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/introducing-mentalhealthbench"
+  },
+  "openai-openai-extends-cyber-access-to-ukraine-for-civilian-defense": {
+    "text": "우크라이나의 민간 방어를 위한 사이버 기술 접근을 확대합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/openai-extends-cyber-access-to-ukraine-for-civilian-defense"
+  },
+  "openai-sam-altman-un-security-council-remarks": {
+    "text": "유엔 안전보장이사회에서 발표한 Sam Altman의 발언입니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/sam-altman-un-security-council-remarks"
+  },
+  "openai-priorities-principles-third-party-assessments": {
+    "text": "효과적인 제3자 평가를 위한 우선순위와 원칙을 설명합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/priorities-principles-third-party-assessments"
+  },
+  "anthropic-claude-opus-5-5": {
+    "text": "Claude Opus 5.5를 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/claude-opus-5-5"
+  },
+  "openai-advisory-group-on-mathematics-and-ai": {
+    "text": "수학과 AI에 관한 자문 그룹을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/advisory-group-on-mathematics-and-ai"
+  },
+  "openai-building-standards-next-phase-ai": {
+    "text": "다음 단계의 AI를 위한 표준 수립 방향을 설명합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/building-standards-next-phase-ai"
+  },
+  "openai-expanding-openai-academy-with-new-learning-paths": {
+    "text": "OpenAI Academy에 새로운 학습 경로를 추가합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/expanding-openai-academy-with-new-learning-paths"
+  },
+  "xai-grok-47": {
+    "text": "Grok 4.7을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://docs.x.ai/docs/release-notes#grok-47"
+  },
+  "openai-australian-youth-safety-blueprint": {
+    "text": "호주 청소년 안전을 위한 계획을 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/australian-youth-safety-blueprint"
+  },
+  "anthropic-accenture-embedded-evaluation": {
+    "text": "Accenture와 상시 평가 체계 구축을 위해 협력합니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/accenture-embedded-evaluation"
+  },
+  "openai-helping-older-adults-use-ai-in-everyday-life": {
+    "text": "고령층이 일상에서 AI를 활용하도록 지원합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/helping-older-adults-use-ai-in-everyday-life"
+  },
+  "openai-astra-for-law": {
+    "text": "법률 분야를 위한 Astra for Law를 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/astra-for-law"
+  },
+  "openai-model-misalignment-reporting-framework": {
+    "text": "모델의 의도와 행동이 어긋나는 문제를 보고하는 체계를 설명합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/model-misalignment-reporting-framework"
+  },
+  "anthropic-life-sciences-verification-program": {
+    "text": "Life Sciences Verification Program을 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/news/life-sciences-verification-program"
+  },
+  "xai-grok-voice-transcribe-20": {
+    "text": "음성 전사 모델 Grok Voice Transcribe 2.0을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://docs.x.ai/docs/release-notes#grok-voice-transcribe-20"
+  },
+  "openai-how-to-connect-ai-usage-to-business-value": {
+    "text": "AI 사용과 사업 성과를 연결해 평가하는 방법을 설명합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/how-to-connect-ai-usage-to-business-value"
+  },
+  "openai-unlocking-new-ways-of-working": {
+    "text": "AI로 일하는 방식이 어떻게 바뀌는지 살펴봅니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/unlocking-new-ways-of-working"
+  },
+  "openai-reimagining-advertising-with-ai": {
+    "text": "AI를 활용한 광고의 새로운 방향을 설명합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/reimagining-advertising-with-ai"
+  },
+  "openai-using-codex-chatgpt-to-search-for-new-antimicrobials": {
+    "text": "연구자가 Codex와 ChatGPT로 항균 분자 후보를 탐색한 사례입니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials"
+  },
+  "openai-put-data-to-work": {
+    "text": "더 많은 사람이 데이터를 업무에 활용하도록 돕는 내용을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/put-data-to-work"
+  },
+  "openai-scaling-storage-one-billion-users-part-one": {
+    "text": "10억 명 이상의 ChatGPT 이용자를 지원하기 위한 온라인 저장소 확장 과정을 공유합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/scaling-storage-one-billion-users-part-one"
+  },
+  "openai-introducing-gpt-live-1-in-the-api": {
+    "text": "API에서 GPT-Live-1로 자연스러운 음성 경험을 구현할 수 있습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-in-the-api"
+  },
+  "openai-expanding-ai-access-us-government": {
+    "text": "미국 정부 조직의 AI 접근성과 사이버 방어 지원을 확대합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/expanding-ai-access-us-government"
+  },
+  "openai-introducing-chatgpt-financial-services": {
+    "text": "금융 서비스 분야를 위한 ChatGPT를 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/introducing-chatgpt-financial-services"
+  },
+  "openai-introducing-the-agents-api": {
+    "text": "Agents API를 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/introducing-the-agents-api"
+  },
+  "openai-paul-christiano-joins-openai-foundation-board": {
+    "text": "Paul Christiano가 OpenAI Foundation 이사회에 합류합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/paul-christiano-joins-openai-foundation-board"
+  },
+  "google-love-rendered-film": {
+    "text": "70년에 걸친 사랑 이야기를 장면별로 재현한 제작 사례입니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/love-rendered-film/"
+  },
+  "deepseek-2026-09-10-deepseek-v41-flash-release": {
+    "text": "DeepSeek-V4.1-Flash를 출시했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-release"
+  },
+  "openai-gpt-6-astra-next-generation-work": {
+    "text": "업무용 지능을 위한 GPT-6 Astra를 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/gpt-6-astra-next-generation-work"
+  },
+  "openai-codex-quantum-computing-experiments": {
+    "text": "GPT-5.6 Sol로 양자 컴퓨팅 실험을 지원하는 사례입니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/codex-quantum-computing-experiments"
+  },
+  "openai-ai-policy-window": {
+    "text": "AI 정책 수립의 기회와 필요한 대응을 다루는 글입니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/ai-policy-window"
+  },
+  "openai-teen-development-research-grants": {
+    "text": "AI와 청소년 발달에 관한 새 연구에 지원금을 제공합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/teen-development-research-grants"
+  },
+  "openai-introducing-chatgpt-images-2-5": {
+    "text": "ChatGPT Images 2.5를 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/introducing-chatgpt-images-2-5"
+  },
+  "openai-navier-stokes-solution": {
+    "text": "나비에–스토크스 밀레니엄 문제에 관한 글입니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/navier-stokes-solution"
+  },
+  "openai-supporting-journalism-from-classrooms-to-newsrooms": {
+    "text": "교실과 뉴스룸의 저널리즘을 지원하는 활동을 확대합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms"
+  },
+  "openai-the-work-now-within-reach": {
+    "text": "새롭게 수행할 수 있게 된 업무를 다루는 글입니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/the-work-now-within-reach"
+  },
+  "google-alphagenome-atlas": {
+    "text": "인간 DNA의 고해상도 지도 AlphaGenome Atlas를 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas/"
+  },
+  "openai-supporting-independent-journalism-in-ukraine": {
+    "text": "우크라이나의 독립 언론을 지원합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/supporting-independent-journalism-in-ukraine"
+  },
+  "google-ai-planet-accelerator-apac": {
+    "text": "아시아·태평양 지역의 친환경 AI 프로젝트 16개를 지원합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-apac/"
+  },
+  "openai-an-alien-mind": {
+    "text": "An Alien Mind라는 글을 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/an-alien-mind"
+  },
+  "openai-research-acceleration-view-inside-openai": {
+    "text": "OpenAI 내부에서 본 연구 가속화의 변화를 공유합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/research-acceleration-view-inside-openai"
+  },
+  "google-introducing-weathernext-3": {
+    "text": "글로벌 날씨 예측 AI 모델 WeatherNext 3를 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3/"
+  }
+}
