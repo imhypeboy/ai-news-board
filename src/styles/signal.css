@@ -187,3 +187,60 @@
 .site .detail-summary { margin: 0 0 14px; font-size: 1rem; font-weight: 400; line-height: 1.65; color: var(--sig-body); }
 .site .detail .detail-chips { margin: 18px 0 24px; }
 .site .update-preview .detail .detail-title { font-size: 1.375rem; }
+
+/* ═════════ B 절제된 제품 보드 (2026-11-05 채택, 상단 정렬) ═════════
+   낮은 대비의 표면과 일정한 패딩으로 묶고, 흐름은 핵심 카드만 표면을 가져요.
+   큰 그림자·네온·전면 blur는 쓰지 않아요. 시안 비교 기록: design-ab 브랜치 docs/design-ab/v2 */
+.site { --b-surface: #101115; --b-surface-2: #16181d; --b-edge: #23262c; --b-band: #17191e; }
+
+/* 흐름 제목 */
+.sig-title-short { font-size: 1.25rem; font-weight: 700; letter-spacing: -.2px; line-height: 1.4; }
+.sig-related-hint { display: none; }
+
+/* 상태는 '표시': 채움·테두리 없이 색 점 + 글자. 누를 수 있는 카드·연관 항목만 › 와 호버를 가져요 */
+.site .sig-meta .sig-status { display: inline-flex; align-items: center; gap: 6px; padding: 0; background: none; font-weight: 500; }
+.site .sig-meta .sig-status::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.site .sig-meta .status-available::before { background: #6b6f78; }
+.site .sig-card::after { content: '›'; position: absolute; right: 16px; top: 50%; transform: translateY(-50%); font-size: 1.375rem; color: var(--muted); line-height: 1; }
+.site .sig-related li > button::after { content: '›'; margin-left: auto; padding-left: 8px; color: var(--tone-4); }
+/* 주제 칩은 누를 수 없는 꼬리표: 테두리 없이 낮은 채움, 작은 모서리 */
+.site .sig-chips li { box-shadow: none; border-radius: 4px; background: #17191d; color: var(--muted); font-size: .8125rem; padding: 3px 7px; }
+@media (max-width: 959px) {
+  .site .sig-related-hint { display: inline-flex; align-items: center; min-height: 44px; margin-top: 4px; padding: 0 2px; font-size: .8125rem; color: var(--muted); text-decoration: underline; text-decoration-color: var(--tone-4); text-underline-offset: 4px; }
+}
+
+/* 핵심 카드 */
+.site .sig-card { position: relative; min-height: 128px; align-items: flex-start; padding: 20px 40px 20px 20px; border-radius: 16px; background: var(--b-surface-2); box-shadow: inset 0 0 0 1px var(--b-edge); }
+.site .sig-card .badge { width: 36px; height: 36px; border-radius: 10px; font-size: .875rem; }
+.site .sig-name { font-size: 1.125rem; }
+.site .sig-cause h3 { font-size: 1.0625rem; font-weight: 600; color: var(--sig-chip-text); }
+.site .sig-related strong { font-size: .9375rem; font-weight: 500; color: var(--sig-chip-text); }
+@media (hover: hover) and (pointer: fine) { .site .sig-card:hover { background: #1a1c22; } }
+
+/* 상단 정렬: 행마다 옅은 띠 구분선, 세 열을 같은 위 기준선에서 시작. 카드 높이를 맞춰
+   카드 아래 공간이 같은 리듬의 여백으로 보이게 하고, 연결선은 카드 가운데 높이(20 + 128/2)에 고정 */
+.site .sig-grid { align-items: stretch; row-gap: 0; }
+.site .sig-cell { padding: 20px 0 28px; border-top: 1px solid var(--b-band); }
+.site .sig-col-label { padding-bottom: 10px; }
+.site .sig-cause::after, .site .sig-card-cell::after { top: 84px; }
+.site .sig-cause::before { top: 78px; }
+.site .sig-card-cell.has-earlier::before { top: 79px; }
+
+/* 주요 소식·읽기 필터 */
+.site .news-ticker { margin-top: 12px; padding: 0 16px; border: 1px solid var(--b-edge); border-radius: 16px; background: var(--b-surface); min-height: 52px; }
+.site .reading-tabs button[aria-pressed=true] { background: var(--b-surface-2); box-shadow: inset 0 0 0 1px var(--b-edge); }
+
+/* 업데이트: 날짜 묶음 하나를 낮은 대비의 표면으로. 첫 행은 위 모서리, 마지막 행은 아래 모서리 */
+.site .index-list .date-divider { margin: 20px 0 8px; padding: 0 4px; border: 0; }
+.site .index-list { border-top: 0; }
+.site .index-list .update-wrap { background: var(--b-surface); border: 1px solid var(--b-edge); border-top: 0; border-bottom: 1px solid #1b1d22; border-radius: 0; }
+.site .index-list .date-divider + .update-wrap { border-top: 1px solid var(--b-edge); border-radius: 16px 16px 0 0; }
+.site .index-list .update-wrap:has(+ .date-divider), .site .index-list .update-wrap:last-child { border-bottom-color: var(--b-edge); border-radius: 0 0 16px 16px; }
+.site .index-list .date-divider + .update-wrap:has(+ .date-divider), .site .index-list .date-divider + .update-wrap:last-child { border-radius: 16px; }
+.site .index-list .update-row { padding: 16px; }
+.site .index-list .row-title { font-size: 1rem; font-weight: 600; }
+.site .update-wrap.is-selected { background: var(--b-surface-2); }
+@media (min-width: 960px) {
+  .site .update-preview { background: var(--b-surface); border-color: var(--b-edge); border-radius: 16px; }
+}
+.site .mobile-update-sheet, .site .mobile-update-sheet .sheet-header { background: var(--b-surface-2); }
