@@ -22,6 +22,18 @@ describe('product changes', () => {
     expect(productTracks([carbon], changes, [{...argon, date: '2026-11-04'}])[0]?.events[0]?.previous).toBeUndefined();
   });
 
+  it('shows a horizontal rail only when a linked pair is in the same product group', () => {
+    const settings = {initialView: 'flow' as const, statuses: {}, sourceNames: {}, today: '2026-11-04', now: '2026-11-04T00:00:00Z'};
+    const paired = renderToStaticMarkup(createElement(Board, {...settings, items: [carbon, argon]}));
+    expect(paired).toContain('class="product-events product-rail"');
+    expect(paired).toContain('변화 2건');
+    expect(paired).toContain('All rights reserved.');
+    expect(paired).not.toContain('최근 14일 집계');
+    expect(paired).not.toContain('자동 이동 일시정지');
+    const single = renderToStaticMarkup(createElement(Board, {...settings, items: [carbon]}));
+    expect(single).not.toContain('class="product-events product-rail"');
+  });
+
   it('renders the availability distinction and all four fields on the flow deep link', () => {
     const html = renderToStaticMarkup(createElement(Board, {
       initialView: 'flow', items: [carbon], statuses: {}, sourceNames: {}, today: '2026-11-04', now: '2026-11-04T00:00:00Z',

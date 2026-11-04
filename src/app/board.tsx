@@ -63,7 +63,6 @@ export default function Board({items, statuses, sourceNames, today, now, initial
   }, []);
 
   const alerts = collectionAlerts(statuses, sourceNames, now);
-  const recent = items.filter(item => item.date >= shift(today, -13) && item.date <= today);
   const cutoff = period === 'all' ? '' : shift(today, 1 - Number(period));
   const term = query.trim().toLocaleLowerCase();
   const scoped = items.filter(item =>
@@ -79,7 +78,9 @@ export default function Board({items, statuses, sourceNames, today, now, initial
   const dateCounts: Record<string, number> = {};
   for (const item of filtered) dateCounts[item.date] = (dateCounts[item.date] ?? 0) + 1;
   const tracks = view === 'flow' ? productTracks(filtered, changes, items) : [];
-  const active = filtered.find(item => item.id === selected) ?? tracks[0]?.events[0]?.item ?? visible[0];
+  const firstTrack = tracks[0];
+  const latestEvent = firstTrack?.events[firstTrack.events.length - 1];
+  const active = filtered.find(item => item.id === selected) ?? latestEvent?.item ?? visible[0];
 
   useEffect(() => {
     document.getElementById('update-preview')?.scrollTo({top: 0});
@@ -87,8 +88,10 @@ export default function Board({items, statuses, sourceNames, today, now, initial
   useEffect(() => {
     if (!jump) return;
     const row = trigger(jump.id);
+    const disclosure = row?.closest<HTMLDetailsElement>('details');
+    if (disclosure) disclosure.open = true;
     row?.focus({preventScroll: true});
-    row?.scrollIntoView({behavior: jump.keyboard || window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'nearest'});
+    row?.scrollIntoView({behavior: jump.keyboard || window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'nearest', inline: 'start'});
     setJump(null);
   }, [jump]);
 
@@ -215,7 +218,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
       <div className="updates-layout">
         <div className="updates-results">
           {view === 'flow' ? <ProductFlow tracks={tracks} selectedId={wide ? active?.id : selected ?? undefined} wide={wide}
-            readIds={reading.readIds} newIds={reading.newIds} onSelect={select} renderInline={detailJump}
+            readIds={reading.readIds} newIds={reading.newIds} onSelect={select} renderDetailJump={detailJump}
             onPrevious={item => openItem(item, true, 'flow')}/> : <div className="index-list">
             {visible.map((item, index) => <Fragment key={item.id}>
               {(index === 0 || visible[index - 1]?.date !== item.date) && <div className="date-divider"><h3><time dateTime={item.date} title={item.date}>{formatDate(item.date)}</time></h3><span>{dateCounts[item.date]}건</span></div>}
@@ -240,7 +243,11 @@ export default function Board({items, statuses, sourceNames, today, now, initial
           {view === 'updates' && filtered.length > limit && <button className="load-more" onClick={() => setLimit(n => n + 8)}>더 보기 <span>{limit} / {filtered.length}</span></button>}
         </div>
         {active && <aside id="update-preview" className="update-preview" tabIndex={-1} aria-label="업데이트 상세" onKeyDown={e => {
-          if (e.key === 'Escape') trigger(active.id)?.focus({preventScroll: true});
+          if (e.key === 'Escape') {
+            const row = trigger(active.id);
+            const disclosure = row?.closest('details');
+            (disclosure && !disclosure.open ? disclosure.querySelector('summary') : row)?.focus({preventScroll: true});
+          }
         }}>
           <div className="preview-label">업데이트 상세</div>
           {detail(active, true)}
@@ -255,11 +262,10 @@ export default function Board({items, statuses, sourceNames, today, now, initial
         {mobileItem && detail(mobileItem, true)}
       </div>
     </dialog>
-    <details className="statistics"><summary>최근 14일 집계</summary><div><p><strong>{recent.length}</strong>공식 발표</p><p><strong>{COMPANIES.filter(c => recent.some(i => i.company === c)).length} / 5</strong>발표한 기업</p></div></details>
     {alerts.length > 0 && !noticeDismissed && <aside className="collection-notice" aria-label="수집 알림">
       <details><summary><span className="notice-dot"/>수집 상태 확인 · {alerts.length}곳</summary><div className="notice-body"><p role="status">일부 자료가 최신이 아닐 수 있습니다.</p><ul>{alerts.map(a => <li key={a.id}><strong>{a.name}</strong><span>{a.message}</span></li>)}</ul></div></details>
       <button onClick={() => setNoticeDismissed(true)} aria-label="수집 알림 닫기">×</button>
     </aside>}
-    <footer><small>AI INDEX · {today.slice(0, 4)}</small><a href="#top">맨 위로</a></footer>
+    <footer><small>© {today.slice(0, 4)} 강종호 · AI INDEX. All rights reserved. 사이트 디자인 및 자체 콘텐츠 무단 복제 금지.</small></footer>
   </main>;
 }

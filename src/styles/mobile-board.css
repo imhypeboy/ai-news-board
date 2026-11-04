@@ -62,8 +62,5 @@ html:has(.mobile-update-sheet[open]) { overflow: hidden; }
   .site .index-list { grid-template-columns: repeat(auto-fit, minmax(min(100%, max(10.25rem, calc((100% - 10px) / 2))), 1fr)); }
 }
 @media (max-width: 700px) {
-  .site .ticker-mobile { display: flex; align-items: center; gap: 6px; overflow: hidden; }
-  .site .ticker-mobile > span { display: none; }
-  .site .ticker-mobile .ticker-headline { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
   .site .ticker-controls { flex-direction: row; }
 }
