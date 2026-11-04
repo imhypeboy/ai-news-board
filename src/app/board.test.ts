@@ -10,8 +10,10 @@ function render(items:Item[]){return renderToStaticMarkup(createElement(Board,{i
 describe('board content presentation',()=>{
   it('preserves Korean primary content, original attribution and source links',()=>{
     const html=render([item]);
-    expect(html).toContain('class="detail-title">'+item.summary+'</h3>');
-    expect(html).toContain('class="original-title">'+item.title+'</p>');
+    // 긴 한국어 요약은 제목이 아니라 본문으로, 제목은 검증된 한국어 제목이 없으면 원문 제목
+    expect(html).toContain('class="detail-title">'+item.title+'</h3>');
+    expect(html).toContain('class="detail-summary">'+item.summary+'</p>');
+    expect(html).not.toContain('class="original-title"');
     expect(html).toContain('href="'+item.url+'"');
     expect(html).not.toContain('설명은 아직');
   });

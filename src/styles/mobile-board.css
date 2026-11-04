@@ -64,19 +64,19 @@ html:has(.mobile-update-sheet[open]) { overflow: hidden; }
   .site .ticker-controls { flex-direction: row; }
 }
 
-/* Keep the update controls compact and separate them from the results. */
-.site [data-view="updates"] .reading-toolbar { margin: 0 0 10px; }
-.site [data-view="updates"] .company-tabs { margin-bottom: 10px; }
-.site [data-view="updates"] .filters { gap: 8px; }
-.site [data-view="updates"] .filters :is(select, input) { min-height: 44px; padding-block: 8px; }
-.site [data-view="updates"] .search { flex: 0 1 15rem; }
-.site [data-view="updates"] .updates-layout { margin-top: 16px; }
+/* 업데이트·변화 흐름이 같은 조작부 규칙(검색 폭 15rem 상한 등)을 써요. */
+.site .updates .reading-toolbar { margin: 0 0 10px; }
+.site .updates .company-tabs { margin-bottom: 10px; }
+.site .updates .filters { gap: 8px; }
+.site .updates .filters :is(select, input) { min-height: 44px; padding-block: 8px; }
+.site .updates .search { flex: 0 1 15rem; }
+.site .updates .updates-layout { margin-top: 16px; }
 
 @media (min-width: 960px) {
-  .site [data-view="updates"] .updates-layout { column-gap: 24px; }
-  .site [data-view="updates"] .update-row { row-gap: 6px; }
+  .site .updates .updates-layout { column-gap: 24px; }
+  .site .updates .update-row { row-gap: 6px; }
 }
 
 @media (max-width: 700px) {
-  .site [data-view="updates"] .search { flex-basis: min(15rem, calc(100% - 65px)); width: min(100%, 15rem); }
+  .site .updates .search { flex-basis: min(15rem, calc(100% - 65px)); width: min(100%, 15rem); }
 }

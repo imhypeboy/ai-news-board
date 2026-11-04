@@ -150,7 +150,7 @@
 
 /* 상세 내용 */
 .detail-kicker { color: var(--sig-chip-text); font-size: 1.0625rem; margin-bottom: 6px; }
-.site .detail .detail-title { font-size: 1.75rem; font-weight:700; letter-spacing: -.3px; line-height: 1.35; margin: 0 0 12px; }
+.site .detail .detail-title { font-size: 1.5rem; font-weight:700; letter-spacing: -.3px; line-height: 1.35; margin: 0 0 12px; }
 .detail-status { font-weight:700; }
 .site .detail .detail-meta { display: flex; justify-content: flex-start; align-items: center; gap: 8px; flex-wrap: wrap; color: var(--muted); font-size: .9375rem; margin-bottom: 30px; }
 .site .detail .detail-meta time { margin-left: 0; }
@@ -179,3 +179,11 @@
 .site .detail .read-action[aria-pressed=true] { color: var(--sig-body); }
 .site .detail .detail-source a { background: var(--sig-body); color: #111216; font-weight:600; }
 .site .mobile-update-sheet .previous-change { color: var(--sig-blue); }
+
+/* 상세: 회사·날짜 → 짧은 제목 → 일반 본문 요약 → 사용법 → 출처 */
+.site .detail .detail-meta { margin-bottom: 10px; }
+.site .detail .detail-title { margin-bottom: 8px; overflow-wrap: anywhere; word-break: keep-all; }
+.site .detail .original-title { margin: 0 0 14px; font-size: .8125rem; }
+.site .detail-summary { margin: 0 0 14px; font-size: 1rem; font-weight: 400; line-height: 1.65; color: var(--sig-body); }
+.site .detail .detail-chips { margin: 18px 0 24px; }
+.site .update-preview .detail .detail-title { font-size: 1.375rem; }
