@@ -37,14 +37,18 @@ async function fetchText(url: string): Promise<string> {
 // 새 발표에 한국어 한 줄 요약을 붙여요. ANTHROPIC_API_KEY가 없거나 한 건이 실패해도 수집은 계속돼요.
 // - 원문은 요약 입력으로만 쓰고 저장하지 않아요. 모델에는 도구를 주지 않고, 결과는 cleanSummary를 통과해야 저장해요.
 // - 한 페이지에 여러 발표가 있는 주소(#앵커)는 다른 발표가 섞이지 않게 제목만 넘겨요.
+// - 요청마다 30초 제한. 인증·권한·결제 오류면 남은 요약을 멈춰요 (같은 오류가 반복될 뿐이라).
+// - 로그에는 오류 종류와 토큰 수만 남기고 키와 원문은 남기지 않아요.
 async function summarize(items: Item[]): Promise<number> {
   if (!process.env.ANTHROPIC_API_KEY) {
     console.log('요약 건너뜀: ANTHROPIC_API_KEY 없음');
     return 0;
   }
   const briefIds = new Set(Object.keys(readJson<Record<string, unknown>>(BRIEFS, {})));
-  const client = new Anthropic();
+  const client = new Anthropic({ timeout: 30_000, maxRetries: 1 });
   let done = 0;
+  let inputTokens = 0;
+  let outputTokens = 0;
   for (const item of needsSummary(items, briefIds)) {
     try {
       let article: string | null = null;
@@ -62,6 +66,8 @@ async function summarize(items: Item[]): Promise<number> {
         output_config: { effort: 'low', format: { type: 'json_schema', schema: SUMMARY_SCHEMA } },
         messages: [{ role: 'user', content: summaryPrompt(item, article) }],
       });
+      inputTokens += response.usage.input_tokens;
+      outputTokens += response.usage.output_tokens;
       if (response.stop_reason !== 'end_turn') throw new Error(`stop_reason ${response.stop_reason}`);
       const block = response.content.find((b) => b.type === 'text');
       const summary = cleanSummary(block?.type === 'text' ? (JSON.parse(block.text) as { summary?: unknown }).summary : null);
@@ -69,10 +75,16 @@ async function summarize(items: Item[]): Promise<number> {
       item.summary = summary;
       done++;
     } catch (error) {
-      console.log(`요약 실패 ${item.id}: ${error instanceof Error ? error.message : String(error)}`);
+      const billing = error instanceof Anthropic.BadRequestError && /credit|billing/i.test(error.message);
+      if (error instanceof Anthropic.AuthenticationError || error instanceof Anthropic.PermissionDeniedError || billing) {
+        console.log(`요약 중단: ${error.constructor.name} (HTTP ${error.status}) — 키·권한·결제 상태를 확인하세요`);
+        break;
+      }
+      const kind = error instanceof Anthropic.APIError ? `${error.constructor.name} (HTTP ${error.status ?? '-'})` : error instanceof Error ? error.message : 'unknown';
+      console.log(`요약 실패 ${item.id}: ${kind}`);
     }
   }
-  console.log(`요약: ${done}건`);
+  console.log(`요약: ${done}건 · 입력 ${inputTokens} / 출력 ${outputTokens} 토큰`);
   return done;
 }
 
