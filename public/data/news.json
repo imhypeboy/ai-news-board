@@ -1,11 +1,31 @@
 [
  {
+  "id": "openai-accelerating-engineering-for-the-physical-world",
+  "company": "openai",
+  "title": "Accelerating engineering for the physical world",
+  "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
+  "date": "2026-11-03",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "openai-grid-protectors-program",
   "company": "openai",
   "title": "Introducing the Grid Protectors Program",
   "url": "https://openai.com/index/grid-protectors-program",
   "date": "2026-11-03",
   "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-jill-hazelbaker-chief-corporate-affairs-officer",
+  "company": "openai",
+  "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
+  "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
+  "date": "2026-11-03",
+  "kind": "company",
   "source": "openai-news",
   "summary": null
  },
@@ -220,6 +240,16 @@
   "summary": null
  },
  {
+  "id": "openai-introducing-gpt-6-1-terra",
+  "company": "openai",
+  "title": "Introducing GPT-6.1 Terra",
+  "url": "https://openai.com/index/introducing-gpt-6-1-terra",
+  "date": "2026-10-27",
+  "kind": "model",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "openai-oracle-apps-in-chatgpt",
   "company": "openai",
   "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
@@ -286,16 +316,6 @@
   "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
   "date": "2026-10-26",
   "kind": "policy",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-introducing-gpt-6-1-terra",
-  "company": "openai",
-  "title": "Introducing GPT-6.1 Terra",
-  "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-  "date": "2026-10-26",
-  "kind": "model",
   "source": "openai-news",
   "summary": null
  },
@@ -1537,16 +1557,6 @@
   "date": "2026-09-06",
   "kind": "research",
   "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "google-introducing-weathernext-3",
-  "company": "google",
-  "title": "Introducing WeatherNext 3, our most advanced and accurate global weather AI model",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3/",
-  "date": "2026-09-04",
-  "kind": "research",
-  "source": "google-deepmind",
   "summary": null
  }
 ]
