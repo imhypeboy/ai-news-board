@@ -1,0 +1,120 @@
+import { useEffect, useRef, useState, type UIEvent } from 'react';
+import { AVAILABILITY_NAME, type ProductEvent, type ProductTrack } from '../lib/changes.ts';
+import { COMPANY_NAME, KIND_NAME, type Company, type Item } from '../lib/types.ts';
+import CompanyBadge from './company-badge';
+import { relativeDay } from './relative-day';
+
+type Props = {
+  tracks: ProductTrack[];
+  today: string;
+  checked: number;
+  company: Company | 'all';
+  companies: readonly Company[];
+  onCompany: (company: Company | 'all') => void;
+  readIds: Set<string>;
+  newIds: Set<string>;
+  onSelect: (item: Item) => void;
+};
+
+export const SIGNAL_HEADINGS = ['변화 주제를 정리했어요', '공식 발표에서 핵심 변화를 찾았어요', '함께 보면 좋은 변화예요'] as const;
+const COLUMN_NAMES = ['변화 주제', '핵심 변화', '연관 변화'] as const;
+const VISIBLE_RELATED = 2;
+
+/** 한 줄의 연관 변화: 같은 제품의 이전 발표(최신순) → 같은 회사의 다른 제품 최신 발표 */
+export function relatedEvents(track: ProductTrack, tracks: ProductTrack[]): ProductEvent[] {
+  const earlier = track.events.slice(0, -1).reverse();
+  const siblings = tracks.filter(other => other.id !== track.id && other.company === track.company).map(other => other.events[other.events.length - 1]!);
+  return [...earlier, ...siblings];
+}
+
+function Row({track, tracks, today, readIds, newIds, onSelect}: {track: ProductTrack} & Omit<Props, 'checked' | 'company' | 'companies' | 'onCompany'>) {
+  const [expanded, setExpanded] = useState(false);
+  const latest = track.events[track.events.length - 1]!;
+  const {item, detail} = latest;
+  const chips = [...new Set(track.events.slice().reverse().map(event => event.detail.label))].slice(0, 3);
+  const related = relatedEvents(track, tracks);
+  const shown = expanded ? related : related.slice(0, VISIBLE_RELATED);
+  const mark = readIds.has(item.id) ? <small className="sig-read">읽음</small> : newIds.has(item.id) ? <small className="sig-new">새 소식</small> : null;
+
+  return <>
+    <div className="sig-cell sig-cause">
+      <h3>{KIND_NAME[item.kind]}</h3>
+      <ul className="sig-chips" aria-label="주요 변화">{chips.map(chip => <li key={chip}>{chip}</li>)}</ul>
+      <p className="sig-sources"><CompanyBadge company={track.company} size="xs"/>공식 발표 {track.events.length}건</p>
+    </div>
+    <div className={'sig-cell sig-card-cell' + (related.length ? ' has-related' : '')} id={'update-' + item.id}>
+      <button className="sig-card" data-select-update onClick={() => onSelect(item)} aria-haspopup="dialog" aria-controls="mobile-update-sheet">
+        <CompanyBadge company={track.company}/>
+        <span className="sig-card-body">
+          <span className="sig-card-top"><strong>{track.name}</strong><span className="sig-time">{mark}<time dateTime={item.date}>{relativeDay(item.date, today)}</time></span></span>
+          <span className="sig-line">{detail.label}</span>
+          <span className={'sig-status status-' + detail.status}>{AVAILABILITY_NAME[detail.status]}<span aria-hidden="true"> ›</span></span>
+        </span>
+      </button>
+    </div>
+    <div className="sig-cell sig-related">
+      {related.length ? <ul>
+        {shown.map(event => <li key={event.item.id}>
+          <button onClick={() => onSelect(event.item)} aria-haspopup="dialog" aria-controls="mobile-update-sheet">
+            <CompanyBadge company={event.item.company} size="sm"/>
+            <span><strong>{event.detail.product === track.name ? event.detail.label : event.detail.product}</strong>
+              <small className={'status-' + event.detail.status}>{AVAILABILITY_NAME[event.detail.status]} · {relativeDay(event.item.date, today)}</small></span>
+          </button>
+        </li>)}
+        {related.length > VISIBLE_RELATED && <li><button className="sig-more" aria-expanded={expanded} onClick={() => setExpanded(open => !open)}>
+          {expanded ? '접기' : `${related.length - VISIBLE_RELATED}개 더보기`}</button></li>}
+      </ul> : <p className="sig-empty">연관 변화 없음</p>}
+    </div>
+  </>;
+}
+
+export default function SignalFlow({tracks, today, checked, company, companies, onCompany, ...rest}: Props) {
+  const [column, setColumn] = useState(1);
+  const canvas = useRef<HTMLDivElement>(null);
+
+  function onScroll(event: UIEvent<HTMLDivElement>) {
+    const el = event.currentTarget;
+    const markers = Array.from(el.querySelectorAll<HTMLElement>('.sig-marker'));
+    const start = el.getBoundingClientRect().left;
+    let best = 0;
+    markers.forEach((marker, index) => {
+      if (Math.abs(marker.getBoundingClientRect().left - start) < Math.abs(markers[best]!.getBoundingClientRect().left - start)) best = index;
+    });
+    if (el.scrollLeft + el.clientWidth >= el.scrollWidth - 2 && el.scrollWidth > el.clientWidth) best = markers.length - 1;
+    setColumn(best);
+  }
+  function goTo(index: number, instant = false) {
+    const el = canvas.current;
+    const marker = el?.querySelectorAll<HTMLElement>('.sig-marker')[index];
+    if (!el || !marker || el.scrollWidth <= el.clientWidth) return;
+    const left = marker.getBoundingClientRect().left - el.getBoundingClientRect().left + el.scrollLeft - parseFloat(getComputedStyle(el).paddingLeft);
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollTo({left, behavior: instant || reduce ? 'instant' : 'smooth'});
+  }
+  // 좁은 화면에서는 캡처처럼 핵심 변화 카드 열에서 시작하고, 왼쪽으로 밀면 변화 주제가 보여요.
+  useEffect(() => {
+    goTo(1, true);
+  }, [tracks.length > 0]);
+
+  return <div className="signal-flow">
+    <div className="sig-head">
+      <p className="sig-spark"><span aria-hidden="true">✦</span> 공식 발표 {checked}건 확인</p>
+      <p className="sig-title" aria-live="polite">{SIGNAL_HEADINGS[column]}</p>
+      <p className="sig-title-wide">제품별 핵심 변화와 연관 발표를 한눈에 봐요</p>
+    </div>
+    <div className="sig-scopes" role="group" aria-label="기업 선택">
+      <button aria-pressed={company === 'all'} onClick={() => onCompany('all')}>전체</button>
+      {companies.map(c => <button key={c} aria-pressed={company === c} onClick={() => onCompany(c)}>{COMPANY_NAME[c]}</button>)}
+    </div>
+    <div className="sig-steps" role="group" aria-label="열 이동">
+      {COLUMN_NAMES.map((name, index) => <button key={name} aria-pressed={column === index} onClick={() => goTo(index)}>{name}</button>)}
+    </div>
+    {tracks.length > 0 && <div className="sig-canvas" ref={canvas} onScroll={onScroll} tabIndex={0} aria-label="변화 흐름. 옆으로 밀어 주제, 핵심 변화, 연관 변화를 볼 수 있어요">
+      <div className="sig-grid">
+        {COLUMN_NAMES.map(name => <span key={name} className="sig-marker" aria-hidden="true"/>)}
+        {COLUMN_NAMES.map(name => <span key={name} className="sig-col-label">{name}</span>)}
+        {tracks.map(track => <Row key={track.id} track={track} tracks={tracks} today={today} {...rest}/>)}
+      </div>
+    </div>}
+  </div>;
+}

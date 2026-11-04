@@ -4,12 +4,16 @@
 // - 모든 출처가 실패하면 파일을 바꾸지 않고 실패로 끝나요 (네트워크 장애로 데이터가 비지 않게).
 // - 웹 페이지 내용은 데이터일 뿐이에요. 제목·날짜·링크만 꺼내고 원문은 저장하지 않아요.
 import { readFileSync, writeFileSync } from 'node:fs';
+import Anthropic from '@anthropic-ai/sdk';
 import { mergeItems, sourceStatus } from '../src/lib/merge.ts';
 import { sources } from '../src/lib/sources/index.ts';
+import { cleanSummary, needsSummary, SUMMARY_SCHEMA, SUMMARY_SYSTEM, summaryPrompt } from '../src/lib/summary.ts';
+import { plainText } from '../src/lib/text.ts';
 import type { Item, SourceStatus } from '../src/lib/types.ts';
 
 const NEWS = new URL('../public/data/news.json', import.meta.url);
 const STATUS = new URL('../public/data/sources.json', import.meta.url);
+const BRIEFS = new URL('../src/lib/briefs.json', import.meta.url);
 const USER_AGENT = 'ai-news-board/1.0 (+https://github.com/imhypeboy/ai-news-board)';
 
 function readJson<T>(file: URL, fallback: T): T {
@@ -28,6 +32,48 @@ async function fetchText(url: string): Promise<string> {
   });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   return response.text();
+}
+
+// 새 발표에 한국어 한 줄 요약을 붙여요. ANTHROPIC_API_KEY가 없거나 한 건이 실패해도 수집은 계속돼요.
+// - 원문은 요약 입력으로만 쓰고 저장하지 않아요. 모델에는 도구를 주지 않고, 결과는 cleanSummary를 통과해야 저장해요.
+// - 한 페이지에 여러 발표가 있는 주소(#앵커)는 다른 발표가 섞이지 않게 제목만 넘겨요.
+async function summarize(items: Item[]): Promise<number> {
+  if (!process.env.ANTHROPIC_API_KEY) {
+    console.log('요약 건너뜀: ANTHROPIC_API_KEY 없음');
+    return 0;
+  }
+  const briefIds = new Set(Object.keys(readJson<Record<string, unknown>>(BRIEFS, {})));
+  const client = new Anthropic();
+  let done = 0;
+  for (const item of needsSummary(items, briefIds)) {
+    try {
+      let article: string | null = null;
+      if (!item.url.includes('#')) {
+        try {
+          article = plainText((await fetchText(item.url)).replace(/<(script|style|noscript)[\s\S]*?<\/\1>/gi, ' '));
+        } catch {
+          article = null;
+        }
+      }
+      const response = await client.messages.create({
+        model: 'claude-haiku-5-5',
+        max_tokens: 1024,
+        system: SUMMARY_SYSTEM,
+        output_config: { effort: 'low', format: { type: 'json_schema', schema: SUMMARY_SCHEMA } },
+        messages: [{ role: 'user', content: summaryPrompt(item, article) }],
+      });
+      if (response.stop_reason !== 'end_turn') throw new Error(`stop_reason ${response.stop_reason}`);
+      const block = response.content.find((b) => b.type === 'text');
+      const summary = cleanSummary(block?.type === 'text' ? (JSON.parse(block.text) as { summary?: unknown }).summary : null);
+      if (!summary) throw new Error('형식 검사 실패');
+      item.summary = summary;
+      done++;
+    } catch (error) {
+      console.log(`요약 실패 ${item.id}: ${error instanceof Error ? error.message : String(error)}`);
+    }
+  }
+  console.log(`요약: ${done}건`);
+  return done;
 }
 
 async function main() {
@@ -55,6 +101,7 @@ async function main() {
   }
 
   const merged = mergeItems(previous, fresh, now);
+  await summarize(merged);
   writeFileSync(NEWS, JSON.stringify(merged, null, 1) + '\n');
   writeFileSync(STATUS, JSON.stringify(status, null, 1) + '\n');
   console.log(`저장: ${merged.length}건 (이번에 읽은 항목 ${fresh.length}건)`);

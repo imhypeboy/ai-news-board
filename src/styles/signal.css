@@ -1,0 +1,171 @@
+/* 변화 흐름: 주제 → 핵심 변화 → 연관 변화의 3열 가로 흐름과 하단 상세 시트 */
+:root {
+  --sig-card: #1b1c21;
+  --sig-chip: #26272d;
+  --sig-chip-text: #b4b6bf;
+  --sig-line: #3a3b42;
+  --sig-blue: #4b8ef7;
+  --sig-amber: #f2b24c;
+  --sig-violet: #b39cff;
+  --sig-red: #f2555f;
+  --sig-col: min(calc(100vw - 92px), 22rem);
+  --sig-gap: 52px;
+}
+
+.status-available { color: var(--sig-blue); }
+.status-preview { color: var(--sig-amber); }
+.status-limited { color: var(--sig-violet); }
+.status-deprecated { color: var(--sig-red); }
+
+/* 회사 배지 (로고 대신 첫 글자) */
+.badge { display: inline-grid; place-items: center; flex-shrink: 0; width: 56px; height: 56px; border-radius: 18px; font-weight: 800; font-size: 1.375rem; color: #fff; background: #3a3b42; }
+.badge-sm { width: 36px; height: 36px; border-radius: 11px; font-size: .9375rem; }
+.badge-xs { width: 24px; height: 24px; border-radius: 50%; font-size: .75rem; }
+.badge-openai { background: #26614f; }
+.badge-anthropic { background: #8c4b30; }
+.badge-google { background: #2f56c9; }
+.badge-xai { background: #4b4c55; }
+.badge-deepseek { background: #3b4fc0; }
+
+/* 머리말 */
+.signal-flow { margin-top: 4px; }
+.sig-head { margin-bottom: 18px; }
+.sig-spark { font-size: 1rem; font-weight: 700; color: var(--sig-blue); margin-bottom: 6px; }
+.sig-title, .sig-title-wide { word-break: keep-all; font-size: clamp(1.375rem, 5.6vw, 1.75rem); font-weight: 750; letter-spacing: -.5px; line-height: 1.35; }
+.sig-title-wide { display: none; }
+.sig-scopes { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 0 0 8px; padding-bottom: 2px; }
+.sig-scopes::-webkit-scrollbar { display: none; }
+.sig-scopes button { flex-shrink: 0; min-height: 44px; padding: 0 18px; border-radius: 14px; color: var(--muted); font-size: 1rem; font-weight: 600; }
+.sig-scopes button[aria-pressed=true] { background: var(--sig-card); color: var(--text); }
+.sig-steps { display: flex; gap: 6px; margin-bottom: 4px; }
+.sig-steps button { min-height: 44px; padding: 0 4px; margin-right: 10px; font-size: .8125rem; color: var(--muted); border-bottom: 2px solid transparent; }
+.sig-steps button[aria-pressed=true] { color: var(--text); border-bottom-color: var(--text); }
+
+/* 가로로 미는 3열 캔버스 */
+.sig-canvas {
+  overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory; scroll-padding-inline: 20px;
+  margin: 0 -20px; padding: 8px 20px 28px;
+  scrollbar-width: none;
+}
+.sig-canvas::-webkit-scrollbar { display: none; }
+.sig-canvas:focus-visible { outline-offset: -2px; }
+.sig-grid {
+  display: grid; width: max-content;
+  grid-template-columns: repeat(3, var(--sig-col));
+  column-gap: var(--sig-gap); row-gap: 22px;
+  align-items: center;
+}
+.sig-marker { height: 0; scroll-snap-align: start; }
+.sig-col-label { display: none; font-size: .8125rem; color: var(--muted); }
+.sig-cell { position: relative; min-width: 0; }
+
+/* 1열: 변화 주제 */
+.sig-cause { padding: 4px 0; }
+.sig-cause h3 { font-size: 1.375rem; font-weight: 700; letter-spacing: -.3px; margin-bottom: 12px; }
+.sig-chips, .detail-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.sig-chips li, .detail-chips li { padding: 6px 10px; border-radius: 9px; background: var(--sig-chip); color: var(--sig-chip-text); font-size: .9375rem; line-height: 1.35; overflow-wrap: anywhere; }
+.sig-sources { display: flex; align-items: center; gap: 8px; margin-top: 14px; font-size: .9375rem; color: var(--muted); }
+.sig-cause::after {
+  content: ''; position: absolute; top: 50%; right: calc(-1 * var(--sig-gap) + 6px); width: calc(var(--sig-gap) - 12px); height: 1.5px;
+  background: var(--sig-line);
+}
+.sig-cause::before {
+  content: ''; position: absolute; top: calc(50% - 6px); right: calc(-1 * var(--sig-gap) + var(--sig-gap) - 22px); width: 12px; height: 12px;
+  border-radius: 50%; background: #55565e; box-shadow: 0 0 0 6px #23242a;
+}
+
+/* 2열: 핵심 변화 카드 */
+.sig-card {
+  width: 100%; min-height: 44px; display: flex; gap: 14px; align-items: flex-start; text-align: left;
+  padding: 22px 20px; border-radius: 26px; background: var(--sig-card);
+  transition: transform .16s ease, background-color .16s ease;
+}
+.sig-card:active { transform: scale(.98); }
+.sig-card-body { display: grid; gap: 6px; min-width: 0; flex: 1; }
+.sig-card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.sig-card-top strong { font-size: 1.25rem; font-weight: 650; letter-spacing: -.3px; overflow-wrap: anywhere; }
+.sig-time { display: flex; gap: 6px; flex-shrink: 0; color: var(--muted); font-size: .9375rem; }
+.sig-new { color: var(--sig-blue); font-size: .75rem; }
+.sig-read { font-size: .75rem; }
+.sig-line { color: var(--sig-chip-text); font-size: 1rem; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.sig-status { font-size: 1.0625rem; font-weight: 650; }
+.sig-card-cell.has-related::after {
+  content: ''; position: absolute; top: 50%; right: calc(-1 * var(--sig-gap) + 8px); width: calc(var(--sig-gap) - 16px); height: 1.5px; background: #6b6c74;
+}
+.sig-card-cell.has-related::before {
+  content: ''; position: absolute; top: calc(50% - 5px); right: calc(-1 * var(--sig-gap) + 8px); width: 10px; height: 10px;
+  border-top: 1.5px solid #6b6c74; border-right: 1.5px solid #6b6c74; transform: rotate(45deg); transform-origin: center;
+}
+
+/* 3열: 연관 변화 */
+.sig-related ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.sig-related li > button { width: 100%; min-height: 52px; display: flex; align-items: center; gap: 12px; text-align: left; padding: 6px 4px; border-radius: 12px; }
+.sig-related li > button > span { display: grid; gap: 1px; min-width: 0; }
+.sig-related strong { font-size: 1.0625rem; font-weight: 600; overflow-wrap: anywhere; }
+.sig-related small { font-size: .875rem; }
+.sig-related .sig-more { min-height: 44px; padding: 0 0 0 52px; color: var(--muted); font-size: .9375rem; }
+.sig-empty { color: var(--tone-4); font-size: .875rem; }
+
+@media (hover: hover) and (pointer: fine) {
+  .sig-card:hover { background: #22232a; }
+  .sig-related li > button:hover, .sig-scopes button:hover { background: var(--sig-chip); }
+}
+@media (max-width: 420px) {
+  .sig-card { padding: 20px 18px; gap: 12px; }
+  .sig-card .badge-md { width: 48px; height: 48px; border-radius: 15px; font-size: 1.25rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sig-card { transition: none; }
+  .sig-card:active { transform: none; }
+}
+
+/* 넓은 화면: 세 열을 한 번에 */
+@media (min-width: 960px) {
+  :root { --sig-col: 1fr; --sig-gap: 64px; }
+  .sig-title { display: none; }
+  .sig-title-wide { display: block; }
+  .sig-steps { display: none; }
+  .sig-canvas { overflow: visible; margin: 0; padding: 8px 0 32px; }
+  .sig-grid { width: auto; grid-template-columns: minmax(0, .95fr) minmax(0, 1.15fr) minmax(0, .9fr); }
+  .sig-marker { display: none; }
+  .sig-col-label { display: block; }
+}
+
+/* 하단 상세 시트 */
+.site .mobile-update-sheet { background: var(--sig-card); border: 0; border-radius: 28px 28px 0 0; }
+.site .mobile-update-sheet .sheet-content { padding: 0 24px calc(28px + env(safe-area-inset-bottom)); }
+.site .mobile-update-sheet .sheet-header { justify-content: flex-end; border: 0; background: var(--sig-card); margin: 0; min-height: 60px; }
+.sheet-handle { position: absolute; left: 50%; top: 10px; width: 44px; height: 5px; margin-left: -22px; border-radius: 3px; background: #45464d; }
+.site .sheet-close { width: 44px; height: 44px; padding: 0; font-size: 1.875rem; font-weight: 300; line-height: 1; color: var(--sig-chip-text); }
+@media (min-width: 960px) {
+  .site .mobile-update-sheet { inset: 0; margin: auto; border-radius: 28px; max-height: min(86dvh, 52rem); }
+  .sheet-handle { display: none; }
+}
+
+/* 상세 내용 */
+.detail-kicker { color: var(--sig-chip-text); font-size: 1.0625rem; margin-bottom: 6px; }
+.site .detail .detail-title { font-size: 1.75rem; font-weight: 750; letter-spacing: -.6px; line-height: 1.3; margin: 0 0 12px; }
+.detail-status { font-weight: 750; }
+.site .detail .detail-meta { display: flex; justify-content: flex-start; align-items: center; gap: 8px; flex-wrap: wrap; color: var(--muted); font-size: .9375rem; margin-bottom: 30px; }
+.site .detail .detail-meta time { margin-left: 0; }
+.site .detail .detail-meta time::before { content: '·'; margin-right: 8px; }
+.detail-why { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.detail-why h4 { font-size: 1.375rem; font-weight: 750; letter-spacing: -.4px; margin: 0; }
+.detail-why span { color: var(--muted); font-size: .875rem; flex-shrink: 0; }
+.site .detail-points { margin: 0 0 18px; padding-left: 1.2em; display: grid; gap: 14px; color: #dcdde2; font-size: 1.0625rem; line-height: 1.65; }
+.detail-points li::marker { color: var(--muted); }
+.detail-points strong { display: block; font-size: .8125rem; font-weight: 650; color: var(--muted); margin-bottom: 2px; }
+.site .detail .original-title { color: var(--muted); font-size: .875rem; margin: 0 0 14px; }
+.detail-chips { margin-bottom: 28px; }
+.site .detail .usage { border-top: 1px solid var(--line); padding-top: 24px; margin: 0 0 24px; }
+.site .detail .usage h4 { font-size: 1.125rem; font-weight: 700; margin: 0 0 10px; }
+.site .detail .usage ol { padding-left: 1.3em; margin: 0 0 10px; display: grid; gap: 8px; line-height: 1.6; color: #dcdde2; }
+.site .detail .usage p { color: var(--muted); font-size: .875rem; line-height: 1.6; }
+.detail-source { display: flex; align-items: center; gap: 12px; padding: 18px 0; border-top: 1px solid var(--line); }
+.site .detail-source .badge { flex: 0 0 36px; width: 36px; padding: 0; }
+.detail-source > span { display: grid; gap: 2px; flex: 1; min-width: 0; }
+.detail-source strong { font-size: 1.0625rem; }
+.detail-source small { color: var(--muted); font-size: .8125rem; }
+.site .detail .detail-source a { flex-shrink: 0; margin: 0; min-height: 44px; display: inline-flex; align-items: center; padding: 0 14px; border-radius: 12px; background: var(--sig-chip); font-size: .875rem; color: var(--text); text-decoration: none; }
+.site .detail .read-action { width: 100%; text-align: center; margin-top: 4px; }

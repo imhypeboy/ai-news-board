@@ -34,6 +34,8 @@ jobs:
       - run: npm ci
       - name: Collect
         run: npm run collect
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - name: Validate
         run: |
           npm test

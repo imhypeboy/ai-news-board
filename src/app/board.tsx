@@ -7,7 +7,7 @@ import { selectMajorNews } from '../lib/major-news.ts';
 import { headline, searchableText } from '../lib/presentation.ts';
 import { COMPANIES, COMPANY_NAME, KINDS, KIND_NAME, type Company, type Item, type SourceStatus } from '../lib/types.ts';
 import NewsTicker from './news-ticker';
-import ProductFlow from './product-flow';
+import SignalFlow from './signal-flow';
 import UpdateDetail from './update-detail';
 import { useReadingState } from './use-reading-state';
 
@@ -95,7 +95,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
     setJump(null);
   }, [jump]);
 
-  const mobileItem = wide ? undefined : filtered.find(item => item.id === selected);
+  const mobileItem = wide && view === 'updates' ? undefined : filtered.find(item => item.id === selected);
   useEffect(() => {
     const dialog = sheet.current;
     if (!dialog) return;
@@ -143,7 +143,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
     setJump({id: item.id, keyboard});
   }
   function select(item: Item) {
-    setSelected(!wide && selected === item.id ? null : item.id);
+    setSelected(!wide && view === 'updates' && selected === item.id ? null : item.id);
   }
   function closeSheet() {
     sheet.current?.close();
@@ -152,7 +152,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
   }
   function detail(item: Item, panel = false) {
     const previous = productTracks([item], changes, items)[0]?.events[0]?.previous;
-    return <UpdateDetail item={item} panel={panel} sourceName={sourceNames[item.source]} previous={previous}
+    return <UpdateDetail item={item} today={today} panel={panel} sourceName={sourceNames[item.source]} previous={previous}
       onPrevious={entry => openItem(entry, true, 'flow')} ready={reading.ready} read={reading.readIds.has(item.id)}
       onRead={() => {
         reading.toggle(item.id);
@@ -181,7 +181,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
     <NewsTicker items={selectMajorNews(items, today)} label={headline} onSelect={openItem}/>
     <section className="updates section" id="updates">
       <span id="flow" className="view-anchor" aria-hidden="true"/>
-      <div className="section-head"><h1>{view === 'flow' ? '제품 변화 흐름' : '최신 업데이트'}</h1><time dateTime={today}>{today.replace(/-/g, '.')}</time></div>
+      <div className={'section-head' + (view === 'flow' ? ' sr-only' : '')}><h1>{view === 'flow' ? '제품 변화 흐름' : '최신 업데이트'}</h1><time dateTime={today}>{today.replace(/-/g, '.')}</time></div>
       <div className="view-tabs" role="group" aria-label="보기 전환">
         <button aria-pressed={view === 'updates'} onClick={() => switchView('updates')}>업데이트</button>
         <button aria-pressed={view === 'flow'} onClick={() => switchView('flow')}>변화 흐름</button>
@@ -199,10 +199,10 @@ export default function Board({items, statuses, sourceNames, today, now, initial
         <div className="result-count" aria-live="polite">{view === 'flow' ? '검토한 변화 ' : ''}{filtered.length}건</div>
       </div>
       <div className="mobile-filter-panel" id="board-filters" data-open={filtersOpen}>
-        <div className="company-tabs" role="group" aria-label="기업 필터">
+        {view === 'updates' && <div className="company-tabs" role="group" aria-label="기업 필터">
           <button aria-pressed={company === 'all'} onClick={() => {clearSelection(); setCompany('all');}}>전체 기업</button>
           {COMPANIES.map(c => <button key={c} aria-pressed={company === c} onClick={() => {clearSelection(); setCompany(c);}}>{COMPANY_NAME[c]}</button>)}
-        </div>
+        </div>}
         <div className="filters">
           <label><span className="sr-only">기간</span><select value={mode === 'new' ? 'all' : period} disabled={mode === 'new'} onChange={e => {clearSelection(); setPeriod(e.target.value);}}>
             <option value="7">최근 7일</option><option value="14">최근 14일</option><option value="30">최근 30일</option><option value="all">전체 기간</option>
@@ -217,8 +217,9 @@ export default function Board({items, statuses, sourceNames, today, now, initial
       {reading.ready && !reading.persistent && <p className="reading-notice" role="status">읽음 상태를 이 기기에 저장할 수 없습니다.</p>}
       <div className="updates-layout">
         <div className="updates-results">
-          {view === 'flow' ? <ProductFlow tracks={tracks} selectedId={wide ? active?.id : selected ?? undefined} wide={wide}
-            readIds={reading.readIds} newIds={reading.newIds} onSelect={select} renderDetailJump={detailJump}
+          {view === 'flow' ? <SignalFlow tracks={tracks} today={today} checked={items.length} company={company}
+            companies={COMPANIES.filter(c => items.some(entry => entry.company === c && changes[entry.id]))}
+            onCompany={next => {clearSelection(); setCompany(next);}} readIds={reading.readIds} newIds={reading.newIds} onSelect={select}
             /> : <div className="index-list">
             {visible.map((item, index) => <Fragment key={item.id}>
               {(index === 0 || visible[index - 1]?.date !== item.date) && <div className="date-divider"><h3><time dateTime={item.date} title={item.date}>{formatDate(item.date)}</time></h3><span>{dateCounts[item.date]}건</span></div>}
@@ -242,7 +243,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
           </div>}
           {view === 'updates' && filtered.length > limit && <button className="load-more" onClick={() => setLimit(n => n + 8)}>더 보기 <span>{limit} / {filtered.length}</span></button>}
         </div>
-        {active && <aside id="update-preview" className="update-preview" tabIndex={-1} aria-label="업데이트 상세" onKeyDown={e => {
+        {active && view === 'updates' && <aside id="update-preview" className="update-preview" tabIndex={-1} aria-label="업데이트 상세" onKeyDown={e => {
           if (e.key === 'Escape') {
             const row = trigger(active.id);
             const disclosure = row?.closest('details');
@@ -258,7 +259,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
       onCancel={event => {event.preventDefault(); closeSheet();}}
       onClick={event => {if (event.target === event.currentTarget) closeSheet();}}>
       <div className="sheet-content">
-        <div className="sheet-header"><span id="sheet-label">업데이트 상세</span><button type="button" onClick={closeSheet}>닫기</button></div>
+        <div className="sheet-header"><span className="sheet-handle" aria-hidden="true"/><span id="sheet-label" className="sr-only">업데이트 상세</span><button type="button" className="sheet-close" onClick={closeSheet} aria-label="닫기">×</button></div>
         {mobileItem && detail(mobileItem, true)}
       </div>
     </dialog>
