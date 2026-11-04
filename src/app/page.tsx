@@ -5,7 +5,8 @@ import { kstDate } from '../lib/date.ts';
 import type { Item, SourceStatus } from '../lib/types.ts';
 import Board from './board';
 
-export default function Page() {
+export default async function Page({searchParams}: {searchParams: Promise<{view?: string}>}) {
   const now = new Date();
-  return <Board items={news as Item[]} statuses={status as Record<string, SourceStatus>} sourceNames={Object.fromEntries(sources(now).map(s => [s.id, s.name]))} today={kstDate(now)} now={now.toISOString()} />;
+  const initialView = (await searchParams).view === 'flow' ? 'flow' : 'updates';
+  return <Board initialView={initialView} items={news as Item[]} statuses={status as Record<string, SourceStatus>} sourceNames={Object.fromEntries(sources(now).map(s => [s.id, s.name]))} today={kstDate(now)} now={now.toISOString()} />;
 }

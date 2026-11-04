@@ -1,0 +1,137 @@
+import type { Item } from './types.ts';
+
+export interface ChangeDetail {
+  product: string;
+  productId: string;
+  label: string;
+  changed: string;
+  audience: string;
+  where: string;
+  condition: string;
+  status: 'available'|'preview'|'limited'|'deprecated';
+  sourceUrl: string;
+  reviewedAt: string;
+  previousId?: string;
+  order?: number;
+}
+
+/** Editorial facts checked against the linked official announcement. No inferred benchmark scores. */
+export const changes:Record<string,ChangeDetail> = {
+  'google-edit-files-directly': {
+    product:'Gemini 앱',productId:'gemini-app',label:'파일 직접 편집',
+    changed:'대화에서 만든 문서·PDF 등을 미리 보고 직접 수정할 수 있습니다.',
+    audience:'Gemini 앱 이용자',where:'Gemini 웹·모바일',
+    condition:'PDF 편집은 웹·모바일, 문서·시트·슬라이드·코드 등 나머지 형식은 웹에서 지원합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly/',reviewedAt:'2026-11-04'
+  },
+  'google-immersive-explorations-student-hub': {
+    product:'Gemini 앱',productId:'gemini-app',label:'몰입형 학습 탐색',
+    changed:'시각 자료를 층별로 탐색하는 학습 라이브러리가 추가됐습니다.',
+    audience:'Gemini 이용자',where:'Gemini student hub의 Try immersive explorations',
+    condition:'한국어를 포함한 미지원 언어에서는 영어로 제공됩니다. 대화 내 접근과 음성 해설은 발표 당시 예정 기능입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub/',reviewedAt:'2026-11-04'
+  },
+  'google-connected-apps-one-place': {
+    product:'Connected Apps',productId:'google-connected-apps',label:'연동 플랫폼 프리뷰',
+    changed:'Search와 Gemini용 앱을 한곳에서 등록·테스트·제출할 수 있게 됩니다.',
+    audience:'앱 개발자',where:'Google Connected Console',
+    condition:'개발자 프리뷰입니다. 참여 개발자와 시장은 단계적으로 확대됩니다.',
+    status:'preview',sourceUrl:'https://blog.google/innovation-and-ai/technology/developers-tools/connected-apps-one-place/',reviewedAt:'2026-11-04'
+  },
+  'google-introducing-gemini-4-argon': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Argon 모델 공개',
+    changed:'복잡한 코딩·분석 등 여러 단계의 작업을 위한 Gemini 4 Argon을 공개했습니다.',
+    audience:'개발자·기업·Gemini 구독 이용자',where:'Gemini API·AI Studio·Gemini 앱 등',
+    condition:'제품마다 구독과 접근 조건이 다릅니다. API와 앱의 제공 조건을 구분해야 합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/',reviewedAt:'2026-11-04',order:0
+  },
+  'google-build-with-gemini-4-argon': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Argon 개발자 제공',
+    changed:'개발자가 Gemini 4 Argon을 앱과 개발 도구에서 사용할 수 있습니다.',
+    audience:'Gemini API 유료 등급 개발자·Google AI Ultra 이용자',where:'Google AI Studio·Android Studio·Antigravity',
+    condition:'API는 유료 등급으로 제공됩니다. 도구별 구독 조건이 적용됩니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/',reviewedAt:'2026-11-04',previousId:'google-introducing-gemini-4-argon',order:1
+  },
+  'google-gemini-4-argon-availability': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Argon 앱 제공',
+    changed:'Gemini 앱에서 Argon을 선택하고 작업을 맡길 수 있습니다.',
+    audience:'Google AI Pro·Ultra 구독자',where:'Gemini 앱',
+    condition:'Argon 및 작업 기능은 발표에 명시된 구독자를 대상으로 합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/',reviewedAt:'2026-11-04',previousId:'google-introducing-gemini-4-argon',order:2
+  },
+  'google-introducing-gemini-4-carbon': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Carbon 제한 공개',
+    changed:'Argon을 바탕으로 코딩·보안 작업을 강화한 Carbon을 공개했습니다.',
+    audience:'선별된 사이버 방어 전문가·신뢰할 수 있는 파트너',where:'Google Fairwind Program을 통한 단계적 접근',
+    condition:'일반 개발자·기업·소비자에게 전면 제공되는 상태로 발표되지 않았습니다.',
+    status:'limited',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/',reviewedAt:'2026-11-04',previousId:'google-introducing-gemini-4-argon'
+  },
+  'openai-introducing-gpt-6-1-terra': {
+    product:'GPT-6.1 Terra',productId:'gpt-terra',label:'Terra 모델 출시',
+    changed:'시각적 추론과 컴퓨터 조작을 결합한 GPT-6.1 Terra를 출시했습니다.',
+    audience:'ChatGPT Plus·Pro·Enterprise·Edu 이용자와 API 개발자',where:'ChatGPT Work·Codex·OpenAI API',
+    condition:'API에서는 gpt-6.1-terra를 사용하며 API 요금이 별도로 적용됩니다.',
+    status:'available',sourceUrl:'https://openai.com/index/introducing-gpt-6-1-terra/',reviewedAt:'2026-11-04'
+  },
+  'openai-decisions-api': {
+    product:'Decisions API',productId:'decisions-api',label:'판단 API 정식 제공',
+    changed:'분류·요청 분기처럼 답의 범위가 정해진 판단을 위한 API가 정식 제공됩니다.',
+    audience:'애플리케이션·에이전트 개발자',where:'OpenAI Decisions API',
+    condition:'API 이용과 과금 조건이 적용됩니다. 자유로운 장문 생성과 다른 용도의 API입니다.',
+    status:'available',sourceUrl:'https://openai.com/index/decisions-api/',reviewedAt:'2026-11-04'
+  },
+  'xai-custom-moderation-controls': {
+    product:'Grok 텍스트 API',productId:'grok-text-api',label:'콘텐츠 기준 설정',
+    changed:'요청에 콘텐츠 가이드라인을 지정할 수 있습니다.',
+    audience:'xAI 텍스트 API 개발자',where:'Chat Completions·Responses API의 guidelines 필드',
+    condition:'발표에 명시된 nsfw·violence·profanity 범주에 적용됩니다.',
+    status:'available',sourceUrl:'https://docs.x.ai/developers/release-notes#custom-moderation-controls',reviewedAt:'2026-11-04'
+  },
+  'xai-grok-voice-30-is-available': {
+    product:'Grok Voice',productId:'grok-voice',label:'Voice 3.0 제공',
+    changed:'음성 대화 모델 3.0이 제공되고 latest 별칭도 새 모델을 가리킵니다.',
+    audience:'Grok Speech to Speech API 개발자',where:'Speech to Speech API',
+    condition:'API 형태와 2.0 대비 가격은 발표 기준 동일합니다.',
+    status:'available',sourceUrl:'https://docs.x.ai/developers/release-notes#grok-voice-30-is-available',reviewedAt:'2026-11-04',order:0
+  },
+  'xai-grok-voice-20-deprecation': {
+    product:'Grok Voice',productId:'grok-voice',label:'Voice 2.0 사용 중단 안내',
+    changed:'2.0을 deprecated로 지정하고 3.0 또는 latest로 이전하도록 안내합니다.',
+    audience:'grok-voice-2.0 이용 개발자',where:'기존 음성 API 요청의 model 설정',
+    condition:'사용 중단 권고이며, 이 발표만으로 즉시 서비스 종료를 의미하지 않습니다.',
+    status:'deprecated',sourceUrl:'https://docs.x.ai/developers/release-notes#grok-voice-20-deprecation',reviewedAt:'2026-11-04',previousId:'xai-grok-voice-30-is-available',order:1
+  },
+  'deepseek-2026-10-17-deepseek-v41-flash-1017-update': {
+    product:'DeepSeek Flash',productId:'deepseek-flash',label:'Flash 1017 업데이트',
+    changed:'웹·앱과 API의 Flash 모델을 1017 버전으로 갱신했습니다.',
+    audience:'DeepSeek 웹·앱 이용자와 API 개발자',where:'DeepSeek 웹·앱·deepseek-flash API',
+    condition:'API 호출 방식과 가격은 발표 기준 그대로입니다.',
+    status:'available',sourceUrl:'https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1017-update',reviewedAt:'2026-11-04'
+  },
+  'deepseek-2026-10-17-opening-up-the-in-house-search-api': {
+    product:'DeepSeek Search',productId:'deepseek-search',label:'검색 API 공개',
+    changed:'자체 검색 엔진 기반의 웹 검색·페이지 가져오기 API를 공개했습니다.',
+    audience:'검색 기능을 연동하는 API 개발자',where:'DeepSeek Search & Fetch API',
+    condition:'실제 호출은 공식 Search & Fetch 가이드의 이용 조건을 확인해야 합니다.',
+    status:'available',sourceUrl:'https://api-docs.deepseek.com/updates/#opening-up-the-in-house-search-api',reviewedAt:'2026-11-04'
+  }
+};
+
+export const AVAILABILITY_NAME = {available:'제공 중',preview:'프리뷰',limited:'제한 공개',deprecated:'이전 필요'} as const;
+export interface ProductEvent { item:Item; detail:ChangeDetail; previous?:{item:Item;detail:ChangeDetail} }
+export interface ProductTrack { id:string; name:string; company:Item['company']; events:ProductEvent[] }
+
+export function productTracks(items:Item[],catalog:Record<string,ChangeDetail>=changes,contextItems:Item[]=items):ProductTrack[] {
+  const byId=new Map(contextItems.map(item=>[item.id,item]));
+  const tracks=new Map<string,ProductTrack>();
+  for(const item of items){
+    const detail=catalog[item.id];if(!detail)continue;
+    const prior=detail.previousId?byId.get(detail.previousId):undefined;
+    const priorDetail=prior?catalog[prior.id]:undefined;
+    const previous=prior&&priorDetail&&priorDetail.productId===detail.productId&&prior.company===item.company&&prior.date<=item.date?{item:prior,detail:priorDetail}:undefined;
+    const track=tracks.get(detail.productId)??{id:detail.productId,name:detail.product,company:item.company,events:[]};
+    track.events.push({item,detail,previous});tracks.set(track.id,track);
+  }
+  for(const track of tracks.values())track.events.sort((a,b)=>a.item.date.localeCompare(b.item.date)||(a.detail.order??0)-(b.detail.order??0)||a.item.id.localeCompare(b.item.id));
+  return [...tracks.values()].sort((a,b)=>b.events[b.events.length-1]!.item.date.localeCompare(a.events[a.events.length-1]!.item.date)||a.id.localeCompare(b.id));
+}
