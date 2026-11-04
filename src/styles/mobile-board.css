@@ -1,4 +1,4 @@
-.mobile-filter-toggle, .mobile-availability, .mobile-update-sheet:not([open]) { display: none; }
+.mobile-filter-toggle, .mobile-availability, .row-meta-kind, .mobile-update-sheet:not([open]) { display: none; }
 html:has(.mobile-update-sheet[open]) { overflow: hidden; }
 
 .mobile-update-sheet {
@@ -34,39 +34,37 @@ html:has(.mobile-update-sheet[open]) { overflow: hidden; }
 .site .mobile-update-sheet .detail { margin: 0; padding: 0; }
 
 @media (max-width: 959px) {
-  .site .section-head { margin-bottom: 14px; }
-  .site .section-head h1 { font-size: clamp(1.75rem, 6vw, 2.5rem); font-weight: 750; }
-  .site .view-tabs { margin-bottom: 10px; }
   .reading-toolbar { justify-content: flex-start; column-gap: 4px; }
-  .reading-toolbar .result-count { flex-basis: 100%; }
-  .reading-tabs button, .mobile-filter-toggle { padding-inline: clamp(8px, 2.5vw, 14px); }
+  .reading-tabs button { padding-inline: clamp(8px, 2.5vw, 12px); }
+  /* 필터 열기는 조건을 바꾸는 버튼이라 읽기 선택 그룹과 다른 모양(테두리 사각)으로, 오른쪽 끝에 둬요. */
   .mobile-filter-toggle {
-    display: block; min-height: 44px; border: 1px solid var(--line);
-    border-radius: 999px; color: var(--text); font-size: .875rem;
+    display: block; min-height: 44px; margin-left: auto; padding: 0 14px; border: 1px solid var(--line);
+    border-radius: 10px; color: var(--text); font-size: .875rem; font-weight: 500;
   }
-  .mobile-filter-toggle[aria-expanded=true] { background: var(--selected-surface); border-color: var(--accent); }
+  .mobile-filter-toggle[aria-expanded=true] { background: #1c2530; border-color: #3a4656; }
   .mobile-filter-panel[data-open=false] { display: none; }
-  .site .index-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
-  .site .index-list .date-divider { grid-column: 1 / -1; margin: 0; }
-  .site .index-list .update-wrap { min-width: 0; border: 1px solid var(--line); border-radius: 16px; background: var(--detail-surface); }
+  /* 업데이트는 1열 정보 목록: 카드 외곽선 대신 행 구분선, 회사·분류는 보조 행 */
+  .site .index-list { display: block; border-top: 0; }
+  .site .index-list .date-divider { margin: 16px 0 0; }
+  .site .index-list .update-wrap { min-width: 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; }
   .site .index-list .update-row {
-    display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
-    height: 100%; padding: 14px; border-radius: inherit;
+    display: flex; flex-direction: column; align-items: flex-start; gap: 6px;
+    padding: 16px 2px; border-radius: 0;
   }
-  .site .index-list .row-meta { display: flex; flex-wrap: wrap; column-gap: 6px; }
-  .site .index-list .row-title { display: block; font-size: 1rem; line-height: 1.45; overflow-wrap: anywhere; }
+  .site .index-list .row-meta { display: flex; flex-wrap: wrap; column-gap: 6px; font-size: .8125rem; }
+  .site .index-list .row-title {
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+    font-size: 1rem; font-weight: 500; line-height: 1.55; overflow-wrap: anywhere; letter-spacing: 0;
+  }
   .site .index-list .row-kind, .site .index-list .row-toggle { display: none; }
-  .mobile-availability { display: inline-block; color: var(--tone-10); font-size: .75rem; }
-}
-@media (min-width: 23em) and (max-width: 959px) {
-  .site .index-list { grid-template-columns: repeat(auto-fit, minmax(min(100%, max(10.25rem, calc((100% - 10px) / 2))), 1fr)); }
+  .site .index-list .row-meta-kind { display: inline; }
+  .mobile-availability { display: inline-block; color: #f0c879; font-size: .8125rem; }
 }
 @media (max-width: 700px) {
   .site .ticker-controls { flex-direction: row; }
 }
 
 /* Keep the update controls compact and separate them from the results. */
-.site [data-view="updates"] .view-tabs { margin-bottom: 12px; }
 .site [data-view="updates"] .reading-toolbar { margin: 0 0 10px; }
 .site [data-view="updates"] .company-tabs { margin-bottom: 10px; }
 .site [data-view="updates"] .filters { gap: 8px; }

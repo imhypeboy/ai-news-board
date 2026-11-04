@@ -7,7 +7,6 @@ import { relativeDay } from './relative-day';
 type Props = {
   tracks: ProductTrack[];
   today: string;
-  checked: number;
   company: Company | 'all';
   companies: readonly Company[];
   onCompany: (company: Company | 'all') => void;
@@ -32,7 +31,7 @@ export function relatedEvents(track: ProductTrack, tracks: ProductTrack[]): Rela
   return [...earlier, ...siblings];
 }
 
-function Row({track, tracks, today, readIds, newIds, onSelect}: {track: ProductTrack} & Omit<Props, 'checked' | 'company' | 'companies' | 'onCompany'>) {
+function Row({track, tracks, today, readIds, newIds, onSelect}: {track: ProductTrack} & Omit<Props, 'company' | 'companies' | 'onCompany'>) {
   const [expanded, setExpanded] = useState(false);
   const latest = track.events[track.events.length - 1]!;
   const {item, detail} = latest;
@@ -44,21 +43,24 @@ function Row({track, tracks, today, readIds, newIds, onSelect}: {track: ProductT
 
   return <>
     <div className="sig-cell sig-cause">
+      <p className="sig-product">{track.name}</p>
       <h3>{KIND_NAME[item.kind]}</h3>
       <ul className="sig-chips" aria-label="주요 변화">{chips.map(chip => <li key={chip}>{chip}</li>)}</ul>
       <p className="sig-sources"><CompanyBadge company={track.company} size="xs"/>공식 발표 {track.events.length}건</p>
     </div>
     <div className={'sig-cell sig-card-cell' + link} id={'update-' + item.id}>
       <button className="sig-card" data-select-update onClick={event => onSelect(item, event.currentTarget)} aria-haspopup="dialog" aria-controls="mobile-update-sheet">
-        <CompanyBadge company={track.company}/>
+        <CompanyBadge company={track.company} size="sm"/>
         <span className="sig-card-body">
-          <span className="sig-card-top"><strong>{track.name}</strong><span className="sig-time">{mark}<time dateTime={item.date}>{relativeDay(item.date, today)}</time></span></span>
+          <strong className="sig-name">{track.name}</strong>
           <span className="sig-line">{detail.label}</span>
-          <span className={'sig-status status-' + detail.status}>{AVAILABILITY_NAME[detail.status]}<span aria-hidden="true"> ›</span></span>
+          <span className="sig-meta"><span className={'sig-status status-' + detail.status}>{AVAILABILITY_NAME[detail.status]}</span>
+            <time dateTime={item.date}>{relativeDay(item.date, today)}</time>{mark}</span>
         </span>
       </button>
     </div>
     <div className="sig-cell sig-related">
+      <p className="sig-product">{track.name}</p>
       {related.length ? <ul>
         {shown.map((event, index) => <li key={event.item.id}>
           {shown[index - 1]?.relation !== event.relation && <span className="sig-relation">{RELATION_NAME[event.relation]}</span>}
@@ -75,12 +77,17 @@ function Row({track, tracks, today, readIds, newIds, onSelect}: {track: ProductT
   </>;
 }
 
-export default function SignalFlow({tracks, today, checked, company, companies, onCompany, ...rest}: Props) {
+export default function SignalFlow({tracks, today, company, companies, onCompany, ...rest}: Props) {
   const [column, setColumn] = useState(1);
+  const columnRef = useRef(1);
+  columnRef.current = column;
   const canvas = useRef<HTMLDivElement>(null);
 
   function onScroll(event: UIEvent<HTMLDivElement>) {
-    const el = event.currentTarget;
+    syncColumn(event.currentTarget);
+  }
+  // 열 이름 표시는 언제나 실제로 보이는 열에서 계산해요 (글꼴 교체·회전·뒤로가기 후에도 어긋나지 않게).
+  function syncColumn(el: HTMLDivElement) {
     const markers = Array.from(el.querySelectorAll<HTMLElement>('.sig-marker'));
     const start = el.getBoundingClientRect().left;
     let best = 0;
@@ -101,11 +108,23 @@ export default function SignalFlow({tracks, today, checked, company, companies, 
   // 좁은 화면에서는 캡처처럼 핵심 변화 카드 열에서 시작하고, 왼쪽으로 밀면 변화 주제가 보여요.
   useEffect(() => {
     goTo(1, true);
+    const el = canvas.current;
+    if (el) syncColumn(el);
   }, [tracks.length > 0]);
+  useEffect(() => {
+    const keep = () => {
+      const el = canvas.current;
+      if (!el) return;
+      goTo(columnRef.current, true);
+      syncColumn(el);
+    };
+    document.fonts?.ready.then(keep);
+    window.addEventListener('resize', keep);
+    return () => window.removeEventListener('resize', keep);
+  }, []);
 
   return <div className="signal-flow">
     <div className="sig-head">
-      <p className="sig-spark"><span aria-hidden="true">✦</span> 공식 발표 {checked}건 확인</p>
       <p className="sig-title" aria-live="polite">{SIGNAL_HEADINGS[column]}</p>
       <p className="sig-title-wide">제품별 핵심 변화와 연관 발표를 한눈에 봐요</p>
     </div>

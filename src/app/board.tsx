@@ -21,6 +21,7 @@ function shift(date: string, days: number) {
   return day.toISOString().slice(0, 10);
 }
 const formatDate = (date: string) => date.slice(5).replace('-', '.');
+const PERIOD_NAME: Record<string, string> = {'7': '최근 7일', '14': '최근 14일', '30': '최근 30일', all: '전체 기간'};
 const defaultPeriod = (view: View) => view === 'flow' ? '30' : '7';
 const trigger = (id: string) => document.getElementById('update-' + id)?.querySelector<HTMLButtonElement>('[data-select-update]');
 
@@ -50,10 +51,11 @@ export default function Board({items, statuses, sourceNames, today, now, initial
     return () => media.removeEventListener('change', update);
   }, []);
   useEffect(() => {
+    // 주소(해시 또는 ?view=)가 보기의 기준이에요. 뒤로가기·앞으로가기도 이 함수로 맞춰요.
     const syncView = () => {
       const hash = window.location.hash;
-      if (hash !== '#flow' && hash !== '#updates') return;
-      const next = hash === '#flow' ? 'flow' : 'updates';
+      const param = new URLSearchParams(window.location.search).get('view');
+      const next: View = hash === '#flow' || (hash !== '#updates' && param === 'flow') ? 'flow' : 'updates';
       setView(next);
       setPeriod(defaultPeriod(next));
       setSelected(null);
@@ -61,7 +63,11 @@ export default function Board({items, statuses, sourceNames, today, now, initial
     };
     syncView();
     window.addEventListener('hashchange', syncView);
-    return () => window.removeEventListener('hashchange', syncView);
+    window.addEventListener('popstate', syncView);
+    return () => {
+      window.removeEventListener('hashchange', syncView);
+      window.removeEventListener('popstate', syncView);
+    };
   }, []);
 
   const alerts = collectionAlerts(statuses, sourceNames, now);
@@ -75,6 +81,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
     (!term || searchableText(item).toLocaleLowerCase().includes(term))
   );
   const isNew = (item: Item) => reading.newIds.has(item.id) && !reading.readIds.has(item.id);
+  const newCount = scoped.filter(isNew).length;
   const filtered = scoped.filter(item => mode === 'new' ? isNew(item) : item.date >= cutoff && (mode === 'all' || !reading.readIds.has(item.id)));
   const visible = filtered.slice(0, limit);
   const dateCounts: Record<string, number> = {};
@@ -121,19 +128,21 @@ export default function Board({items, statuses, sourceNames, today, now, initial
     setMode('all');
     clearSelection();
   }
-  function setAddress(next: View) {
+  function setAddress(next: View, push = false) {
     const url = new URL(window.location.href);
     if (next === 'flow') url.searchParams.set('view', 'flow');
     else url.searchParams.delete('view');
     url.hash = next;
-    window.history.replaceState(null, '', url);
+    if (url.href === window.location.href) return;
+    if (push) window.history.pushState(null, '', url);
+    else window.history.replaceState(null, '', url);
   }
-  function switchView(next: View) {
+  function switchView(next: View, push = false) {
     if (view !== next) {
       setView(next);
       reset(next);
     }
-    setAddress(next);
+    setAddress(next, push);
   }
   function openItem(item: Item, keyboard = false, next: View = 'updates') {
     sheet.current?.close();
@@ -174,10 +183,10 @@ export default function Board({items, statuses, sourceNames, today, now, initial
     <header className="header">
       <a className="logo" href="#top">AI <span>●</span> INDEX</a>
       <nav aria-label="주요 메뉴">{(['updates', 'flow'] as const).map(next =>
-        <a key={next} href={next === 'flow' ? '?view=flow#flow' : '?view=updates#updates'} onClick={event => {
+        <a key={next} href={next === 'flow' ? '?view=flow#flow' : '?view=updates#updates'} aria-current={view === next ? 'page' : undefined} onClick={event => {
           if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
           event.preventDefault();
-          switchView(next);
+          switchView(next, true);
           document.getElementById('updates')?.scrollIntoView();
         }}>{next === 'flow' ? '변화 흐름' : '업데이트'}</a>
       )}</nav>
@@ -185,22 +194,19 @@ export default function Board({items, statuses, sourceNames, today, now, initial
     <NewsTicker items={selectMajorNews(items, today)} label={headline} onSelect={openItem}/>
     <section className="updates section" id="updates" data-view={view}>
       <span id="flow" className="view-anchor" aria-hidden="true"/>
-      <div className={'section-head' + (view === 'flow' ? ' sr-only' : '')}><h1>{view === 'flow' ? '제품 변화 흐름' : '최신 업데이트'}</h1><time dateTime={today}>{today.replace(/-/g, '.')}</time></div>
-      <div className="view-tabs" role="group" aria-label="보기 전환">
-        <button aria-pressed={view === 'updates'} onClick={() => switchView('updates')}>업데이트</button>
-        <button aria-pressed={view === 'flow'} onClick={() => switchView('flow')}>변화 흐름</button>
-      </div>
+      {/* 보기 전환은 헤더 메뉴 하나만 써요. 제목은 화면 읽기용으로만 두고 메뉴 이름을 크게 반복하지 않아요. */}
+      <h1 className="sr-only">{view === 'flow' ? '제품 변화 흐름' : '최신 업데이트'}</h1>
       <div className="reading-toolbar">
+        <div className="result-count" aria-live="polite">{mode === 'new' ? '새 소식' : PERIOD_NAME[period] ?? '전체 기간'} · {view === 'flow' ? '변화 ' : ''}{filtered.length}건</div>
         <div className="reading-tabs" role="group" aria-label="읽기 필터">
           {(['all', 'new', 'unread'] as const).map(next => <button key={next} id={'reading-' + next} disabled={next !== 'all' && !reading.ready}
             aria-pressed={mode === next} onClick={() => {clearSelection(); setMode(next);}}>
             {next === 'all' ? '전체' : next === 'new' ? '새 소식' : '안 읽음'}
-            {next === 'new' && reading.ready && <span>{scoped.filter(isNew).length}</span>}
+            {next === 'new' && reading.ready && reading.previousVisit && newCount > 0 && <span>{newCount}</span>}
           </button>)}
         </div>
         <button className="mobile-filter-toggle" aria-expanded={filtersOpen} aria-controls="board-filters"
           onClick={() => setFiltersOpen(open => !open)}>필터{(company !== 'all' || kind !== 'all' || period !== defaultPeriod(view) || query.trim()) && <span aria-label="적용 중"> ·</span>}</button>
-        <div className="result-count" aria-live="polite">{view === 'flow' ? '검토한 변화 ' : ''}{filtered.length}건</div>
       </div>
       <div className="mobile-filter-panel" id="board-filters" data-open={filtersOpen}>
         {view === 'updates' && <div className="company-tabs" role="group" aria-label="기업 필터">
@@ -221,7 +227,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
       {reading.ready && !reading.persistent && <p className="reading-notice" role="status">읽음 상태를 이 기기에 저장할 수 없습니다.</p>}
       <div className="updates-layout">
         <div className="updates-results">
-          {view === 'flow' ? <SignalFlow tracks={tracks} today={today} checked={items.length} company={company}
+          {view === 'flow' ? <SignalFlow tracks={tracks} today={today} company={company}
             companies={COMPANIES.filter(c => items.some(entry => entry.company === c && changes[entry.id]))}
             onCompany={next => {clearSelection(); setCompany(next);}} readIds={reading.readIds} newIds={reading.newIds} onSelect={select}
             /> : <div className="index-list">
@@ -231,7 +237,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
                 <button className="update-row" data-select-update onClick={event => select(item, event.currentTarget)}
                   aria-pressed={wide ? active?.id === item.id : undefined} aria-expanded={wide ? undefined : selected === item.id}
                   aria-haspopup={wide ? undefined : 'dialog'} aria-controls={wide ? 'update-preview' : 'mobile-update-sheet'}>
-                  <span className="row-meta"><span>{COMPANY_NAME[item.company]}</span>{reading.readIds.has(item.id) ? <small>읽음</small> : isNew(item) ? <small className="new-mark">새 소식</small> : null}</span>
+                  <span className="row-meta"><span>{COMPANY_NAME[item.company]}<span className="row-meta-kind"> · {KIND_NAME[item.kind]}</span></span>{reading.readIds.has(item.id) ? <small>읽음</small> : isNew(item) ? <small className="new-mark">새 소식</small> : null}</span>
                   <span className="row-title">{headline(item)}</span><span className="row-kind">{KIND_NAME[item.kind]}</span>
                   {changes[item.id]?.status === 'limited' && <span className="mobile-availability">{AVAILABILITY_NAME.limited}</span>}
                   <span className="row-toggle" aria-hidden="true">{wide ? '' : selected === item.id ? '−' : '+'}</span>

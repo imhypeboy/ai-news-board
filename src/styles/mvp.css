@@ -1,15 +1,12 @@
 .view-anchor { display: block; }
-.view-tabs, .reading-tabs { display: flex; flex-wrap: wrap; gap: 4px; }
-.view-tabs { margin-bottom: 20px; }
-.view-tabs button, .reading-tabs button {
-  min-height: 44px; padding: 0 14px; border: 1px solid var(--line);
-  border-radius: 999px; color: var(--muted); font-size: .875rem;
+.reading-tabs { display: flex; gap: 2px; }
+.reading-tabs button {
+  min-height: 44px; padding: 0 12px; border: 0;
+  border-radius: 10px; color: var(--muted); font-size: .875rem; font-weight: 500;
 }
-.view-tabs button[aria-pressed=true], .reading-tabs button[aria-pressed=true] {
-  color: var(--text); background: var(--selected-surface); border-color: var(--accent);
-}
-.reading-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin: 14px 0; }
-.reading-toolbar .result-count { margin: 0; }
+.reading-tabs button[aria-pressed=true] { color: var(--text); background: #1c2530; }
+.reading-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 10px; margin: 8px 0 12px; }
+.reading-toolbar .result-count { margin: 0; flex-basis: 100%; min-height: 0; font-size: .8125rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 .reading-tabs button span { margin-inline-start: 6px; color: var(--accent); }
 .reading-notice { font-size: .8125rem; color: var(--tone-10); margin-bottom: 12px; }
 .row-meta small, .event-date small { font-size: .75rem; }
@@ -34,7 +31,7 @@
 .event-relation small, .previous-change time { display: block; font-size: .75rem; color: var(--muted); }
 .product-event .detail { margin: 0 12px; padding-top: 12px; border-top: 1px solid var(--line); }
 .change-facts { display: grid; gap: 12px; margin: 14px 0; }
-.change-facts dt { font-weight: 650; font-size: .8125rem; color: var(--text); }
+.change-facts dt { font-weight:600; font-size: .8125rem; color: var(--text); }
 .change-facts dd { margin: 2px 0 0; color: var(--tone-3); }
 .reviewed-at, .previous-change, .read-action { display: block; margin-top: 12px; }
 .reviewed-at { color: var(--muted); font-size: .75rem; }
@@ -43,7 +40,7 @@
   .product-events { grid-template-columns: minmax(0, 1fr); }
 }
 @media(hover:hover) {
-  .flow-event:hover, .reading-tabs button:hover, .view-tabs button:hover, .read-action:hover, .event-relation:hover, .previous-change:hover { background: var(--selected-surface); border-radius: 12px; }
+  .flow-event:hover, .reading-tabs button:hover, .read-action:hover, .event-relation:hover, .previous-change:hover { background: var(--selected-surface); border-radius: 12px; }
 }
 
 .ticker-current { flex: 1; min-width: 0; }

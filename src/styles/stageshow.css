@@ -25,14 +25,14 @@
 .site .company-tabs button { padding: 8px 14px; }
 .site .company-tabs button[aria-pressed=true] { background: var(--selected-surface); border-color: transparent; }
 .site .section-head { margin-bottom: 22px; }
-.site .section-head h1 { font-size: 1.75rem; font-weight: 650; letter-spacing: -.025em; }
+.site .section-head h1 { font-size: 1.75rem; font-weight:600; letter-spacing: -.025em; }
 .site .index-list { border-top: 0; }
 .site .date-divider {
   display: flex; align-items: center; gap: 10px;
   padding: 24px 14px 10px; color: var(--muted);
 }
 .site .date-divider:first-child { padding-top: 8px; }
-.site .date-divider h3 { font-size: .8125rem; font-weight: 550; color: var(--text); font-variant-numeric: tabular-nums; }
+.site .date-divider h3 { font-size: .8125rem; font-weight:500; color: var(--text); font-variant-numeric: tabular-nums; }
 .site .date-divider>span { font-size: .75rem; }
 .site .update-wrap { border-bottom-color: var(--line); }
 .site .update-row { padding-block: 16px; }

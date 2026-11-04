@@ -31,6 +31,14 @@ describe('board content presentation',()=>{
     expect(html).toContain('aria-expanded="false" aria-controls="board-filters"');
     expect(html).toContain('id="board-filters" data-open="false"');
   });
+  it('uses one main navigation and puts the period and count on one line',()=>{
+    const html=render([item]);
+    expect(html.match(/aria-current="page"/g)).toHaveLength(1);
+    expect(html).toContain('aria-current="page">업데이트</a>');
+    expect(html).not.toContain('class="view-tabs"');
+    expect(html).toContain('최근 7일 · 1건');
+    expect(html).toContain('<h1 class="sr-only">최신 업데이트</h1>');
+  });
   it('omits the detail panel when there are no results',()=>{
     const html=render([]);
     expect(html).toContain('조건에 맞는 업데이트가 없습니다.');
