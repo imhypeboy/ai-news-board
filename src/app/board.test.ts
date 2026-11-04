@@ -1,0 +1,38 @@
+import { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import { describe, expect, it } from 'vitest';
+import Board from './board';
+import type { Item } from '../lib/types.ts';
+
+const item:Item={id:'openai-presentation-fixture',company:'openai',title:'Original announcement',summary:'새로운 음성 입력 기능을 공개했습니다.',url:'https://example.com/announcement',date:'2026-11-03',kind:'feature',source:'openai-news'};
+function render(items:Item[]){return renderToStaticMarkup(createElement(Board,{items,statuses:{},sourceNames:{'openai-news':'공식 뉴스'},today:'2026-11-04',now:'2026-11-04T00:00:00Z'}));}
+
+describe('board content presentation',()=>{
+  it('preserves Korean primary content, original attribution and source links',()=>{
+    const html=render([item]);
+    expect(html).toContain('class="detail-title">'+item.summary+'</h3>');
+    expect(html).toContain('class="original-title">'+item.title+'</p>');
+    expect(html).toContain('href="'+item.url+'"');
+    expect(html).not.toContain('설명은 아직');
+  });
+  it('groups the visible page by date and keeps daily totals independent of pagination',()=>{
+    const list=Array.from({length:10},(_,i)=>({...item,id:`openai-presentation-${i}`,date:i<3?'2026-11-03':'2026-11-02'}));
+    const html=render(list);
+    expect(html.match(/class="date-divider"/g)).toHaveLength(2);
+    expect(html.match(/<article /g)).toHaveLength(8);
+    expect(html).toContain('3건</span>');
+    expect(html).toContain('7건</span>');
+    expect(html).not.toContain('id="update-openai-presentation-8"');
+  });
+  it('omits the detail panel when there are no results',()=>{
+    const html=render([]);
+    expect(html).toContain('조건에 맞는 업데이트가 없습니다.');
+    expect(html).not.toContain('id="update-preview"');
+  });
+  it('escapes external title content and never invents usage steps',()=>{
+    const html=render([{...item,title:'<script>external content</script>',summary:null}]);
+    expect(html).not.toContain('<script>external content</script>');
+    expect(html).toContain('&lt;script&gt;external content&lt;/script&gt;');
+    expect(html).not.toContain('class="usage"');
+  });
+});
