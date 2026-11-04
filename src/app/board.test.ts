@@ -24,6 +24,13 @@ describe('board content presentation',()=>{
     expect(html).toContain('7건</span>');
     expect(html).not.toContain('id="update-openai-presentation-8"');
   });
+  it('connects mobile update cards and filters to the matching controls', () => {
+    const html = render([item]);
+    expect(html).toContain('aria-haspopup="dialog" aria-controls="mobile-update-sheet"');
+    expect(html).toContain('<dialog class="mobile-update-sheet" id="mobile-update-sheet"');
+    expect(html).toContain('aria-expanded="false" aria-controls="board-filters"');
+    expect(html).toContain('id="board-filters" data-open="false"');
+  });
   it('omits the detail panel when there are no results',()=>{
     const html=render([]);
     expect(html).toContain('조건에 맞는 업데이트가 없습니다.');

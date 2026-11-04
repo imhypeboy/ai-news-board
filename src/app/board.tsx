@@ -1,7 +1,7 @@
 'use client';
 
-import { Fragment, useEffect, useState } from 'react';
-import { changes, productTracks } from '../lib/changes.ts';
+import { Fragment, useEffect, useRef, useState } from 'react';
+import { AVAILABILITY_NAME, changes, productTracks } from '../lib/changes.ts';
 import { collectionAlerts } from '../lib/collection-health.ts';
 import { selectMajorNews } from '../lib/major-news.ts';
 import { headline, searchableText } from '../lib/presentation.ts';
@@ -35,6 +35,8 @@ export default function Board({items, statuses, sourceNames, today, now, initial
   const [selected, setSelected] = useState<string | null>(null);
   const [limit, setLimit] = useState(8);
   const [jump, setJump] = useState<{id: string; keyboard: boolean} | null>(null);
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  const sheet = useRef<HTMLDialogElement>(null);
   const [noticeDismissed, setNoticeDismissed] = useState(false);
   const reading = useReadingState(items.map(item => item.id));
 
@@ -90,6 +92,18 @@ export default function Board({items, statuses, sourceNames, today, now, initial
     setJump(null);
   }, [jump]);
 
+  const mobileItem = wide ? undefined : filtered.find(item => item.id === selected);
+  useEffect(() => {
+    const dialog = sheet.current;
+    if (!dialog) return;
+    if (mobileItem && !dialog.open) {
+      dialog.showModal();
+      dialog.querySelector('button')?.focus({preventScroll: true});
+    }
+    if (!mobileItem && dialog.open) dialog.close();
+    if (mobileItem) dialog.scrollTop = 0;
+  }, [mobileItem]);
+
   function clearSelection() {
     setSelected(null);
     setLimit(8);
@@ -117,6 +131,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
     setAddress(next);
   }
   function openItem(item: Item, keyboard = false, next: View = 'updates') {
+    sheet.current?.close();
     switchView(next);
     reset(next);
     setPeriod('all');
@@ -127,9 +142,10 @@ export default function Board({items, statuses, sourceNames, today, now, initial
   function select(item: Item) {
     setSelected(!wide && selected === item.id ? null : item.id);
   }
-  function closeInline(item: Item) {
+  function closeSheet() {
+    sheet.current?.close();
     setSelected(null);
-    trigger(item.id)?.focus({preventScroll: true});
+    if (mobileItem) trigger(mobileItem.id)?.focus({preventScroll: true});
   }
   function detail(item: Item, panel = false) {
     const previous = productTracks([item], changes, items)[0]?.events[0]?.previous;
@@ -137,14 +153,14 @@ export default function Board({items, statuses, sourceNames, today, now, initial
       onPrevious={entry => openItem(entry, true, 'flow')} ready={reading.ready} read={reading.readIds.has(item.id)}
       onRead={() => {
         reading.toggle(item.id);
-        if (mode !== 'all') document.getElementById('reading-' + mode)?.focus();
+        if (mode !== 'all') {
+          if (!wide) closeSheet();
+          document.getElementById('reading-' + mode)?.focus();
+        }
       }}/>;
   }
-  function inline(item: Item) {
-    if (wide) return active?.id === item.id && <a className="detail-jump" href="#update-preview">상세로 이동</a>;
-    return selected === item.id && <div id={'detail-' + item.id} onKeyDown={event => {
-      if (event.key === 'Escape') closeInline(item);
-    }}>{detail(item)}</div>;
+  function detailJump(item: Item) {
+    return wide && active?.id === item.id && <a className="detail-jump" href="#update-preview">상세로 이동</a>;
   }
 
   return <main className="site" id="top">
@@ -167,20 +183,6 @@ export default function Board({items, statuses, sourceNames, today, now, initial
         <button aria-pressed={view === 'updates'} onClick={() => switchView('updates')}>업데이트</button>
         <button aria-pressed={view === 'flow'} onClick={() => switchView('flow')}>변화 흐름</button>
       </div>
-      <div className="company-tabs" role="group" aria-label="기업 필터">
-        <button aria-pressed={company === 'all'} onClick={() => {clearSelection(); setCompany('all');}}>전체 기업</button>
-        {COMPANIES.map(c => <button key={c} aria-pressed={company === c} onClick={() => {clearSelection(); setCompany(c);}}>{COMPANY_NAME[c]}</button>)}
-      </div>
-      <div className="filters">
-        <label><span className="sr-only">기간</span><select value={mode === 'new' ? 'all' : period} disabled={mode === 'new'} onChange={e => {clearSelection(); setPeriod(e.target.value);}}>
-          <option value="7">최근 7일</option><option value="14">최근 14일</option><option value="30">최근 30일</option><option value="all">전체 기간</option>
-        </select></label>
-        <label><span className="sr-only">주제</span><select value={kind} onChange={e => {clearSelection(); setKind(e.target.value);}}>
-          <option value="all">모든 주제</option>{KINDS.map(k => <option key={k} value={k}>{KIND_NAME[k]}</option>)}
-        </select></label>
-        <label className="search"><span className="sr-only">업데이트 검색</span><input type="search" value={query} onChange={e => {clearSelection(); setQuery(e.target.value);}} placeholder="업데이트 검색"/></label>
-        <button className="reset" onClick={() => reset()}>초기화</button>
-      </div>
       <div className="reading-toolbar">
         <div className="reading-tabs" role="group" aria-label="읽기 필터">
           {(['all', 'new', 'unread'] as const).map(next => <button key={next} id={'reading-' + next} disabled={next !== 'all' && !reading.ready}
@@ -189,25 +191,44 @@ export default function Board({items, statuses, sourceNames, today, now, initial
             {next === 'new' && reading.ready && <span>{scoped.filter(isNew).length}</span>}
           </button>)}
         </div>
+        <button className="mobile-filter-toggle" aria-expanded={filtersOpen} aria-controls="board-filters"
+          onClick={() => setFiltersOpen(open => !open)}>필터{(company !== 'all' || kind !== 'all' || period !== defaultPeriod(view) || query.trim()) && <span aria-label="적용 중"> ·</span>}</button>
         <div className="result-count" aria-live="polite">{view === 'flow' ? '검토한 변화 ' : ''}{filtered.length}건</div>
+      </div>
+      <div className="mobile-filter-panel" id="board-filters" data-open={filtersOpen}>
+        <div className="company-tabs" role="group" aria-label="기업 필터">
+          <button aria-pressed={company === 'all'} onClick={() => {clearSelection(); setCompany('all');}}>전체 기업</button>
+          {COMPANIES.map(c => <button key={c} aria-pressed={company === c} onClick={() => {clearSelection(); setCompany(c);}}>{COMPANY_NAME[c]}</button>)}
+        </div>
+        <div className="filters">
+          <label><span className="sr-only">기간</span><select value={mode === 'new' ? 'all' : period} disabled={mode === 'new'} onChange={e => {clearSelection(); setPeriod(e.target.value);}}>
+            <option value="7">최근 7일</option><option value="14">최근 14일</option><option value="30">최근 30일</option><option value="all">전체 기간</option>
+          </select></label>
+          <label><span className="sr-only">주제</span><select value={kind} onChange={e => {clearSelection(); setKind(e.target.value);}}>
+            <option value="all">모든 주제</option>{KINDS.map(k => <option key={k} value={k}>{KIND_NAME[k]}</option>)}
+          </select></label>
+          <label className="search"><span className="sr-only">업데이트 검색</span><input type="search" value={query} onChange={e => {clearSelection(); setQuery(e.target.value);}} placeholder="업데이트 검색"/></label>
+          <button className="reset" onClick={() => reset()}>초기화</button>
+        </div>
       </div>
       {reading.ready && !reading.persistent && <p className="reading-notice" role="status">읽음 상태를 이 기기에 저장할 수 없습니다.</p>}
       <div className="updates-layout">
         <div className="updates-results">
           {view === 'flow' ? <ProductFlow tracks={tracks} selectedId={wide ? active?.id : selected ?? undefined} wide={wide}
-            readIds={reading.readIds} newIds={reading.newIds} onSelect={select} renderInline={inline}
+            readIds={reading.readIds} newIds={reading.newIds} onSelect={select} renderInline={detailJump}
             onPrevious={item => openItem(item, true, 'flow')}/> : <div className="index-list">
             {visible.map((item, index) => <Fragment key={item.id}>
               {(index === 0 || visible[index - 1]?.date !== item.date) && <div className="date-divider"><h3><time dateTime={item.date} title={item.date}>{formatDate(item.date)}</time></h3><span>{dateCounts[item.date]}건</span></div>}
               <article id={'update-' + item.id} className={'update-wrap ' + (!wide && selected === item.id ? 'is-open' : '') + (wide && active?.id === item.id ? ' is-selected' : '')}>
                 <button className="update-row" data-select-update onClick={() => select(item)}
                   aria-pressed={wide ? active?.id === item.id : undefined} aria-expanded={wide ? undefined : selected === item.id}
-                  aria-controls={wide ? 'update-preview' : selected === item.id ? 'detail-' + item.id : undefined}>
+                  aria-haspopup={wide ? undefined : 'dialog'} aria-controls={wide ? 'update-preview' : 'mobile-update-sheet'}>
                   <span className="row-meta"><span>{COMPANY_NAME[item.company]}</span>{reading.readIds.has(item.id) ? <small>읽음</small> : isNew(item) ? <small className="new-mark">새 소식</small> : null}</span>
                   <span className="row-title">{headline(item)}</span><span className="row-kind">{KIND_NAME[item.kind]}</span>
+                  {changes[item.id]?.status === 'limited' && <span className="mobile-availability">{AVAILABILITY_NAME.limited}</span>}
                   <span className="row-toggle" aria-hidden="true">{wide ? '' : selected === item.id ? '−' : '+'}</span>
                 </button>
-                {inline(item)}
+                {detailJump(item)}
               </article>
             </Fragment>)}
           </div>}
@@ -226,6 +247,14 @@ export default function Board({items, statuses, sourceNames, today, now, initial
         </aside>}
       </div>
     </section>
+    <dialog className="mobile-update-sheet" id="mobile-update-sheet" ref={sheet} aria-labelledby="sheet-label"
+      onCancel={event => {event.preventDefault(); closeSheet();}}
+      onClick={event => {if (event.target === event.currentTarget) closeSheet();}}>
+      <div className="sheet-content">
+        <div className="sheet-header"><span id="sheet-label">업데이트 상세</span><button type="button" onClick={closeSheet}>닫기</button></div>
+        {mobileItem && detail(mobileItem, true)}
+      </div>
+    </dialog>
     <details className="statistics"><summary>최근 14일 집계</summary><div><p><strong>{recent.length}</strong>공식 발표</p><p><strong>{COMPANIES.filter(c => recent.some(i => i.company === c)).length} / 5</strong>발표한 기업</p></div></details>
     {alerts.length > 0 && !noticeDismissed && <aside className="collection-notice" aria-label="수집 알림">
       <details><summary><span className="notice-dot"/>수집 상태 확인 · {alerts.length}곳</summary><div className="notice-body"><p role="status">일부 자료가 최신이 아닐 수 있습니다.</p><ul>{alerts.map(a => <li key={a.id}><strong>{a.name}</strong><span>{a.message}</span></li>)}</ul></div></details>

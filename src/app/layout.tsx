@@ -4,6 +4,7 @@ import type { ReactNode } from 'react';
 import '../styles/global.css';
 import '../styles/stageshow.css';
 import '../styles/mvp.css';
+import '../styles/mobile-board.css';
 
 export const metadata: Metadata = {
   title: 'AI 소식 한눈에',
