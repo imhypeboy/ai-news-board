@@ -37,6 +37,8 @@ export default function Board({items, statuses, sourceNames, today, now, initial
   const [jump, setJump] = useState<{id: string; keyboard: boolean} | null>(null);
   const [filtersOpen, setFiltersOpen] = useState(false);
   const sheet = useRef<HTMLDialogElement>(null);
+  // 상세를 연 버튼. 시트를 닫으면 이 버튼으로 초점을 돌려줘요 (연관 변화·이전 변화에서 연 경우 포함).
+  const opener = useRef<HTMLElement | null>(null);
   const [noticeDismissed, setNoticeDismissed] = useState(false);
   const reading = useReadingState(items.map(item => item.id));
 
@@ -142,13 +144,15 @@ export default function Board({items, statuses, sourceNames, today, now, initial
     setSelected(item.id);
     setJump({id: item.id, keyboard});
   }
-  function select(item: Item) {
+  function select(item: Item, origin?: HTMLElement) {
+    opener.current = origin ?? null;
     setSelected(!wide && view === 'updates' && selected === item.id ? null : item.id);
   }
   function closeSheet() {
     sheet.current?.close();
     setSelected(null);
-    if (mobileItem) trigger(mobileItem.id)?.focus({preventScroll: true});
+    const back = opener.current?.isConnected ? opener.current : mobileItem && trigger(mobileItem.id);
+    back?.focus({preventScroll: true});
   }
   function detail(item: Item, panel = false) {
     const previous = productTracks([item], changes, items)[0]?.events[0]?.previous;
@@ -224,7 +228,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
             {visible.map((item, index) => <Fragment key={item.id}>
               {(index === 0 || visible[index - 1]?.date !== item.date) && <div className="date-divider"><h3><time dateTime={item.date} title={item.date}>{formatDate(item.date)}</time></h3><span>{dateCounts[item.date]}건</span></div>}
               <article id={'update-' + item.id} className={'update-wrap ' + (!wide && selected === item.id ? 'is-open' : '') + (wide && active?.id === item.id ? ' is-selected' : '')}>
-                <button className="update-row" data-select-update onClick={() => select(item)}
+                <button className="update-row" data-select-update onClick={event => select(item, event.currentTarget)}
                   aria-pressed={wide ? active?.id === item.id : undefined} aria-expanded={wide ? undefined : selected === item.id}
                   aria-haspopup={wide ? undefined : 'dialog'} aria-controls={wide ? 'update-preview' : 'mobile-update-sheet'}>
                   <span className="row-meta"><span>{COMPANY_NAME[item.company]}</span>{reading.readIds.has(item.id) ? <small>읽음</small> : isNew(item) ? <small className="new-mark">새 소식</small> : null}</span>

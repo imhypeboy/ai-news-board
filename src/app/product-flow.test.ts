@@ -32,6 +32,8 @@ describe('product changes', () => {
     expect(paired).toContain('Carbon 제한 공개');
     expect(paired).toContain('Argon 모델 공개');
     expect(paired).toContain('어제');
+    expect(paired).toContain('이전 발표');
+    expect(paired).toContain('has-earlier');
     expect(paired).toContain('aria-controls="mobile-update-sheet"');
     expect(paired).not.toContain('id="update-preview"');
     expect(paired).toContain('All rights reserved.');
@@ -43,7 +45,7 @@ describe('product changes', () => {
     const app: Item = {...argon, id: 'google-edit-files-directly', date: '2026-11-01'};
     const tracks = productTracks([carbon, argon, app]);
     const models = tracks.find(track => track.id === 'gemini-models')!;
-    expect(relatedEvents(models, tracks).map(event => event.item.id)).toEqual([argon.id, app.id]);
+    expect(relatedEvents(models, tracks).map(event => [event.item.id, event.relation])).toEqual([[argon.id, 'earlier'], [app.id, 'company']]);
   });
 
   it('shows all four official fields, usage and the source link in the detail', () => {

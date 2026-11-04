@@ -13,17 +13,22 @@ type Props = {
   onCompany: (company: Company | 'all') => void;
   readIds: Set<string>;
   newIds: Set<string>;
-  onSelect: (item: Item) => void;
+  onSelect: (item: Item, origin?: HTMLElement) => void;
 };
 
 export const SIGNAL_HEADINGS = ['변화 주제를 정리했어요', '공식 발표에서 핵심 변화를 찾았어요', '함께 보면 좋은 변화예요'] as const;
 const COLUMN_NAMES = ['변화 주제', '핵심 변화', '연관 변화'] as const;
 const VISIBLE_RELATED = 2;
 
-/** 한 줄의 연관 변화: 같은 제품의 이전 발표(최신순) → 같은 회사의 다른 제품 최신 발표 */
-export function relatedEvents(track: ProductTrack, tracks: ProductTrack[]): ProductEvent[] {
-  const earlier = track.events.slice(0, -1).reverse();
-  const siblings = tracks.filter(other => other.id !== track.id && other.company === track.company).map(other => other.events[other.events.length - 1]!);
+export type Related = ProductEvent & {relation: 'earlier' | 'company'};
+const RELATION_NAME = {earlier: '이전 발표', company: '같은 회사'} as const;
+
+/** 한 줄의 연관 변화: 같은 제품의 이전 발표(최신순) → 같은 회사의 다른 제품 최신 발표.
+ * 같은 회사라는 이유만으로 인과관계처럼 보이지 않게 관계 종류를 함께 돌려줘요. */
+export function relatedEvents(track: ProductTrack, tracks: ProductTrack[]): Related[] {
+  const earlier = track.events.slice(0, -1).reverse().map(event => ({...event, relation: 'earlier' as const}));
+  const siblings = tracks.filter(other => other.id !== track.id && other.company === track.company)
+    .map(other => ({...other.events[other.events.length - 1]!, relation: 'company' as const}));
   return [...earlier, ...siblings];
 }
 
@@ -34,6 +39,7 @@ function Row({track, tracks, today, readIds, newIds, onSelect}: {track: ProductT
   const chips = [...new Set(track.events.slice().reverse().map(event => event.detail.label))].slice(0, 3);
   const related = relatedEvents(track, tracks);
   const shown = expanded ? related : related.slice(0, VISIBLE_RELATED);
+  const link = related.some(event => event.relation === 'earlier') ? ' has-earlier' : related.length ? ' has-company' : '';
   const mark = readIds.has(item.id) ? <small className="sig-read">읽음</small> : newIds.has(item.id) ? <small className="sig-new">새 소식</small> : null;
 
   return <>
@@ -42,8 +48,8 @@ function Row({track, tracks, today, readIds, newIds, onSelect}: {track: ProductT
       <ul className="sig-chips" aria-label="주요 변화">{chips.map(chip => <li key={chip}>{chip}</li>)}</ul>
       <p className="sig-sources"><CompanyBadge company={track.company} size="xs"/>공식 발표 {track.events.length}건</p>
     </div>
-    <div className={'sig-cell sig-card-cell' + (related.length ? ' has-related' : '')} id={'update-' + item.id}>
-      <button className="sig-card" data-select-update onClick={() => onSelect(item)} aria-haspopup="dialog" aria-controls="mobile-update-sheet">
+    <div className={'sig-cell sig-card-cell' + link} id={'update-' + item.id}>
+      <button className="sig-card" data-select-update onClick={event => onSelect(item, event.currentTarget)} aria-haspopup="dialog" aria-controls="mobile-update-sheet">
         <CompanyBadge company={track.company}/>
         <span className="sig-card-body">
           <span className="sig-card-top"><strong>{track.name}</strong><span className="sig-time">{mark}<time dateTime={item.date}>{relativeDay(item.date, today)}</time></span></span>
@@ -54,8 +60,9 @@ function Row({track, tracks, today, readIds, newIds, onSelect}: {track: ProductT
     </div>
     <div className="sig-cell sig-related">
       {related.length ? <ul>
-        {shown.map(event => <li key={event.item.id}>
-          <button onClick={() => onSelect(event.item)} aria-haspopup="dialog" aria-controls="mobile-update-sheet">
+        {shown.map((event, index) => <li key={event.item.id}>
+          {shown[index - 1]?.relation !== event.relation && <span className="sig-relation">{RELATION_NAME[event.relation]}</span>}
+          <button onClick={click => onSelect(event.item, click.currentTarget)} aria-haspopup="dialog" aria-controls="mobile-update-sheet">
             <CompanyBadge company={event.item.company} size="sm"/>
             <span><strong>{event.detail.product === track.name ? event.detail.label : event.detail.product}</strong>
               <small className={'status-' + event.detail.status}>{AVAILABILITY_NAME[event.detail.status]} · {relativeDay(event.item.date, today)}</small></span>
