@@ -64,3 +64,21 @@ html:has(.mobile-update-sheet[open]) { overflow: hidden; }
 @media (max-width: 700px) {
   .site .ticker-controls { flex-direction: row; }
 }
+
+/* Keep the update controls compact and separate them from the results. */
+.site [data-view="updates"] .view-tabs { margin-bottom: 12px; }
+.site [data-view="updates"] .reading-toolbar { margin: 0 0 10px; }
+.site [data-view="updates"] .company-tabs { margin-bottom: 10px; }
+.site [data-view="updates"] .filters { gap: 8px; }
+.site [data-view="updates"] .filters :is(select, input) { min-height: 44px; padding-block: 8px; }
+.site [data-view="updates"] .search { flex: 0 1 15rem; }
+.site [data-view="updates"] .updates-layout { margin-top: 16px; }
+
+@media (min-width: 960px) {
+  .site [data-view="updates"] .updates-layout { column-gap: 24px; }
+  .site [data-view="updates"] .update-row { row-gap: 6px; }
+}
+
+@media (max-width: 700px) {
+  .site [data-view="updates"] .search { flex-basis: min(15rem, calc(100% - 65px)); width: min(100%, 15rem); }
+}

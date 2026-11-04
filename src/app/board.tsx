@@ -183,7 +183,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
       )}</nav>
     </header>
     <NewsTicker items={selectMajorNews(items, today)} label={headline} onSelect={openItem}/>
-    <section className="updates section" id="updates">
+    <section className="updates section" id="updates" data-view={view}>
       <span id="flow" className="view-anchor" aria-hidden="true"/>
       <div className={'section-head' + (view === 'flow' ? ' sr-only' : '')}><h1>{view === 'flow' ? '제품 변화 흐름' : '최신 업데이트'}</h1><time dateTime={today}>{today.replace(/-/g, '.')}</time></div>
       <div className="view-tabs" role="group" aria-label="보기 전환">
@@ -214,7 +214,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
           <label><span className="sr-only">주제</span><select value={kind} onChange={e => {clearSelection(); setKind(e.target.value);}}>
             <option value="all">모든 주제</option>{KINDS.map(k => <option key={k} value={k}>{KIND_NAME[k]}</option>)}
           </select></label>
-          <label className="search"><span className="sr-only">업데이트 검색</span><input type="search" value={query} onChange={e => {clearSelection(); setQuery(e.target.value);}} placeholder="업데이트 검색"/></label>
+          <label className="search"><span className="sr-only">업데이트 검색</span><input type="search" value={query} onChange={e => {clearSelection(); setQuery(e.target.value);}} placeholder={view === 'updates' ? '검색' : '업데이트 검색'}/></label>
           <button className="reset" onClick={() => reset()}>초기화</button>
         </div>
       </div>
