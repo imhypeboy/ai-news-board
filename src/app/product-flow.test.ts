@@ -22,11 +22,12 @@ describe('product changes', () => {
     expect(productTracks([carbon], changes, [{...argon, date: '2026-11-04'}])[0]?.events[0]?.previous).toBeUndefined();
   });
 
-  it('shows a horizontal rail only when a linked pair is in the same product group', () => {
+  it('shows multiple product changes immediately in a horizontal rail', () => {
     const settings = {initialView: 'flow' as const, statuses: {}, sourceNames: {}, today: '2026-11-04', now: '2026-11-04T00:00:00Z'};
     const paired = renderToStaticMarkup(createElement(Board, {...settings, items: [carbon, argon]}));
     expect(paired).toContain('class="product-events product-rail"');
     expect(paired).toContain('변화 2건');
+    expect(paired).not.toContain('product-disclosure');
     expect(paired).toContain('All rights reserved.');
     expect(paired).not.toContain('최근 14일 집계');
     expect(paired).not.toContain('자동 이동 일시정지');

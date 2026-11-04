@@ -219,7 +219,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
         <div className="updates-results">
           {view === 'flow' ? <ProductFlow tracks={tracks} selectedId={wide ? active?.id : selected ?? undefined} wide={wide}
             readIds={reading.readIds} newIds={reading.newIds} onSelect={select} renderDetailJump={detailJump}
-            onPrevious={item => openItem(item, true, 'flow')}/> : <div className="index-list">
+            /> : <div className="index-list">
             {visible.map((item, index) => <Fragment key={item.id}>
               {(index === 0 || visible[index - 1]?.date !== item.date) && <div className="date-divider"><h3><time dateTime={item.date} title={item.date}>{formatDate(item.date)}</time></h3><span>{dateCounts[item.date]}건</span></div>}
               <article id={'update-' + item.id} className={'update-wrap ' + (!wide && selected === item.id ? 'is-open' : '') + (wide && active?.id === item.id ? ' is-selected' : '')}>
