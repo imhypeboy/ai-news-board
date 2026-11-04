@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { headers } from 'next/headers';
 import type { ReactNode } from 'react';
+import '../styles/fonts.css';
 import '../styles/global.css';
 import '../styles/stageshow.css';
 import '../styles/mvp.css';
