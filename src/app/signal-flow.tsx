@@ -15,7 +15,6 @@ type Props = {
   onSelect: (item: Item, origin?: HTMLElement) => void;
 };
 
-export const SIGNAL_HEADINGS = ['변화 주제를 정리했어요', '공식 발표에서 핵심 변화를 찾았어요', '함께 보면 좋은 변화예요'] as const;
 const COLUMN_NAMES = ['변화 주제', '핵심 변화', '연관 변화'] as const;
 const VISIBLE_RELATED = 2;
 
@@ -31,7 +30,7 @@ export function relatedEvents(track: ProductTrack, tracks: ProductTrack[]): Rela
   return [...earlier, ...siblings];
 }
 
-function Row({track, tracks, today, readIds, newIds, onSelect}: {track: ProductTrack} & Omit<Props, 'company' | 'companies' | 'onCompany'>) {
+function Row({track, tracks, today, readIds, newIds, onSelect, onShowRelated}: {track: ProductTrack; onShowRelated: () => void} & Omit<Props, 'company' | 'companies' | 'onCompany'>) {
   const [expanded, setExpanded] = useState(false);
   const latest = track.events[track.events.length - 1]!;
   const {item, detail} = latest;
@@ -58,6 +57,8 @@ function Row({track, tracks, today, readIds, newIds, onSelect}: {track: ProductT
             <time dateTime={item.date}>{relativeDay(item.date, today)}</time>{mark}</span>
         </span>
       </button>
+      {/* 좁은 화면에서는 연관 열이 화면 밖이라, 카드 아래에서 그 행의 연관 변화로 이동할 수 있게 해요 */}
+      {related.length > 0 && <button className="sig-related-hint" onClick={onShowRelated}>연관 변화 {related.length}건 보기</button>}
     </div>
     <div className="sig-cell sig-related">
       <p className="sig-product">{track.name}</p>
@@ -125,8 +126,7 @@ export default function SignalFlow({tracks, today, company, companies, onCompany
 
   return <div className="signal-flow">
     <div className="sig-head">
-      <p className="sig-title" aria-live="polite">{SIGNAL_HEADINGS[column]}</p>
-      <p className="sig-title-wide">제품별 핵심 변화와 연관 발표를 한눈에 봐요</p>
+      <h2 className="sig-title-short">제품별 변화</h2>
     </div>
     <div className="sig-scopes" role="group" aria-label="기업 선택">
       <button aria-pressed={company === 'all'} onClick={() => onCompany('all')}>전체</button>
@@ -139,7 +139,7 @@ export default function SignalFlow({tracks, today, company, companies, onCompany
       <div className="sig-grid">
         {COLUMN_NAMES.map(name => <span key={name} className="sig-marker" aria-hidden="true"/>)}
         {COLUMN_NAMES.map(name => <span key={name} className="sig-col-label">{name}</span>)}
-        {tracks.map(track => <Row key={track.id} track={track} tracks={tracks} today={today} {...rest}/>)}
+        {tracks.map(track => <Row key={track.id} track={track} tracks={tracks} today={today} onShowRelated={() => goTo(2)} {...rest}/>)}
       </div>
     </div>}
   </div>;

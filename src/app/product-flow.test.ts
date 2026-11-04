@@ -34,6 +34,8 @@ describe('product changes', () => {
     expect(paired).toContain('어제');
     expect(paired).toContain('이전 발표');
     expect(paired).toContain('has-earlier');
+    expect(paired).toContain('<h2 class="sig-title-short">제품별 변화</h2>');
+    expect(paired).toContain('연관 변화 1건 보기');
     expect(paired).toContain('aria-controls="mobile-update-sheet"');
     expect(paired).not.toContain('id="update-preview"');
     expect(paired).toContain('All rights reserved.');
