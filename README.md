@@ -1,6 +1,6 @@
 # AI 소식 한눈에 (가칭)
 
-OpenAI · Anthropic · Google · xAI · DeepSeek의 **공식 발표**를 매일 07:00에 모아, "오늘 무슨 일이 있었고 이번 주 누가 무엇을 냈는지"를 화면 하나로 보여 주는 서비스예요.
+OpenAI · Anthropic · Google · xAI · DeepSeek의 **공식 발표**를 매일 아침(06:37 예약)에 모아, "오늘 무슨 일이 있었고 이번 주 누가 무엇을 냈는지"를 화면 하나로 보여 주는 서비스예요.
 
 > 지금은 1단계(수집기)예요. 회사별 레인 타임라인 화면은 2단계에서 만들어요.
 
@@ -29,7 +29,7 @@ src/lib/sources/*.ts        출처별 파서 (순수 함수, 예시 마크업으
 src/lib/kind.ts             발표 종류 분류 (모델 출시 · 기능·API · 가격 · 정책·안전 · 연구 · 회사 소식)
 src/lib/merge.ts            기존 목록과 합치기, 60일·400건 보관, 출처별 상태
 src/lib/data.test.ts        저장된 데이터 파일 자체를 매번 검사
-.github/workflows/collect.yml  매일 07:00 KST 수집 → 검사 → 데이터만 커밋
+.github/workflows/collect.yml  매일 06:37 KST 수집 → 검사 → 데이터만 커밋
 ```
 
 ## 실행

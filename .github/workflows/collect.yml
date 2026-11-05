@@ -1,4 +1,4 @@
-# 매일 07:00 KST: 공식 출처 6곳 → 검사 → public/data/news.json · sources.json 커밋
+# 매일 06:37 KST (붐비는 정각을 피함): 공식 출처 6곳 → 검사 → public/data/news.json · sources.json 커밋
 # - 같은 작업 안에서 데이터 검사(npm test)와 빌드를 통과해야 커밋해요.
 # - 데이터 파일 말고 다른 파일이 바뀌면 커밋하지 않고 실패해요.
 # - main에 푸시되면 Vercel이 배포해요. (GITHUB_TOKEN 푸시는 다른 워크플로를 깨우지 않아 검사는 여기서 대신 돌려요)
@@ -6,7 +6,7 @@ name: Collect daily
 
 on:
   schedule:
-    - cron: '0 22 * * *' # 22:00 UTC = 07:00 KST
+    - cron: '37 21 * * *' # 21:37 UTC = 06:37 KST. 정각은 GitHub 예약이 몰려 수 시간 늦어짐
   workflow_dispatch:
 
 permissions:
