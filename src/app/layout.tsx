@@ -7,6 +7,7 @@ import '../styles/stageshow.css';
 import '../styles/mvp.css';
 import '../styles/mobile-board.css';
 import '../styles/signal.css';
+import '../styles/polish.css';
 
 export const metadata: Metadata = {
   title: 'AI 소식 한눈에',
