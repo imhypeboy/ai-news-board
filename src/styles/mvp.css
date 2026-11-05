@@ -39,7 +39,7 @@
 @media(max-width:959px) {
   .product-events { grid-template-columns: minmax(0, 1fr); }
 }
-@media(hover:hover) {
+@media (hover: hover) and (pointer: fine) {
   .flow-event:hover, .reading-tabs button:hover, .read-action:hover, .event-relation:hover, .previous-change:hover { background: var(--selected-surface); border-radius: 12px; }
 }
 
