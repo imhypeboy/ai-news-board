@@ -1,4 +1,5 @@
 // 저장된 데이터 파일 자체를 검사해요. 매일 수집 작업은 이 검사를 통과해야 커밋해요.
+import { changes } from './changes.ts';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { MAX_ITEMS } from './merge.ts';
@@ -58,6 +59,21 @@ describe('sources.json', () => {
     for (const s of Object.values(status)) {
       expect(typeof s.ok).toBe('boolean');
       expect(s.lastRun).toMatch(/^\d{4}-\d{2}-\d{2}T/);
+    }
+  });
+});
+
+describe('changes.ts 연결', () => {
+  // 오래된 발표는 60일 보관 규칙으로 news.json에서 빠지므로, 존재 여부는 강제하지 않아요 (매일 수집 커밋을 막지 않게).
+  it('이전 발표는 같은 제품의 등록된 변화이고, 날짜가 늦지 않다', () => {
+    const dates = new Map(news.map(item => [item.id, item.date]));
+    for (const [id, detail] of Object.entries(changes)) {
+      if (!detail.previousId) continue;
+      const prior = changes[detail.previousId];
+      expect(prior, `${id} → ${detail.previousId}`).toBeDefined();
+      expect(prior!.productId).toBe(detail.productId);
+      const [a, b] = [dates.get(detail.previousId), dates.get(id)];
+      if (a && b) expect(a <= b).toBe(true);
     }
   });
 });
