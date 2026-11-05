@@ -1,5 +1,45 @@
 [
  {
+  "id": "openai-a-thousand-fewer-paths-to-root",
+  "company": "openai",
+  "title": "A thousand fewer paths to root",
+  "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
+  "date": "2026-11-04",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-daybreak-red-aws-govcloud",
+  "company": "openai",
+  "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
+  "url": "https://openai.com/index/daybreak-red-aws-govcloud",
+  "date": "2026-11-04",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-introducing-images-2-6",
+  "company": "openai",
+  "title": "Introducing Images 2.6",
+  "url": "https://openai.com/index/introducing-images-2-6",
+  "date": "2026-11-04",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-openai-to-acquire-pierre",
+  "company": "openai",
+  "title": "OpenAI to acquire Pierre Computer Company, Inc.",
+  "url": "https://openai.com/index/openai-to-acquire-pierre",
+  "date": "2026-11-04",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "openai-accelerating-engineering-for-the-physical-world",
   "company": "openai",
   "title": "Accelerating engineering for the physical world",
@@ -77,6 +117,16 @@
   "date": "2026-11-02",
   "kind": "company",
   "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "xai-grok-imagine-image-quality-retired",
+  "company": "xai",
+  "title": "grok-imagine-image-quality retired",
+  "url": "https://docs.x.ai/docs/release-notes#grok-imagine-image-quality-retired",
+  "date": "2026-11-02",
+  "kind": "feature",
+  "source": "xai-release-notes",
   "summary": null
  },
  {
