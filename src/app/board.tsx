@@ -166,11 +166,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
   }
   function detail(item: Item, panel = false) {
     const previous = productTracks([item], changes, items)[0]?.events[0]?.previous;
-    const own = changes[item.id]?.productId;
-    // 같은 회사의 다른 제품은 흐름의 관계가 아니라 참고 소식으로만, 제품별 최신 1건씩 최대 3개
-    const others = productTracks(items.filter(entry => entry.company === item.company), changes, items)
-      .filter(track => track.id !== own).map(track => track.events[track.events.length - 1]!).slice(0, 3);
-    return <UpdateDetail item={item} today={today} panel={panel} sourceName={sourceNames[item.source]} previous={previous} others={others}
+    return <UpdateDetail item={item} today={today} panel={panel} sourceName={sourceNames[item.source]} previous={previous}
       onPrevious={entry => openItem(entry, true, 'flow')} ready={reading.ready} read={reading.readIds.has(item.id)}
       onRead={() => {
         reading.toggle(item.id);

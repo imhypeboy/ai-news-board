@@ -3,6 +3,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
 import Board from './board';
 import { changes, productTracks } from '../lib/changes.ts';
+import { relatedEvents } from './signal-flow';
 import UpdateDetail from './update-detail';
 import type { Item } from '../lib/types.ts';
 
@@ -23,34 +24,30 @@ describe('product changes', () => {
     expect(productTracks([carbon], changes, [{...argon, date: '2026-11-04'}])[0]?.events[0]?.previous).toBeUndefined();
   });
 
-  it('renders one product row with its announcements oldest first and the latest marked', () => {
+  it('renders the three-column flow: topic, product card and related changes', () => {
     const settings = {initialView: 'flow' as const, statuses: {}, sourceNames: {}, today: '2026-11-04', now: '2026-11-04T00:00:00Z'};
     const paired = renderToStaticMarkup(createElement(Board, {...settings, items: [carbon, argon]}));
-    expect(paired).toContain('class="pf-list"');
+    expect(paired).toContain('class="sig-canvas"');
     expect(paired).toContain('공식 발표 2건');
-    expect(paired).toContain('pf-events is-history');
-    expect(paired.indexOf('Argon 모델 공개')).toBeLessThan(paired.indexOf('Carbon 제한 공개'));
-    expect(paired).toContain('>최신<');
-    expect(paired).toContain('11.03 · 어제');
-    expect(paired).toContain(changes[carbon.id]!.changed);
-    expect(paired).toContain('<b>대상</b>');
-    expect(paired).toContain('<b>조건</b>');
+    expect(paired).toContain('Carbon 제한 공개');
+    expect(paired).toContain('Argon 모델 공개');
+    expect(paired).toContain('어제');
+    expect(paired).toContain('이전 발표');
+    expect(paired).toContain('has-earlier');
     expect(paired).toContain('<h2 class="sig-title-short">제품별 변화</h2>');
+    expect(paired).toContain('연관 변화 1건 보기');
     expect(paired).toContain('aria-controls="mobile-update-sheet"');
-    expect(paired).not.toContain('같은 회사');
-    expect(paired).not.toContain('sig-canvas');
+    expect(paired).not.toContain('id="update-preview"');
     expect(paired).toContain('All rights reserved.');
     const single = renderToStaticMarkup(createElement(Board, {...settings, items: [carbon]}));
-    expect(single).not.toContain('is-history');
-    expect(single).not.toContain('>최신<');
+    expect(single).toContain('연관 변화 없음');
   });
 
-  it('lists other products of the same company only as references in the detail', () => {
+  it('lists earlier events first, then other products from the same company', () => {
     const app: Item = {...argon, id: 'google-edit-files-directly', date: '2026-11-01'};
-    const others = productTracks([app]).map(track => track.events[0]!);
-    const html = renderToStaticMarkup(createElement(UpdateDetail, {item: carbon, today: '2026-11-04', panel: true, read: false, ready: true, onRead: () => {}, onPrevious: () => {}, others}));
-    expect(html).toContain('Google의 다른 제품 소식');
-    expect(html).toContain('Gemini 앱 · 파일 직접 편집');
+    const tracks = productTracks([carbon, argon, app]);
+    const models = tracks.find(track => track.id === 'gemini-models')!;
+    expect(relatedEvents(models, tracks).map(event => [event.item.id, event.relation])).toEqual([[argon.id, 'earlier'], [app.id, 'company']]);
   });
 
   it('shows all four official fields, usage and the source link in the detail', () => {

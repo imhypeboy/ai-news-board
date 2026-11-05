@@ -1,4 +1,4 @@
-/* 변화 흐름: 제품별 세로 타임라인(과거 → 최신)과 하단 상세 시트 */
+/* 변화 흐름: 주제 → 핵심 변화 → 연관 변화의 3열 가로 흐름과 하단 상세 시트 */
 :root {
   --sig-card: #1b1c21;
   --sig-chip: #26272d;
@@ -8,6 +8,8 @@
   --sig-body: #dcdde2;
   --sig-amber: #f0c879;
   --sig-red: #f0a7ad;
+  --sig-col: min(calc(100vw - 92px), 22rem);
+  --sig-gap: 52px;
 }
 
 /* 대부분이 '제공 중'이라 색을 쓰지 않고, 예외 상태만 색으로 구분해요. 문구로도 구분돼요. */
@@ -38,6 +40,102 @@
 .sig-steps { display: flex; gap: 6px; margin-bottom: 4px; }
 .sig-steps button { min-height: 44px; padding: 0 4px; margin-right: 10px; font-size: .8125rem; color: var(--muted); border-bottom: 2px solid transparent; }
 .sig-steps button[aria-pressed=true] { color: var(--text); border-bottom-color: var(--sig-blue); }
+
+/* 가로로 미는 3열 캔버스 */
+.sig-canvas {
+  overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory; scroll-padding-inline: 20px;
+  margin: 0 -20px; padding: 8px 20px 28px;
+  scrollbar-width: none;
+}
+.sig-canvas::-webkit-scrollbar { display: none; }
+.sig-canvas:focus-visible { outline-offset: -2px; }
+.sig-grid {
+  display: grid; width: max-content;
+  grid-template-columns: repeat(3, var(--sig-col));
+  column-gap: var(--sig-gap); row-gap: 22px;
+  align-items: center;
+}
+.sig-marker { height: 0; scroll-snap-align: start; }
+.sig-col-label { display: none; font-size: .8125rem; color: var(--muted); }
+.sig-cell { position: relative; min-width: 0; }
+
+/* 1열: 변화 주제 */
+.sig-cause { padding: 4px 0; }
+.sig-cause h3 { font-size: 1.25rem; font-weight: 700; letter-spacing: -.3px; margin-bottom: 12px; }
+.sig-chips, .detail-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.sig-chips li, .detail-chips li { padding: 6px 10px; border-radius: 9px; background: var(--sig-chip); color: var(--sig-chip-text); font-size: .9375rem; line-height: 1.35; overflow-wrap: anywhere; }
+.sig-sources { display: flex; align-items: center; gap: 8px; margin-top: 14px; font-size: .9375rem; color: var(--muted); }
+.sig-cause::after {
+  content: ''; position: absolute; top: 50%; right: calc(-1 * var(--sig-gap) + 6px); width: calc(var(--sig-gap) - 12px); height: 1.5px;
+  background: var(--sig-line);
+}
+.sig-cause::before {
+  content: ''; position: absolute; top: calc(50% - 6px); right: calc(-1 * var(--sig-gap) + var(--sig-gap) - 22px); width: 12px; height: 12px;
+  border-radius: 50%; background: #3e3f46; box-shadow: 0 0 0 5px #17181c;
+}
+
+/* 2열: 핵심 변화 카드 */
+.sig-card {
+  width: 100%; min-height: 44px; display: flex; gap: 14px; align-items: flex-start; text-align: left;
+  padding: 20px 18px; border-radius: 20px; background: var(--sig-card);
+  transition: transform .16s ease, background-color .16s ease;
+}
+.sig-card:active { transform: scale(.98); }
+.sig-card-body { display: grid; gap: 6px; min-width: 0; flex: 1; }
+/* 카드: 제품명 → 변경점(최대 2줄) → 상태·날짜. 회사 배지는 작은 보조 요소 */
+.sig-name { font-size: 1.125rem; font-weight: 600; letter-spacing: -.2px; line-height: 1.4; overflow-wrap: anywhere; }
+.sig-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; font-size: .875rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.sig-meta .sig-status::after { content: '·'; margin-left: 8px; color: var(--muted); }
+/* 주제·연관 열에도 같은 행의 제품명을 보여 줘서, 옆으로 넘겨도 어느 제품 이야기인지 놓치지 않게 해요 */
+.sig-product { font-size: .8125rem; font-weight: 500; color: var(--muted); margin-bottom: 4px; }
+.sig-new { color: var(--sig-blue); font-size: .75rem; }
+.sig-read { font-size: .75rem; }
+.sig-line { color: var(--sig-body); font-size: 1rem; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.sig-status { font-weight: 600; }
+.sig-card-cell.has-earlier::after, .sig-card-cell.has-company::after {
+  content: ''; position: absolute; top: 50%; right: calc(-1 * var(--sig-gap) + 8px); width: calc(var(--sig-gap) - 16px); height: 1.5px; background: #6b6c74;
+}
+.sig-card-cell.has-company::after { height: 0; background: none; border-top: 1.5px dashed #3e3f46; }
+.sig-card-cell.has-earlier::before {
+  content: ''; position: absolute; top: calc(50% - 5px); right: calc(-1 * var(--sig-gap) + 8px); width: 10px; height: 10px;
+  border-top: 1.5px solid #6b6c74; border-right: 1.5px solid #6b6c74; transform: rotate(45deg); transform-origin: center;
+}
+
+/* 3열: 연관 변화 */
+.sig-related ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.sig-relation { display: block; margin: 6px 0 2px 4px; font-size: .75rem; font-weight: 600; color: var(--muted); }
+.sig-related li:first-child .sig-relation { margin-top: 0; }
+.sig-related li > button { width: 100%; min-height: 52px; display: flex; align-items: center; gap: 12px; text-align: left; padding: 6px 4px; border-radius: 12px; }
+.sig-related li > button > span { display: grid; gap: 1px; min-width: 0; }
+.sig-related strong { font-size: 1.0625rem; font-weight: 600; overflow-wrap: anywhere; }
+.sig-related small { font-size: .875rem; }
+.sig-related .sig-more { min-height: 44px; padding: 0 0 0 52px; color: var(--muted); font-size: .9375rem; }
+.sig-empty { color: var(--muted); font-size: .875rem; }
+
+@media (hover: hover) and (pointer: fine) {
+  .sig-card:hover { background: #22232a; }
+  .sig-related li > button:hover, .sig-scopes button:hover { background: var(--sig-chip); }
+}
+@media (max-width: 420px) {
+  .sig-card { padding: 20px 18px; gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sig-card { transition: none; }
+  .sig-card:active { transform: none; }
+}
+
+/* 넓은 화면: 세 열을 한 번에 */
+@media (min-width: 960px) {
+  :root { --sig-col: 1fr; --sig-gap: 64px; }
+  .sig-title { display: none; }
+  .sig-title-wide { display: block; }
+  .sig-steps { display: none; }
+  .sig-canvas { overflow: visible; margin: 0; padding: 8px 0 32px; }
+  .sig-grid { width: auto; grid-template-columns: minmax(0, .95fr) minmax(0, 1.15fr) minmax(0, .9fr); }
+  .sig-marker { display: none; }
+  .sig-col-label { display: block; }
+}
 
 /* 하단 상세 시트 */
 .site .mobile-update-sheet { background: var(--sig-card); border: 0; border-radius: 24px 24px 0 0; }
@@ -97,6 +195,37 @@
 
 /* 흐름 제목 */
 .sig-title-short { font-size: 1.25rem; font-weight: 700; letter-spacing: -.2px; line-height: 1.4; }
+.sig-related-hint { display: none; }
+
+/* 상태는 '표시': 채움·테두리 없이 색 점 + 글자. 누를 수 있는 카드·연관 항목만 › 와 호버를 가져요 */
+.site .sig-meta .sig-status { display: inline-flex; align-items: center; gap: 6px; padding: 0; background: none; font-weight: 500; }
+.site .sig-meta .sig-status::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.site .sig-meta .status-available::before { background: #6b6f78; }
+.site .sig-card::after { content: '›'; position: absolute; right: 16px; top: 50%; transform: translateY(-50%); font-size: 1.375rem; color: var(--muted); line-height: 1; }
+.site .sig-related li > button::after { content: '›'; margin-left: auto; padding-left: 8px; color: var(--tone-4); }
+/* 주제 칩은 누를 수 없는 꼬리표: 테두리 없이 낮은 채움, 작은 모서리 */
+.site .sig-chips li { box-shadow: none; border-radius: 4px; background: #17191d; color: var(--muted); font-size: .8125rem; padding: 3px 7px; }
+@media (max-width: 959px) {
+  .site .sig-related-hint { display: inline-flex; align-items: center; min-height: 44px; margin-top: 4px; padding: 0 2px; font-size: .8125rem; color: var(--muted); text-decoration: underline; text-decoration-color: var(--tone-4); text-underline-offset: 4px; }
+}
+
+/* 핵심 카드 */
+.site .sig-card { position: relative; min-height: 128px; align-items: flex-start; padding: 20px 40px 20px 20px; border-radius: 16px; background: var(--b-surface-2); box-shadow: inset 0 0 0 1px var(--b-edge); }
+.site .sig-card .badge { width: 36px; height: 36px; border-radius: 10px; font-size: .875rem; }
+.site .sig-name { font-size: 1.125rem; }
+.site .sig-cause h3 { font-size: 1.0625rem; font-weight: 600; color: var(--sig-chip-text); }
+.site .sig-related strong { font-size: .9375rem; font-weight: 500; color: var(--sig-chip-text); }
+@media (hover: hover) and (pointer: fine) { .site .sig-card:hover { background: #1a1c22; } }
+
+/* 상단 정렬: 행마다 옅은 띠 구분선, 세 열을 같은 위 기준선에서 시작. 카드 높이를 맞춰
+   카드 아래 공간이 같은 리듬의 여백으로 보이게 하고, 연결선은 카드 가운데 높이(20 + 128/2)에 고정 */
+.site .sig-grid { align-items: stretch; row-gap: 0; }
+.site .sig-cell { padding: 20px 0 28px; border-top: 1px solid var(--b-band); }
+.site .sig-col-label { padding-bottom: 10px; }
+.site .sig-cause::after, .site .sig-card-cell::after { top: 84px; }
+.site .sig-cause::before { top: 78px; }
+.site .sig-card-cell.has-earlier::before { top: 79px; }
+
 /* 주요 소식·읽기 필터 */
 .site .news-ticker { margin-top: 12px; padding: 0 16px; border: 1px solid var(--b-edge); border-radius: 16px; background: var(--b-surface); min-height: 52px; }
 .site .reading-tabs button[aria-pressed=true] { background: var(--b-surface-2); box-shadow: inset 0 0 0 1px var(--b-edge); }
@@ -115,46 +244,3 @@
   .site .update-preview { background: var(--b-surface); border-color: var(--b-edge); border-radius: 16px; }
 }
 .site .mobile-update-sheet, .site .mobile-update-sheet .sheet-header { background: var(--b-surface-2); }
-
-/* 제품별 변화: 행 머리(제품·기업) → 같은 제품의 발표를 과거 → 최신 순으로.
-   연결선은 같은 제품 안에서만, 발표가 1건이면 선 없이 카드만. 가로 스크롤 없음 */
-.pf-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 28px; }
-.pf-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
-.pf-head .badge { width: 36px; height: 36px; border-radius: 10px; font-size: .875rem; }
-.pf-head h3 { font-size: 1.125rem; font-weight: 700; letter-spacing: -.2px; line-height: 1.35; overflow-wrap: anywhere; }
-.pf-head p { font-size: .8125rem; color: var(--muted); }
-.pf-events { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-.pf-events.is-history { position: relative; padding-left: 22px; }
-.pf-events.is-history::before { content: ''; position: absolute; left: 5px; top: 26px; bottom: 26px; width: 1.5px; background: var(--sig-line); }
-.pf-events.is-history .pf-event { position: relative; }
-.pf-events.is-history .pf-event::before {
-  content: ''; position: absolute; left: -22px; top: 22px; width: 11px; height: 11px; border-radius: 50%;
-  background: #3e3f46; box-shadow: 0 0 0 4px var(--bg, #000);
-}
-.pf-events.is-history .pf-event.is-latest::before { background: var(--sig-body); }
-.pf-card {
-  width: 100%; display: grid; gap: 6px; text-align: left; padding: 16px 18px; border-radius: 16px;
-  background: var(--b-surface-2); border: 1px solid var(--b-edge); transition: background-color .16s ease, transform .16s ease;
-}
-.pf-events.is-history .pf-event:not(.is-latest) .pf-card { background: var(--b-surface); }
-.pf-card:active { transform: scale(.99); }
-.pf-top { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; font-size: .8125rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-.pf-top .sig-status { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }
-.pf-top .sig-status::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
-.pf-top .status-available::before { background: #6b6f78; }
-.pf-latest { font-weight: 600; color: var(--sig-body); }
-.pf-label { font-size: 1.0625rem; font-weight: 700; letter-spacing: -.2px; line-height: 1.4; overflow-wrap: anywhere; }
-.pf-changed { font-size: .9375rem; line-height: 1.6; color: var(--sig-body); word-break: keep-all; overflow-wrap: anywhere; }
-.pf-facts { display: grid; gap: 3px; margin-top: 2px; font-size: .8125rem; line-height: 1.55; color: var(--muted); word-break: keep-all; overflow-wrap: anywhere; }
-.pf-facts b { font-weight: 600; color: var(--sig-chip-text); margin-right: 6px; }
-@media (hover: hover) and (pointer: fine) { .pf-card:hover { background: #1a1c22; } }
-@media (prefers-reduced-motion: reduce) { .pf-card { transition: none; } .pf-card:active { transform: none; } }
-@media (min-width: 960px) { .pf-list { gap: 32px; } .pf-card { padding: 18px 22px; } }
-
-/* 상세 하단: 같은 회사의 다른 제품 소식 (흐름 관계가 아니라 참고) */
-.site .detail .company-others { border-top: 1px solid var(--line); padding: 18px 0 6px; }
-.site .detail .company-others h4 { font-size: .875rem; font-weight: 600; color: var(--muted); margin: 0 0 8px; }
-.site .detail .company-others ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
-.site .detail .company-others button { width: 100%; min-height: 44px; display: flex; justify-content: space-between; gap: 12px; align-items: center; text-align: left; padding: 6px 4px; border-radius: 10px; font-size: .9375rem; color: var(--sig-body); }
-.site .detail .company-others time { color: var(--muted); font-size: .8125rem; flex-shrink: 0; font-variant-numeric: tabular-nums; }
-@media (hover: hover) and (pointer: fine) { .site .detail .company-others button:hover { background: var(--sig-chip); } }

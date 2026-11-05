@@ -5,9 +5,9 @@ import { COMPANY_NAME, KIND_NAME, type Item } from '../lib/types.ts';
 import CompanyBadge from './company-badge';
 import { relativeDay } from './relative-day';
 
-type Props = {item: Item; today?: string; sourceName?: string; panel?: boolean; read: boolean; ready: boolean; onRead: () => void; previous?: ProductEvent['previous']; onPrevious?: (item: Item) => void; others?: ProductEvent[]};
+type Props = {item: Item; today?: string; sourceName?: string; panel?: boolean; read: boolean; ready: boolean; onRead: () => void; previous?: ProductEvent['previous']; onPrevious?: (item: Item) => void};
 
-export default function UpdateDetail({item, today, sourceName, panel = false, read, ready, onRead, previous, onPrevious, others = []}: Props) {
+export default function UpdateDetail({item, today, sourceName, panel = false, read, ready, onRead, previous, onPrevious}: Props) {
   const detail = changes[item.id];
   const guide = verifiedGuides[item.url];
   // 짧은 제목과 요약을 나눠요. 제목은 검증된 한국어 제목이나 원문 제목, 요약은 일반 본문으로.
@@ -38,13 +38,6 @@ export default function UpdateDetail({item, today, sourceName, panel = false, re
 
     {guide && <div className="usage"><h4>어떻게 쓰나요?</h4><ol>{guide.steps.map(step => <li key={step}>{step}</li>)}</ol><p>{guide.note}</p></div>}
     {previous && onPrevious && <button className="previous-change" onClick={() => onPrevious(previous.item)}>이전 변화 · {previous.detail.label}<time>{previous.item.date}</time></button>}
-
-    {others.length > 0 && onPrevious && <div className="company-others">
-      <h4>{COMPANY_NAME[item.company]}의 다른 제품 소식</h4>
-      <ul>{others.map(other => <li key={other.item.id}><button onClick={() => onPrevious(other.item)}>
-        <span>{other.detail.product} · {other.detail.label}</span><time dateTime={other.item.date}>{other.item.date.slice(5).replace('-', '.')}</time>
-      </button></li>)}</ul>
-    </div>}
 
     <div className="detail-source">
       <span><strong>{sourceName ?? '공식 출처'}</strong><small>{item.source === 'xai-release-notes' ? '발표 연도는 수집 시점 기준' : detail ? `공식 발표 기준 · ${detail.reviewedAt} 확인` : '공식 발표 원문'}</small></span>
