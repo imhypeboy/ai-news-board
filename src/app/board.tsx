@@ -71,7 +71,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
   }, []);
 
 
-  const collectionRuns = Object.keys(sourceNames).map(id => statuses[id]).filter(status => status && Number.isFinite(Date.parse(status.lastRun)));
+  const collectionRuns = Object.keys(sourceNames).map(id => statuses[id]).filter((status): status is SourceStatus => Boolean(status) && Number.isFinite(Date.parse(status!.lastRun)));
   const latestRun = collectionRuns.map(status => status.lastRun).sort((a, b) => Date.parse(b) - Date.parse(a))[0];
   const collectedSources = collectionRuns.filter(status => status.ok && status.lastRun === latestRun).length;
   const collectionParts = latestRun ? Object.fromEntries(new Intl.DateTimeFormat('ko-KR', {
