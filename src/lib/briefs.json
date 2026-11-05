@@ -773,5 +773,40 @@
     "text": "글로벌 날씨 예측 AI 모델 WeatherNext 3를 공개했습니다.",
     "basis": "title",
     "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3/"
+  },
+  "openai-a-thousand-fewer-paths-to-root": {
+    "text": "\"A thousand fewer paths to root\" 글을 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/a-thousand-fewer-paths-to-root"
+  },
+  "openai-daybreak-red-aws-govcloud": {
+    "text": "Daybreak Red를 AWS GovCloud (US-East)에서 이용할 수 있게 됐습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/daybreak-red-aws-govcloud"
+  },
+  "openai-introducing-images-2-6": {
+    "text": "Images 2.6을 소개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/introducing-images-2-6"
+  },
+  "openai-openai-to-acquire-pierre": {
+    "text": "OpenAI가 Pierre Computer Company, Inc. 인수를 발표했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/openai-to-acquire-pierre"
+  },
+  "openai-accelerating-engineering-for-the-physical-world": {
+    "text": "물리 세계를 위한 엔지니어링을 가속하는 방법을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/accelerating-engineering-for-the-physical-world"
+  },
+  "openai-jill-hazelbaker-chief-corporate-affairs-officer": {
+    "text": "Jill Hazelbaker를 최고 대외협력 책임자(Chief Corporate Affairs Officer)로 선임했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer"
+  },
+  "xai-grok-imagine-image-quality-retired": {
+    "text": "grok-imagine-image-quality 모델이 서비스 종료(retired)됐습니다.",
+    "basis": "title",
+    "sourceUrl": "https://docs.x.ai/docs/release-notes#grok-imagine-image-quality-retired"
   }
 }
