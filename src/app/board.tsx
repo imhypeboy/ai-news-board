@@ -71,13 +71,6 @@ export default function Board({items, statuses, sourceNames, today, now, initial
   }, []);
 
 
-  const collectionRuns = Object.keys(sourceNames).map(id => statuses[id]).filter((status): status is SourceStatus => Boolean(status) && Number.isFinite(Date.parse(status!.lastRun)));
-  const latestRun = collectionRuns.map(status => status.lastRun).sort((a, b) => Date.parse(b) - Date.parse(a))[0];
-  const collectedSources = collectionRuns.filter(status => status.ok && status.lastRun === latestRun).length;
-  const collectionParts = latestRun ? Object.fromEntries(new Intl.DateTimeFormat('ko-KR', {
-    timeZone: 'Asia/Seoul', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', hour12: true,
-  }).formatToParts(new Date(latestRun)).map(part => [part.type, part.value])) : null;
-
   const alerts = collectionAlerts(statuses, sourceNames, now);
   const cutoff = period === 'all' ? '' : shift(today, 1 - Number(period));
   const term = query.trim().toLocaleLowerCase();
@@ -204,9 +197,6 @@ export default function Board({items, statuses, sourceNames, today, now, initial
       <span id="flow" className="view-anchor" aria-hidden="true"/>
       {/* 보기 전환은 헤더 메뉴 하나만 써요. 제목은 화면 읽기용으로만 두고 메뉴 이름을 크게 반복하지 않아요. */}
       <h1 className="sr-only">{view === 'flow' ? '제품 변화 흐름' : '최신 업데이트'}</h1>
-      {collectionParts && <p className="collection-summary" style={{fontSize: '14px', lineHeight: 1.6, margin: '0 0 16px', opacity: 0.8}}>
-        <time dateTime={latestRun}>{collectionParts.month}월 {collectionParts.day}일 {collectionParts.dayPeriod} {Number(collectionParts.hour)}시 {Number(collectionParts.minute)}분</time>에 공식 출처 {collectedSources}곳을 수집했고 GitHub에 저장했습니다. (한국 시간)
-      </p>}
       <div className="reading-toolbar">
         <div className="result-count" aria-live="polite">{mode === 'new' ? '새 소식' : PERIOD_NAME[period] ?? '전체 기간'} · {view === 'flow' ? '변화 ' : ''}{filtered.length}건</div>
         <div className="reading-tabs" role="group" aria-label="읽기 필터">
