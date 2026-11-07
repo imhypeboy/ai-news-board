@@ -773,5 +773,80 @@
     "text": "글로벌 날씨 예측 AI 모델 WeatherNext 3를 공개했습니다.",
     "basis": "title",
     "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3/"
+  },
+  "openai-australian-universities-ai-native-graduates": {
+    "text": "호주 대학들이 AI 활용 역량을 갖춘 졸업생을 키우고 있는 사례를 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/australian-universities-ai-native-graduates"
+  },
+  "openai-measuring-how-ai-agents-handle-wet-lab-science": {
+    "text": "AI 에이전트가 일상적인 습식 실험 과학 작업을 얼마나 잘 처리하는지 측정한 연구를 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science"
+  },
+  "openai-partnering-with-hacktron": {
+    "text": "OpenAI 시스템의 취약점을 찾기 위해 Hacktron과 협력합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/partnering-with-hacktron"
+  },
+  "google-introducing-gemini-omni-1-2-flash": {
+    "text": "빠르고 비용 효율적이며 더 긴 클립을 다루는 Gemini Omni 1.2 Flash를 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
+  },
+  "google-turn-drawings-into-apps-gemini": {
+    "text": "Gemini로 간단한 그림을 실제 동작하는 앱으로 바꾸는 기능을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini/"
+  },
+  "openai-introducing-gpt-6-cyber": {
+    "text": "정렬된 사이버 보안 에이전트를 위한 GPT-6 Cyber를 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-cyber"
+  },
+  "openai-setting-new-standard-responsible-ai-infrastructure": {
+    "text": "책임 있는 AI 인프라를 위한 새로운 기준을 제시합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure"
+  },
+  "anthropic-claude-fable-and-mythos-5-1": {
+    "text": "Claude Mythos와 Fable 5.1을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-1"
+  },
+  "openai-a-thousand-fewer-paths-to-root": {
+    "text": "\"A thousand fewer paths to root\" 글을 공개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/a-thousand-fewer-paths-to-root"
+  },
+  "openai-daybreak-red-aws-govcloud": {
+    "text": "Daybreak Red를 AWS GovCloud (US-East)에서 이용할 수 있게 됐습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/daybreak-red-aws-govcloud"
+  },
+  "openai-introducing-images-2-6": {
+    "text": "Images 2.6을 소개했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/introducing-images-2-6"
+  },
+  "openai-openai-to-acquire-pierre": {
+    "text": "OpenAI가 Pierre Computer Company, Inc. 인수를 발표했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/openai-to-acquire-pierre"
+  },
+  "openai-accelerating-engineering-for-the-physical-world": {
+    "text": "물리 세계를 위한 엔지니어링을 가속하는 방법을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/accelerating-engineering-for-the-physical-world"
+  },
+  "openai-jill-hazelbaker-chief-corporate-affairs-officer": {
+    "text": "Jill Hazelbaker를 최고 대외협력 책임자(Chief Corporate Affairs Officer)로 선임했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer"
+  },
+  "xai-grok-imagine-image-quality-retired": {
+    "text": "grok-imagine-image-quality 모델이 서비스 종료(retired)됐습니다.",
+    "basis": "title",
+    "sourceUrl": "https://docs.x.ai/docs/release-notes#grok-imagine-image-quality-retired"
   }
 }
