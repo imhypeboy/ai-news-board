@@ -1,5 +1,35 @@
 [
  {
+  "id": "openai-australian-universities-ai-native-graduates",
+  "company": "openai",
+  "title": "Australian universities are creating AI-native graduates",
+  "url": "https://openai.com/index/australian-universities-ai-native-graduates",
+  "date": "2026-11-06",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-measuring-how-ai-agents-handle-wet-lab-science",
+  "company": "openai",
+  "title": "Measuring how AI agents handle everyday wet-lab science",
+  "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
+  "date": "2026-11-06",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-partnering-with-hacktron",
+  "company": "openai",
+  "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
+  "url": "https://openai.com/index/partnering-with-hacktron",
+  "date": "2026-11-06",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "google-introducing-gemini-omni-1-2-flash",
   "company": "google",
   "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
@@ -1615,26 +1645,6 @@
   "title": "AlphaGenome Atlas: a high-resolution map of human DNA",
   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas/",
   "date": "2026-09-08",
-  "kind": "research",
-  "source": "google-deepmind",
-  "summary": null
- },
- {
-  "id": "openai-supporting-independent-journalism-in-ukraine",
-  "company": "openai",
-  "title": "Supporting independent journalism in Ukraine",
-  "url": "https://openai.com/index/supporting-independent-journalism-in-ukraine",
-  "date": "2026-09-07",
-  "kind": "policy",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "google-ai-planet-accelerator-apac",
-  "company": "google",
-  "title": "Backing 16 green AI projects in Asia-Pacific",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-apac/",
-  "date": "2026-09-07",
   "kind": "research",
   "source": "google-deepmind",
   "summary": null

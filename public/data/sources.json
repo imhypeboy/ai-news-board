@@ -1,44 +1,44 @@
 {
  "openai-news": {
   "ok": true,
-  "count": 1175,
-  "lastSuccess": "2026-11-06T01:46:09.361Z",
-  "lastRun": "2026-11-06T01:46:09.361Z",
+  "count": 1178,
+  "lastSuccess": "2026-11-07T01:08:07.217Z",
+  "lastRun": "2026-11-07T01:08:07.217Z",
   "error": null
  },
  "anthropic-news": {
   "ok": true,
   "count": 23,
-  "lastSuccess": "2026-11-06T01:46:09.361Z",
-  "lastRun": "2026-11-06T01:46:09.361Z",
+  "lastSuccess": "2026-11-07T01:08:07.217Z",
+  "lastRun": "2026-11-07T01:08:07.217Z",
   "error": null
  },
  "google-gemini": {
   "ok": true,
   "count": 18,
-  "lastSuccess": "2026-11-06T01:46:09.361Z",
-  "lastRun": "2026-11-06T01:46:09.361Z",
+  "lastSuccess": "2026-11-07T01:08:07.217Z",
+  "lastRun": "2026-11-07T01:08:07.217Z",
   "error": null
  },
  "google-deepmind": {
   "ok": true,
   "count": 17,
-  "lastSuccess": "2026-11-06T01:46:09.361Z",
-  "lastRun": "2026-11-06T01:46:09.361Z",
+  "lastSuccess": "2026-11-07T01:08:07.217Z",
+  "lastRun": "2026-11-07T01:08:07.217Z",
   "error": null
  },
  "xai-release-notes": {
   "ok": true,
   "count": 26,
-  "lastSuccess": "2026-11-06T01:46:09.361Z",
-  "lastRun": "2026-11-06T01:46:09.361Z",
+  "lastSuccess": "2026-11-07T01:08:07.217Z",
+  "lastRun": "2026-11-07T01:08:07.217Z",
   "error": null
  },
  "deepseek-updates": {
   "ok": true,
   "count": 24,
-  "lastSuccess": "2026-11-06T01:46:09.361Z",
-  "lastRun": "2026-11-06T01:46:09.361Z",
+  "lastSuccess": "2026-11-07T01:08:07.217Z",
+  "lastRun": "2026-11-07T01:08:07.217Z",
   "error": null
  }
 }
