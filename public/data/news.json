@@ -1558,35 +1558,5 @@
   "kind": "model",
   "source": "deepseek-updates",
   "summary": null
- },
- {
-  "id": "openai-gpt-6-astra-next-generation-work",
-  "company": "openai",
-  "title": "GPT-6 Astra: The next generation in intelligence for work",
-  "url": "https://openai.com/index/gpt-6-astra-next-generation-work",
-  "date": "2026-09-09",
-  "kind": "feature",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-codex-quantum-computing-experiments",
-  "company": "openai",
-  "title": "How GPT-5.6 Sol helps run quantum computing experiments",
-  "url": "https://openai.com/index/codex-quantum-computing-experiments",
-  "date": "2026-09-09",
-  "kind": "feature",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-ai-policy-window",
-  "company": "openai",
-  "title": "The AI policy window is open. We need to act.",
-  "url": "https://openai.com/index/ai-policy-window",
-  "date": "2026-09-09",
-  "kind": "policy",
-  "source": "openai-news",
-  "summary": null
  }
 ]
