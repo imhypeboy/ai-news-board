@@ -848,5 +848,15 @@
     "text": "grok-imagine-image-quality 모델이 서비스 종료(retired)됐습니다.",
     "basis": "title",
     "sourceUrl": "https://docs.x.ai/docs/release-notes#grok-imagine-image-quality-retired"
+  },
+  "openai-chatgpt-enterprise-aws-marketplace": {
+    "text": "ChatGPT Enterprise를 AWS Marketplace에서 이용할 수 있게 됐다고 발표했습니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/chatgpt-enterprise-aws-marketplace"
+  },
+  "openai-control-room": {
+    "text": "연구 인프라 전반에서 모델 워크로드를 추적하고 중단할 수 있는 중앙 시스템 Control Room을 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://openai.com/index/control-room"
   }
 }
