@@ -1,5 +1,25 @@
 [
  {
+  "id": "openai-chatgpt-enterprise-aws-marketplace",
+  "company": "openai",
+  "title": "ChatGPT Enterprise now available in AWS Marketplace",
+  "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
+  "date": "2026-11-10",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-control-room",
+  "company": "openai",
+  "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+  "url": "https://openai.com/index/control-room",
+  "date": "2026-11-09",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "openai-australian-universities-ai-native-graduates",
   "company": "openai",
   "title": "Australian universities are creating AI-native graduates",
@@ -1180,16 +1200,6 @@
   "summary": null
  },
  {
-  "id": "anthropic-claude-haiku-5-5",
-  "company": "anthropic",
-  "title": "Introducing Claude Haiku 5.5",
-  "url": "https://www.anthropic.com/claude-haiku-5-5",
-  "date": "2026-09-28",
-  "kind": "model",
-  "source": "anthropic-news",
-  "summary": null
- },
- {
   "id": "anthropic-claude-sonnet-5-5",
   "company": "anthropic",
   "title": "Introducing Claude Sonnet 5.5",
@@ -1297,6 +1307,16 @@
   "date": "2026-09-22",
   "kind": "policy",
   "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-claude-haiku-5-5",
+  "company": "anthropic",
+  "title": "Introducing Claude Haiku 5.5",
+  "url": "https://www.anthropic.com/claude-haiku-5-5",
+  "date": "2026-09-22",
+  "kind": "model",
+  "source": "anthropic-news",
   "summary": null
  },
  {
@@ -1487,76 +1507,6 @@
   "date": "2026-09-11",
   "kind": "feature",
   "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-introducing-gpt-live-1-in-the-api",
-  "company": "openai",
-  "title": "Build more natural voice experiences with GPT‑Live‑1 in the API",
-  "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api",
-  "date": "2026-09-10",
-  "kind": "feature",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-expanding-ai-access-us-government",
-  "company": "openai",
-  "title": "Expanding AI access and cyber defense for federal, state, local, and tribal governments",
-  "url": "https://openai.com/index/expanding-ai-access-us-government",
-  "date": "2026-09-10",
-  "kind": "policy",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-introducing-chatgpt-financial-services",
-  "company": "openai",
-  "title": "Introducing ChatGPT for Financial Services",
-  "url": "https://openai.com/index/introducing-chatgpt-financial-services",
-  "date": "2026-09-10",
-  "kind": "feature",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-introducing-the-agents-api",
-  "company": "openai",
-  "title": "Introducing the Agents API",
-  "url": "https://openai.com/index/introducing-the-agents-api",
-  "date": "2026-09-10",
-  "kind": "feature",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-paul-christiano-joins-openai-foundation-board",
-  "company": "openai",
-  "title": "Paul Christiano joins OpenAI Foundation Board",
-  "url": "https://openai.com/index/paul-christiano-joins-openai-foundation-board",
-  "date": "2026-09-10",
-  "kind": "company",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "google-love-rendered-film",
-  "company": "google",
-  "title": "Recreating a 70-year love story frame by frame",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/love-rendered-film/",
-  "date": "2026-09-10",
-  "kind": "research",
-  "source": "google-deepmind",
-  "summary": null
- },
- {
-  "id": "deepseek-2026-09-10-deepseek-v41-flash-release",
-  "company": "deepseek",
-  "title": "DeepSeek-V4.1-Flash Release",
-  "url": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-release",
-  "date": "2026-09-10",
-  "kind": "model",
-  "source": "deepseek-updates",
   "summary": null
  }
 ]
