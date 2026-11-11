@@ -1,5 +1,35 @@
 [
  {
+  "id": "google-gemini-4-carbon-now-available",
+  "company": "google",
+  "title": "Gemini 4 Carbon is now available",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+  "date": "2026-11-11",
+  "kind": "model",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-intelligence-november-features-devices",
+  "company": "google",
+  "title": "Gemini Intelligence: New features, on more devices",
+  "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
+  "date": "2026-11-11",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-multimodal-knowledge-agent-benchmark",
+  "company": "google",
+  "title": "Introducing the Multimodal Knowledge Agent benchmark",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/",
+  "date": "2026-11-11",
+  "kind": "research",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
   "id": "openai-chatgpt-enterprise-aws-marketplace",
   "company": "openai",
   "title": "ChatGPT Enterprise now available in AWS Marketplace",
@@ -7,6 +37,66 @@
   "date": "2026-11-10",
   "kind": "feature",
   "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-closing-ai-guidance-gap-education",
+  "company": "openai",
+  "title": "Closing the AI guidance gap in education",
+  "url": "https://openai.com/index/closing-ai-guidance-gap-education",
+  "date": "2026-11-10",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-helping-caregivers-use-ai-in-everyday-life",
+  "company": "openai",
+  "title": "Helping caregivers use AI in everyday life",
+  "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
+  "date": "2026-11-10",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-introducing-businesses-chatgpt",
+  "company": "openai",
+  "title": "Introducing Businesses in ChatGPT",
+  "url": "https://openai.com/index/introducing-businesses-chatgpt",
+  "date": "2026-11-10",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-ai-effect-on-freelance-work",
+  "company": "openai",
+  "title": "Work at the Frontier: AI’s effect on freelance work",
+  "url": "https://openai.com/index/ai-effect-on-freelance-work",
+  "date": "2026-11-10",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-roadshow-launch",
+  "company": "anthropic",
+  "title": "Anthropic launches roadshow for proposed initial public offering",
+  "url": "https://www.anthropic.com/news/roadshow-launch",
+  "date": "2026-11-10",
+  "kind": "feature",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "google-adobe-google-partnership-integration",
+  "company": "google",
+  "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+  "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+  "date": "2026-11-10",
+  "kind": "research",
+  "source": "google-deepmind",
   "summary": null
  },
  {
@@ -1477,36 +1567,6 @@
   "date": "2026-09-15",
   "kind": "model",
   "source": "anthropic-news",
-  "summary": null
- },
- {
-  "id": "openai-using-codex-chatgpt-to-search-for-new-antimicrobials",
-  "company": "openai",
-  "title": "How a researcher uses Codex and ChatGPT to search for new antimicrobial molecules",
-  "url": "https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials",
-  "date": "2026-09-11",
-  "kind": "research",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-put-data-to-work",
-  "company": "openai",
-  "title": "Now everyone can put data to work",
-  "url": "https://openai.com/index/put-data-to-work",
-  "date": "2026-09-11",
-  "kind": "feature",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-scaling-storage-one-billion-users-part-one",
-  "company": "openai",
-  "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
-  "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
-  "date": "2026-09-11",
-  "kind": "feature",
-  "source": "openai-news",
   "summary": null
  }
 ]
