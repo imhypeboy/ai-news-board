@@ -129,6 +129,41 @@ export const changes:Record<string,ChangeDetail> = {
     condition:'요청을 바꿀 필요는 없으며, 더 낮은 이미지당 가격이 적용됩니다.',
     status:'available',sourceUrl:'https://docs.x.ai/developers/release-notes#grok-imagine-image-quality-retired',reviewedAt:'2026-11-12'
   },
+  'anthropic-claude-fable-and-mythos-5-1': {
+    product:'Claude Fable·Mythos',productId:'claude-fable',label:'Fable 5.1 출시',
+    changed:'Fable 5.1을 정식 제공하고, 같은 모델인 Mythos 5.1은 신뢰 접근 프로그램으로만 제공합니다.',
+    audience:'Claude 이용자와 API 개발자 (Mythos는 심사를 거친 보안·생명과학 기관)',where:'Claude API(claude-fable-5-1)·AWS·Google Cloud·Microsoft Azure',
+    condition:'입력 100만 토큰당 $10, 출력 $50이며 캐시 읽기는 75% 낮은 $0.25입니다. Mythos 5.1은 발표 당시 일부 미국 기관에만 제공됩니다.',
+    status:'available',sourceUrl:'https://www.anthropic.com/claude-fable-and-mythos-5-1',reviewedAt:'2026-11-12'
+  },
+  'anthropic-claude-fable-and-mythos-5-2': {
+    product:'Claude Fable·Mythos',productId:'claude-fable',label:'Fable 5.2 출시',
+    changed:'코딩·추론·시각 성능을 높이고 가격을 낮춘 Claude Fable 5.2와 Mythos 5.2를 출시했습니다.',
+    audience:'Claude 유료 구독자와 API 개발자 (Mythos는 검증 프로그램 승인 기관)',where:'Claude 앱·Claude Platform(claude-fable-5-2)·AWS·Google Cloud·Microsoft Azure',
+    condition:'API는 입력 100만 토큰당 $8, 출력 $40으로 5.1보다 낮습니다. Mythos 5.2는 사이버 보안·생명과학 검증 프로그램 승인 후 이용할 수 있습니다.',
+    status:'available',sourceUrl:'https://www.anthropic.com/claude-fable-and-mythos-5-2',reviewedAt:'2026-11-12',previousId:'anthropic-claude-fable-and-mythos-5-1'
+  },
+  'google-gemini-on-apple-carplay': {
+    product:'Gemini 앱',productId:'gemini-app',label:'Apple CarPlay 지원',
+    changed:'iPhone의 Gemini Live를 Apple CarPlay 화면에서 음성으로 쓸 수 있습니다.',
+    audience:'iOS Gemini 앱 이용자',where:'Apple CarPlay의 Gemini 앱',
+    condition:'전 세계에 순차 제공되며 Gemini Live 지원 언어에서 쓸 수 있습니다. 데일리 브리핑 등 일부 개인화 기능은 만 18세 미만·EEA·나이지리아에서 제공되지 않습니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/',reviewedAt:'2026-11-12'
+  },
+  'anthropic-expanding-partnership-gsa': {
+    product:'Claude 공공 부문',productId:'claude-government',label:'정부 기관 40% 할인',
+    changed:'미국 정부 기관이 Claude Enterprise·Claude for Government·Claude API를 40% 할인가로 구매할 수 있습니다.',
+    audience:'미국 연방·주·지방·부족·준주 정부 기관',where:'GSA 다중 계약(Multiple Award Schedule)·Anthropic 직접 구매',
+    condition:'최소 지출 약정은 없습니다. 클라우드 제공사를 통한 구매에는 앞으로 몇 달 안에 적용됩니다.',
+    status:'available',sourceUrl:'https://www.anthropic.com/news/expanding-partnership-gsa',reviewedAt:'2026-11-12'
+  },
+  'anthropic-donating-agent-skills-to-the-agentic-ai-foundation': {
+    product:'Agent Skills',productId:'agent-skills',label:'AAIF로 표준 이관',
+    changed:'Agent Skills 표준을 Linux Foundation 산하 Agentic AI Foundation에 기증했습니다.',
+    audience:'스킬을 만들거나 쓰는 에이전트 개발자',where:'agentskills.io 명세·GitHub 조직',
+    condition:'AAIF에 가입하지 않아도 표준을 그대로 쓰고 기여할 수 있습니다.',
+    status:'available',sourceUrl:'https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation',reviewedAt:'2026-11-12'
+  },
   'openai-introducing-gpt-6-1-terra': {
     product:'GPT-6.1 Terra',productId:'gpt-terra',label:'Terra 모델 출시',
     changed:'시각적 추론과 컴퓨터 조작을 결합한 GPT-6.1 Terra를 출시했습니다.',

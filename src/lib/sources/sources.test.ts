@@ -54,11 +54,15 @@ describe('Anthropic 뉴스 페이지', () => {
     card('/news/s1-sec', 'Anthropic files S-1 with the SEC', 'Announcements', 'Oct 27, 2026'),
     card('/claude-opus-5-5', 'Introducing Claude Opus 5.5', 'Announcements', 'Sep 22, 2026'),
     card('/news/s1-sec', 'Anthropic files S-1 with the SEC', 'Announcements', 'Oct 27, 2026'),
+    card('https://www.anthropic.com/claude-fable-and-mythos-5-2', 'Introducing Claude Fable 5.2 and Claude Mythos 5.2', 'Announcements', 'Nov 9, 2026'),
   ].join('');
   const items = parseAnthropic(html);
 
   it('카드마다 한 건, 같은 글은 한 번만', () => {
-    expect(items.map((i) => i.title)).toEqual(['Anthropic files S-1 with the SEC', 'Introducing Claude Opus 5.5']);
+    expect(items.map((i) => i.title)).toEqual(['Anthropic files S-1 with the SEC', 'Introducing Claude Opus 5.5', 'Introducing Claude Fable 5.2 and Claude Mythos 5.2']);
+  });
+  it('전체 주소로 연결된 카드도 받는다', () => {
+    expect(items[2]).toMatchObject({ url: 'https://www.anthropic.com/claude-fable-and-mythos-5-2', id: 'anthropic-claude-fable-and-mythos-5-2', date: '2026-11-09', kind: 'model' });
   });
   it('/news/ 밖의 대형 발표 페이지도 받는다', () => {
     expect(items[1]).toMatchObject({ url: 'https://www.anthropic.com/claude-opus-5-5', id: 'anthropic-claude-opus-5-5', date: '2026-09-22', kind: 'model' });

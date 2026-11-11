@@ -1,5 +1,25 @@
 [
  {
+  "id": "google-gemini-on-apple-carplay",
+  "company": "google",
+  "title": "Talk it through with Gemini, now on Apple CarPlay",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/",
+  "date": "2026-11-12",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "openai-chatgpt-plus-for-veterans",
+  "company": "openai",
+  "title": "ChatGPT Plus for veterans and servicemembers",
+  "url": "https://openai.com/index/chatgpt-plus-for-veterans",
+  "date": "2026-11-11",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "google-gemini-4-carbon-now-available",
   "company": "google",
   "title": "Gemini 4 Carbon is now available",
@@ -107,6 +127,16 @@
   "date": "2026-11-09",
   "kind": "policy",
   "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-claude-fable-and-mythos-5-2",
+  "company": "anthropic",
+  "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+  "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+  "date": "2026-11-09",
+  "kind": "model",
+  "source": "anthropic-news",
   "summary": null
  },
  {

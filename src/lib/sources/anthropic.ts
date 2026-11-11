@@ -7,8 +7,9 @@ import type { Item } from '../types.ts';
  * anthropic.com/news (RSS 없음). 카드마다 제목 링크 → 분류 링크 → <time>이 차례로 있어요.
  * 분류 목록 링크(/news/announcements 등)는 제목(h3)이 없어서 자연히 빠져요.
  * 큰 모델 발표는 /news/ 밖의 별도 페이지(/claude-opus-5-5 등)로 연결돼서 두 경로를 모두 받아요.
+ * 2026-11 Fable 5.2부터 일부 카드가 전체 주소(https://www.anthropic.com/...)로 연결돼서 둘 다 받아요.
  */
-const CARD = /<a\b[^>]*href="\/((?:news\/)?[a-z0-9-]+)"[^>]*>(?:(?!<\/a>)[\s\S])*?<h3\b[^>]*>([\s\S]*?)<\/h3>/gi;
+const CARD = /<a\b[^>]*href="(?:https:\/\/www\.anthropic\.com)?\/((?:news\/)?[a-z0-9-]+)"[^>]*>(?:(?!<\/a>)[\s\S])*?<h3\b[^>]*>([\s\S]*?)<\/h3>/gi;
 
 export function parseAnthropic(html: string): Item[] {
   const items = new Map<string, Item>();
