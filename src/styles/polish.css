@@ -6,7 +6,7 @@
 
 /* 2. 선택 표시를 한 가지로: 읽기 필터·기업·흐름 기업 버튼이 같은 모양 */
 .site .reading-tabs button, .site .company-tabs button, .site .sig-scopes button {
-  min-height: 40px; padding: 0 14px; border-radius: 12px; border: 0; font-size: .875rem; font-weight: 500; color: var(--muted);
+  min-height: 44px; padding: 0 14px; border-radius: 12px; border: 0; font-size: .875rem; font-weight: 500; color: var(--muted);
   transition: background-color 120ms ease, color 120ms ease, transform 120ms var(--ease-out);
 }
 .site .reading-tabs button[aria-pressed=true], .site .company-tabs button[aria-pressed=true], .site .sig-scopes button[aria-pressed=true] {

@@ -66,6 +66,69 @@ export const changes:Record<string,ChangeDetail> = {
     condition:'일반 개발자·기업·소비자에게 전면 제공되는 상태로 발표되지 않았습니다.',
     status:'limited',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/',reviewedAt:'2026-11-04',previousId:'google-introducing-gemini-4-argon'
   },
+  'google-gemini-4-carbon-now-available': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Carbon 정식 제공',
+    changed:'제한 공개였던 Gemini 4 Carbon을 개발자·기업·일반 이용자에게 제공합니다.',
+    audience:'유료 API 개발자·기업, Google AI Ultra 구독자',where:'Gemini API(Google AI Studio)·Gemini for business·Antigravity·Gemini 앱·검색 AI 모드',
+    condition:'API 소개 가격은 Argon과 같은 입력 100만 토큰당 $2, 출력 $10입니다. 앱·Antigravity·AI 모드는 Ultra 구독자에게 순차 제공됩니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/',reviewedAt:'2026-11-12',previousId:'google-introducing-gemini-4-carbon'
+  },
+  'google-gemini-intelligence-november-features-devices': {
+    product:'Gemini Intelligence',productId:'gemini-intelligence',label:'지원 기기 확대',
+    changed:'Pixel 10 시리즈와 motorola signature 27로 지원 기기를 넓히고 위젯 만들기 등 새 기능을 추가했습니다.',
+    audience:'Gemini Intelligence 지원 Android 기기 이용자',where:'Android 기기(이번 Pixel Drop 포함)',
+    condition:'motorola signature 27은 미국에서 11월 19일 사전 주문을 시작합니다. Create My Widget은 몇 주에 걸쳐 순차 제공됩니다.',
+    status:'available',sourceUrl:'https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/',reviewedAt:'2026-11-12'
+  },
+  'google-introducing-gemini-omni-1-2-flash': {
+    product:'Gemini Omni',productId:'gemini-omni',label:'Omni 1.2 Flash 출시',
+    changed:'최대 15초 영상 생성과 대화형 이어 편집을 지원하는 Omni 1.2 Flash를 정식 제공합니다.',
+    audience:'영상 생성 기능을 쓰는 개발자·기업',where:'Gemini API·Gemini for business',
+    condition:'720p 영상 기준 초당 $0.07로, Omni 1.1보다 30% 낮습니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/',reviewedAt:'2026-11-12'
+  },
+  'openai-introducing-businesses-chatgpt': {
+    product:'ChatGPT 비즈니스',productId:'chatgpt-businesses',label:'비즈니스 등록 베타',
+    changed:'기업이 ChatGPT에서 자기 비즈니스를 등록·관리하고 언급·클릭 통계를 볼 수 있습니다.',
+    audience:'ChatGPT 제공 지역의 기업',where:'Business Hub',
+    condition:'베타입니다. Business Agent는 미국의 자격을 갖춘 전자상거래·온라인 서비스 기업부터 제공됩니다.',
+    status:'preview',sourceUrl:'https://openai.com/index/introducing-businesses-chatgpt/',reviewedAt:'2026-11-12'
+  },
+  'openai-chatgpt-enterprise-aws-marketplace': {
+    product:'ChatGPT Enterprise',productId:'chatgpt-enterprise',label:'AWS Marketplace 구매',
+    changed:'AWS Marketplace에서 ChatGPT Enterprise를 구매·관리할 수 있습니다.',
+    audience:'AWS로 소프트웨어를 구매하는 기업',where:'AWS Marketplace',
+    condition:'기존 AWS 결제로 청구됩니다. 자격 요건은 OpenAI 또는 AWS 담당팀에 확인해야 합니다.',
+    status:'available',sourceUrl:'https://openai.com/index/chatgpt-enterprise-aws-marketplace/',reviewedAt:'2026-11-12'
+  },
+  'openai-daybreak-red-aws-govcloud': {
+    product:'Daybreak Red',productId:'daybreak-red',label:'AWS GovCloud 제공',
+    changed:'승인된 고객이 AWS GovCloud(US-East)에서 GPT-5.6 Cyber를 쓸 수 있습니다.',
+    audience:'승인된 정부 기관 보안팀',where:'AWS GovCloud(US-East)의 Amazon Bedrock',
+    condition:'OpenAI의 Daybreak Red 승인과 AWS 프로비저닝이 모두 필요합니다.',
+    status:'limited',sourceUrl:'https://openai.com/index/daybreak-red-aws-govcloud/',reviewedAt:'2026-11-12'
+  },
+  'openai-introducing-gpt-6-cyber': {
+    product:'Daybreak Red',productId:'daybreak-red',label:'GPT-6 Cyber 공개',
+    changed:'취약점 발견·검증 성능을 높인 보안 특화 모델 GPT-6 Cyber를 공개했습니다.',
+    audience:'승인된 일부 Daybreak Red 고객',where:'OpenAI API·Codex',
+    condition:'처음에는 일부 고객에게만 제공되며, 모든 Daybreak Red 고객으로 단계적으로 확대할 예정입니다.',
+    status:'limited',sourceUrl:'https://openai.com/index/introducing-gpt-6-cyber/',reviewedAt:'2026-11-12',previousId:'openai-daybreak-red-aws-govcloud'
+  },
+  'openai-introducing-images-2-6': {
+    product:'OpenAI 이미지',productId:'openai-images',label:'Images 2.6 출시',
+    changed:'생성 속도를 50% 높이고 GIF 움직임을 더한 Images 2.6을 출시했습니다.',
+    audience:'ChatGPT·Codex 구독자와 API 개발자',where:'ChatGPT·Codex(데스크톱·모바일·웹)·API의 GPT-Image-2.6 Flare·Sunburst',
+    condition:'ChatGPT·Codex는 모든 구독 요금제에서 제공됩니다. API는 별도 가격이 적용됩니다.',
+    status:'available',sourceUrl:'https://openai.com/index/introducing-images-2-6/',reviewedAt:'2026-11-12'
+  },
+  'xai-grok-imagine-image-quality-retired': {
+    product:'Grok Imagine',productId:'grok-imagine',label:'이미지 모델 자동 전환',
+    changed:'grok-imagine-image-quality·pro 요청을 grok-imagine-image-2.0-low가 처리합니다.',
+    audience:'grok-imagine-image-quality·pro를 쓰던 API 개발자',where:'xAI 이미지 생성 API',
+    condition:'요청을 바꿀 필요는 없으며, 더 낮은 이미지당 가격이 적용됩니다.',
+    status:'available',sourceUrl:'https://docs.x.ai/developers/release-notes#grok-imagine-image-quality-retired',reviewedAt:'2026-11-12'
+  },
   'openai-introducing-gpt-6-1-terra': {
     product:'GPT-6.1 Terra',productId:'gpt-terra',label:'Terra 모델 출시',
     changed:'시각적 추론과 컴퓨터 조작을 결합한 GPT-6.1 Terra를 출시했습니다.',
