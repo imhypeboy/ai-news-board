@@ -129,6 +129,20 @@ export const changes:Record<string,ChangeDetail> = {
     condition:'요청을 바꿀 필요는 없으며, 더 낮은 이미지당 가격이 적용됩니다.',
     status:'available',sourceUrl:'https://docs.x.ai/developers/release-notes#grok-imagine-image-quality-retired',reviewedAt:'2026-11-12'
   },
+  'anthropic-expanding-partnership-gsa': {
+    product:'Claude 공공 부문',productId:'claude-government',label:'정부 기관 40% 할인',
+    changed:'미국 정부 기관이 Claude Enterprise·Claude for Government·Claude API를 40% 할인가로 구매할 수 있습니다.',
+    audience:'미국 연방·주·지방·부족·준주 정부 기관',where:'GSA 다중 계약(Multiple Award Schedule)·Anthropic 직접 구매',
+    condition:'최소 지출 약정은 없습니다. 클라우드 제공사를 통한 구매에는 앞으로 몇 달 안에 적용됩니다.',
+    status:'available',sourceUrl:'https://www.anthropic.com/news/expanding-partnership-gsa',reviewedAt:'2026-11-12'
+  },
+  'anthropic-donating-agent-skills-to-the-agentic-ai-foundation': {
+    product:'Agent Skills',productId:'agent-skills',label:'AAIF로 표준 이관',
+    changed:'Agent Skills 표준을 Linux Foundation 산하 Agentic AI Foundation에 기증했습니다.',
+    audience:'스킬을 만들거나 쓰는 에이전트 개발자',where:'agentskills.io 명세·GitHub 조직',
+    condition:'AAIF에 가입하지 않아도 표준을 그대로 쓰고 기여할 수 있습니다.',
+    status:'available',sourceUrl:'https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation',reviewedAt:'2026-11-12'
+  },
   'openai-introducing-gpt-6-1-terra': {
     product:'GPT-6.1 Terra',productId:'gpt-terra',label:'Terra 모델 출시',
     changed:'시각적 추론과 컴퓨터 조작을 결합한 GPT-6.1 Terra를 출시했습니다.',
