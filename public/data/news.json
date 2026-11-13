@@ -1,5 +1,55 @@
 [
  {
+  "id": "google-build-with-gemini-4-hydrogen",
+  "company": "google",
+  "title": "Gemini 4 Hydrogen: everyday coding and agentic workflows for developers",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/",
+  "date": "2026-11-13",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-research-with-gemini-in-chrome",
+  "company": "google",
+  "title": "Get quick answers from Gemini on any website.",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/research-with-gemini-in-chrome/",
+  "date": "2026-11-13",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-4-hydrogen-search-upgrade",
+  "company": "google",
+  "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+  "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+  "date": "2026-11-13",
+  "kind": "model",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-introducing-gemini-4-hydrogen",
+  "company": "google",
+  "title": "Introducing Gemini 4 Hydrogen",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+  "date": "2026-11-13",
+  "kind": "model",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "openai-children-first-declaration",
+  "company": "openai",
+  "title": "Supporting research on AI and children’s safety",
+  "url": "https://openai.com/index/children-first-declaration",
+  "date": "2026-11-12",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "google-gemini-on-apple-carplay",
   "company": "google",
   "title": "Talk it through with Gemini, now on Apple CarPlay",
