@@ -1,5 +1,25 @@
 [
  {
+  "id": "openai-introducing-chatgpt-wallet",
+  "company": "openai",
+  "title": "Introducing ChatGPT Wallet",
+  "url": "https://openai.com/index/introducing-chatgpt-wallet",
+  "date": "2026-11-14",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-google-wallet-gemini-app",
+  "company": "google",
+  "title": "Connect Google Wallet to Gemini for personal finance insights",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/",
+  "date": "2026-11-14",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
   "id": "google-build-with-gemini-4-hydrogen",
   "company": "google",
   "title": "Gemini 4 Hydrogen: everyday coding and agentic workflows for developers",
@@ -37,6 +57,16 @@
   "date": "2026-11-13",
   "kind": "model",
   "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "deepseek-2026-11-13-releasing-the-full-suite-of-application-apis",
+  "company": "deepseek",
+  "title": "Releasing the full suite of application APIs",
+  "url": "https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis",
+  "date": "2026-11-13",
+  "kind": "feature",
+  "source": "deepseek-updates",
   "summary": null
  },
  {
