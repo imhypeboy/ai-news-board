@@ -17,6 +17,41 @@ export interface ChangeDetail {
 
 /** Editorial facts checked against the linked official announcement. No inferred benchmark scores. */
 export const changes:Record<string,ChangeDetail> = {
+  'google-google-wallet-gemini-app': {
+    product:'Gemini 앱',productId:'gemini-app',label:'Google Wallet 연동',
+    changed:'Google Wallet을 연결하면 지출 내역을 반영한 개인 재무 답변을 받을 수 있습니다.',
+    audience:'미국의 모든 Gemini 앱 이용자',where:'Gemini 웹·모바일(Android·iOS)',
+    condition:'Personal Intelligence 설정의 Connected Apps에서 직접 연결해야 하며 언제든 끌 수 있습니다. Gemini는 정보를 읽기만 하고 돈을 옮기거나 투자하지 않습니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/',reviewedAt:'2026-11-16'
+  },
+  'google-introducing-gemini-4-hydrogen': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Hydrogen 모델 공개',
+    changed:'일상적인 코딩과 에이전트 작업을 빠르게 처리하는 Gemini 4 Hydrogen을 공개했습니다.',
+    audience:'개발자·기업·Gemini 앱과 Google 검색 이용자',where:'Google AI Studio·Gemini API·Gemini for business·Gemini 앱·Google 검색·Antigravity',
+    condition:'API 가격은 100만 토큰 컨텍스트 전체에 입력 100만 토큰당 $1.50, 출력 $7.50입니다. Antigravity는 유료 Google AI Pro·Ultra 구독자에게 제공됩니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/',reviewedAt:'2026-11-16'
+  },
+  'google-build-with-gemini-4-hydrogen': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Hydrogen 개발자 제공',
+    changed:'개발자가 Gemini 4 Hydrogen으로 저장소 코딩·디버깅과 웹 개발을 할 수 있게 됐습니다.',
+    audience:'Gemini API 개발자',where:'Google AI Studio·Android Studio의 Gemini API, Gemini for business, Antigravity',
+    condition:'Antigravity는 유료 Google AI Pro 또는 Ultra 구독자만 쓸 수 있습니다. 사고 수준은 4단계로 조절합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/',reviewedAt:'2026-11-16',previousId:'google-introducing-gemini-4-hydrogen'
+  },
+  'google-gemini-4-hydrogen-search-upgrade': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Hydrogen 검색 적용',
+    changed:'Google 검색에 Gemini 4 Hydrogen을 적용해 복잡한 질문 이해와 시각적 답변을 강화했습니다.',
+    audience:'모든 Google 검색 이용자',where:'Google 검색',
+    condition:'전 세계에서 제공되며 AI Mode가 지원하는 언어에서 더 풍부한 답변을 받을 수 있습니다.',
+    status:'available',sourceUrl:'https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/',reviewedAt:'2026-11-16',previousId:'google-introducing-gemini-4-hydrogen'
+  },
+  'deepseek-2026-11-13-releasing-the-full-suite-of-application-apis': {
+    product:'DeepSeek Flash',productId:'deepseek-flash',label:'앱 기능 API 공개',
+    changed:'웹 검색·파일 입력·URL 읽기·안전 검사 기능을 기존 API의 매개변수로 켤 수 있게 했습니다.',
+    audience:'deepseek-flash를 쓰는 API 개발자',where:'Messages·Responses·Chat Completions API',
+    condition:'웹 검색과 URL 읽기는 해당 도구(deepseek_web_search, deepseek_read_url)를 켜야 합니다. 대중에게 서비스하면 안전 검사와 콘텐츠 심사·AI 표기 등 의무를 이행해야 합니다.',
+    status:'available',sourceUrl:'https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis',reviewedAt:'2026-11-16'
+  },
   'google-edit-files-directly': {
     product:'Gemini 앱',productId:'gemini-app',label:'파일 직접 편집',
     changed:'대화에서 만든 문서·PDF 등을 미리 보고 직접 수정할 수 있습니다.',
