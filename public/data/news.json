@@ -1668,15 +1668,5 @@
   "kind": "feature",
   "source": "openai-news",
   "summary": null
- },
- {
-  "id": "anthropic-claude-fable-and-mythos-5-1",
-  "company": "anthropic",
-  "title": "Introducing Claude Mythos and Fable 5.1",
-  "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
-  "date": "2026-09-15",
-  "kind": "model",
-  "source": "anthropic-news",
-  "summary": null
  }
 ]
