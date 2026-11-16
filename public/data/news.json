@@ -1,5 +1,25 @@
 [
  {
+  "id": "openai-step-toward-defining-the-standard-model",
+  "company": "openai",
+  "title": "A step toward defining the Standard Model on a lattice",
+  "url": "https://openai.com/index/step-toward-defining-the-standard-model",
+  "date": "2026-11-16",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-our-new-blog-for-science",
+  "company": "openai",
+  "title": "Our new blog for science",
+  "url": "https://openai.com/index/our-new-blog-for-science",
+  "date": "2026-11-16",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "openai-introducing-chatgpt-wallet",
   "company": "openai",
   "title": "Introducing ChatGPT Wallet",
@@ -1637,36 +1657,6 @@
   "date": "2026-09-17",
   "kind": "feature",
   "source": "xai-release-notes",
-  "summary": null
- },
- {
-  "id": "openai-how-to-connect-ai-usage-to-business-value",
-  "company": "openai",
-  "title": "How to connect AI usage to business value",
-  "url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
-  "date": "2026-09-16",
-  "kind": "feature",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-unlocking-new-ways-of-working",
-  "company": "openai",
-  "title": "How workers are unlocking new ways of working",
-  "url": "https://openai.com/index/unlocking-new-ways-of-working",
-  "date": "2026-09-16",
-  "kind": "policy",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-reimagining-advertising-with-ai",
-  "company": "openai",
-  "title": "Reimagining advertising with AI",
-  "url": "https://openai.com/index/reimagining-advertising-with-ai",
-  "date": "2026-09-16",
-  "kind": "feature",
-  "source": "openai-news",
   "summary": null
  }
 ]
