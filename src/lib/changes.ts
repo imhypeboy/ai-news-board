@@ -212,6 +212,13 @@ export const changes:Record<string,ChangeDetail> = {
     audience:'검색 기능을 연동하는 API 개발자',where:'DeepSeek Search & Fetch API',
     condition:'실제 호출은 공식 Search & Fetch 가이드의 이용 조건을 확인해야 합니다.',
     status:'available',sourceUrl:'https://api-docs.deepseek.com/updates/#opening-up-the-in-house-search-api',reviewedAt:'2026-11-04'
+  },
+  'deepseek-2026-11-13-releasing-the-full-suite-of-application-apis': {
+    product:'DeepSeek 앱 기능 API',productId:'deepseek-application-apis',label:'앱 기능 API 공개',
+    changed:'웹 검색·파일 입력·URL 읽기·안전 검사 같은 DeepSeek 앱의 대화 기능을 기존 API의 매개변수로 켜 쓸 수 있게 했습니다.',
+    audience:'DeepSeek API 개발자',where:'deepseek-flash 모델의 Messages·Responses·Chat Completions API',
+    condition:'기능별 도구·매개변수를 켜야 합니다. 일반 대상 서비스는 안전 검사 매개변수를 켜고 콘텐츠 안전 심사 등 의무를 이행해야 합니다. 가격은 Models & Pricing 기준입니다.',
+    status:'available',sourceUrl:'https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis',reviewedAt:'2026-11-16'
   }
 };
 
