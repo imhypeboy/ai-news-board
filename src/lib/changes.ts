@@ -212,6 +212,41 @@ export const changes:Record<string,ChangeDetail> = {
     audience:'검색 기능을 연동하는 API 개발자',where:'DeepSeek Search & Fetch API',
     condition:'실제 호출은 공식 Search & Fetch 가이드의 이용 조건을 확인해야 합니다.',
     status:'available',sourceUrl:'https://api-docs.deepseek.com/updates/#opening-up-the-in-house-search-api',reviewedAt:'2026-11-04'
+  },
+  'google-introducing-gemini-4-hydrogen': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Hydrogen 출시',
+    changed:'빠르고 비용 효율적인 Gemini 4 Hydrogen을 일상적 코딩·에이전트 작업용으로 공개했습니다.',
+    audience:'개발자·기업·Gemini 앱 및 Google 검색 이용자',where:'Google AI Studio·Gemini API·Gemini for business·Gemini 앱·Google 검색·Antigravity(유료 AI Pro·Ultra 구독자)',
+    condition:'API 가격은 100만 토큰 컨텍스트 전 구간 입력 100만 토큰당 $1.50, 출력 $7.50입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/',reviewedAt:'2026-11-18'
+  },
+  'google-gemini-4-hydrogen-search-upgrade': {
+    product:'Google 검색',productId:'google-search',label:'Hydrogen 검색 적용',
+    changed:'Google 검색에 Gemini 4 Hydrogen을 적용해 복합 질문 이해와 표·이미지 같은 시각적 답변을 개선했습니다.',
+    audience:'Google 검색 이용자 전체',where:'Google 검색',
+    condition:'전 세계에서 제공되며, AI 모델이 현재 지원하는 모든 언어에서 쓸 수 있다고 안내했습니다.',
+    status:'available',sourceUrl:'https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/',reviewedAt:'2026-11-18'
+  },
+  'google-google-wallet-gemini-app': {
+    product:'Gemini 앱',productId:'gemini-app',label:'Google Wallet 연결',
+    changed:'Personal Intelligence에 Google Wallet을 연결해 소비 내역에 맞춘 재무 답변을 받을 수 있습니다.',
+    audience:'미국의 Gemini 앱 이용자',where:'Gemini 웹·모바일(Android·iOS)에서 @Google Wallet 태그',
+    condition:'이용자가 Personal Intelligence 설정의 Connected Apps에서 직접 연결해야 하며 읽기만 가능합니다. 카드·은행 계좌 연동은 Plaid를 통한 선택 사항입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/',reviewedAt:'2026-11-18'
+  },
+  'google-regional-voices': {
+    product:'Gemini 앱',productId:'gemini-app',label:'지역별 음성 66종',
+    changed:'Gemini 앱에서 고를 수 있는 지역별 음성 66종이 추가됐습니다. 한국어를 포함합니다.',
+    audience:'Gemini 앱 이용자',where:'Android·iOS Gemini 앱(Gemini Live 메뉴 또는 앱 설정의 음성)',
+    condition:'미국·영국·인도 영어, 힌디어, 브라질 포르투갈어, 인도네시아어, 한국어 등이 포함되며 언어별 제공 목록은 원문을 확인해야 합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/',reviewedAt:'2026-11-18'
+  },
+  'deepseek-2026-11-13-releasing-the-full-suite-of-application-apis': {
+    product:'DeepSeek Flash',productId:'deepseek-flash',label:'앱 기능 API 공개',
+    changed:'웹 검색·파일 입력·URL 읽기·모델 안전 검사를 기존 API의 매개변수로 쓸 수 있게 열었습니다.',
+    audience:'DeepSeek API 개발자',where:'deepseek-flash 모델의 Messages·Responses·Chat Completions API',
+    condition:'기능별 매개변수·도구(deepseek_web_search, deepseek_read_url 등)를 켜야 합니다. 대중 대상 서비스는 안전 검사 매개변수를 켜고 콘텐츠 심사 등 의무를 이행해야 한다고 안내했습니다.',
+    status:'available',sourceUrl:'https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis',reviewedAt:'2026-11-18'
   }
 };
 
