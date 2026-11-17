@@ -1,5 +1,35 @@
 [
  {
+  "id": "openai-expanding-chatgpt-for-academic-researchers",
+  "company": "openai",
+  "title": "Broadening access to AI for scientists",
+  "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+  "date": "2026-11-17",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-strengthening-online-child-safety",
+  "company": "openai",
+  "title": "Strengthening the fight against online child sexual abuse with new tools and support",
+  "url": "https://openai.com/index/strengthening-online-child-safety",
+  "date": "2026-11-17",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-regional-voices",
+  "company": "google",
+  "title": "Regional voices are rolling out in the Gemini app.",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/",
+  "date": "2026-11-17",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
   "id": "openai-step-toward-defining-the-standard-model",
   "company": "openai",
   "title": "A step toward defining the Standard Model on a lattice",
@@ -10,12 +40,72 @@
   "summary": null
  },
  {
+  "id": "openai-advancing-computer-use-for-healthcare-teams",
+  "company": "openai",
+  "title": "Advancing computer-use agents for healthcare teams",
+  "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+  "date": "2026-11-16",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-lvmh-media-division-partnership",
+  "company": "openai",
+  "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
+  "url": "https://openai.com/index/lvmh-media-division-partnership",
+  "date": "2026-11-16",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+  "company": "openai",
+  "title": "More ways to move care forward with ChatGPT for Healthcare",
+  "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+  "date": "2026-11-16",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-our-first-phase-of-embedded-assessments",
+  "company": "openai",
+  "title": "Our first phase of embedded assessments",
+  "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+  "date": "2026-11-16",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "openai-our-new-blog-for-science",
   "company": "openai",
   "title": "Our new blog for science",
   "url": "https://openai.com/index/our-new-blog-for-science",
   "date": "2026-11-16",
   "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-science-at-the-frontier",
+  "company": "openai",
+  "title": "Science at the Frontier: How scientists use ChatGPT",
+  "url": "https://openai.com/index/science-at-the-frontier",
+  "date": "2026-11-16",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-the-kings-trust-and-openai",
+  "company": "openai",
+  "title": "The King’s Trust and OpenAI launch £1m partnership",
+  "url": "https://openai.com/index/the-kings-trust-and-openai",
+  "date": "2026-11-16",
+  "kind": "policy",
   "source": "openai-news",
   "summary": null
  },
@@ -1607,56 +1697,6 @@
   "date": "2026-09-18",
   "kind": "research",
   "source": "anthropic-news",
-  "summary": null
- },
- {
-  "id": "openai-helping-older-adults-use-ai-in-everyday-life",
-  "company": "openai",
-  "title": "Helping older adults use AI in everyday life",
-  "url": "https://openai.com/index/helping-older-adults-use-ai-in-everyday-life",
-  "date": "2026-09-17",
-  "kind": "policy",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-astra-for-law",
-  "company": "openai",
-  "title": "Introducing Astra for Law",
-  "url": "https://openai.com/index/astra-for-law",
-  "date": "2026-09-17",
-  "kind": "company",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-model-misalignment-reporting-framework",
-  "company": "openai",
-  "title": "Our framework for reporting model misalignment",
-  "url": "https://openai.com/index/model-misalignment-reporting-framework",
-  "date": "2026-09-17",
-  "kind": "research",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "anthropic-life-sciences-verification-program",
-  "company": "anthropic",
-  "title": "Introducing the Life Sciences Verification Program",
-  "url": "https://www.anthropic.com/news/life-sciences-verification-program",
-  "date": "2026-09-17",
-  "kind": "company",
-  "source": "anthropic-news",
-  "summary": null
- },
- {
-  "id": "xai-grok-voice-transcribe-20",
-  "company": "xai",
-  "title": "Grok Voice Transcribe 2.0",
-  "url": "https://docs.x.ai/docs/release-notes#grok-voice-transcribe-20",
-  "date": "2026-09-17",
-  "kind": "feature",
-  "source": "xai-release-notes",
   "summary": null
  }
 ]
