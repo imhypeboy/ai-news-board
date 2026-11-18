@@ -199,6 +199,55 @@ export const changes:Record<string,ChangeDetail> = {
     condition:'사용 중단 권고이며, 이 발표만으로 즉시 서비스 종료를 의미하지 않습니다.',
     status:'deprecated',sourceUrl:'https://docs.x.ai/developers/release-notes#grok-voice-20-deprecation',reviewedAt:'2026-11-04',previousId:'xai-grok-voice-30-is-available',order:1
   },
+  'google-introducing-gemini-4-hydrogen': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Hydrogen 모델 공개',
+    changed:'빠르고 비용 효율적인 일상 코딩·에이전트 작업용 Gemini 4 Hydrogen을 공개했습니다.',
+    audience:'개발자·기업·Gemini 앱 이용자·Google AI Pro·Ultra 구독자',where:'Google AI Studio·Gemini API·Gemini for business·Gemini 앱·Google 검색·Google Antigravity',
+    condition:'Antigravity에서는 유료 Google AI Pro·Ultra 구독자가 쓸 수 있습니다. API 가격은 입력 100만 토큰당 1.50달러, 출력 7.50달러입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/',reviewedAt:'2026-11-19',order:0
+  },
+  'google-build-with-gemini-4-hydrogen': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Hydrogen 개발자 제공',
+    changed:'개발자가 Gemini 4 Hydrogen을 API와 개발 도구에서 쓸 수 있습니다.',
+    audience:'개발자·Google AI Pro·Ultra 구독자',where:'Gemini API(Google AI Studio·Android Studio)·Gemini for business·Google Antigravity',
+    condition:'Antigravity는 유료 Google AI Pro 또는 Ultra 구독자가 쓸 수 있습니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/',reviewedAt:'2026-11-19',previousId:'google-introducing-gemini-4-hydrogen',order:1
+  },
+  'google-gemini-4-hydrogen-search-upgrade': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Hydrogen 검색 적용',
+    changed:'Google 검색에 Gemini 4 Hydrogen을 적용해 복잡한 질문에 표·이미지가 포함된 답을 제공합니다.',
+    audience:'Google 검색 이용자',where:'Google 검색',
+    condition:'AI 모델이 지원하는 모든 언어에서 제공한다고 밝혔습니다.',
+    status:'available',sourceUrl:'https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/',reviewedAt:'2026-11-19',previousId:'google-introducing-gemini-4-hydrogen',order:2
+  },
+  'google-tasks-in-gemini-free-new-features': {
+    product:'Gemini 앱',productId:'gemini-app',label:'Tasks 무료 제공',
+    changed:'Gemini의 Tasks를 무료로 제공하고, 일정 예약·청구서·장보기 같은 고급 기능을 추가합니다.',
+    audience:'Gemini 앱 이용자',where:'Gemini 앱 작업 모드·문자·gemini@google.com 메일 전달',
+    condition:'미국·일본·한국·캐나다·호주·인도에서 무료입니다. 고급 기능은 미국부터 제공합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/',reviewedAt:'2026-11-19'
+  },
+  'google-regional-voices': {
+    product:'Gemini 앱',productId:'gemini-app',label:'지역 음성 추가',
+    changed:'한국어를 포함한 66개 지역 음성을 Gemini 앱에 추가했습니다.',
+    audience:'Gemini 앱 이용자',where:'Android·iOS Gemini 앱',
+    condition:'Gemini Live의 점 세 개 메뉴 등에서 음성을 미리 듣고 고릅니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/',reviewedAt:'2026-11-19'
+  },
+  'google-google-wallet-gemini-app': {
+    product:'Gemini 앱',productId:'gemini-app',label:'Google Wallet 연결',
+    changed:'Google Wallet을 연결해 지출 시각화·예산·구독 확인 같은 개인 금융 질문을 할 수 있습니다.',
+    audience:'미국 Gemini 앱 이용자',where:'Gemini 앱(@Google Wallet 태그)',
+    condition:'미국의 모든 Gemini 앱 이용자가 대상입니다. 금융 계정 연결은 Plaid를 통한 선택 사항입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/',reviewedAt:'2026-11-19'
+  },
+  'deepseek-2026-11-13-releasing-the-full-suite-of-application-apis': {
+    product:'DeepSeek 앱 API',productId:'deepseek-app-apis',label:'앱 기능 API 공개',
+    changed:'웹 검색·파일 입력·URL 읽기·안전 검사를 deepseek-flash API의 매개변수로 쓸 수 있게 했습니다.',
+    audience:'API 개발자',where:'Messages·Responses·Chat Completions API의 deepseek-flash',
+    condition:'가격은 공식 Models & Pricing 문서를 확인해야 합니다. 대중 서비스는 안전 검사 등 규제 의무를 이행해야 한다고 안내합니다.',
+    status:'available',sourceUrl:'https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis',reviewedAt:'2026-11-19'
+  },
   'deepseek-2026-10-17-deepseek-v41-flash-1017-update': {
     product:'DeepSeek Flash',productId:'deepseek-flash',label:'Flash 1017 업데이트',
     changed:'웹·앱과 API의 Flash 모델을 1017 버전으로 갱신했습니다.',
