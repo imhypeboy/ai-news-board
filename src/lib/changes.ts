@@ -212,6 +212,48 @@ export const changes:Record<string,ChangeDetail> = {
     audience:'검색 기능을 연동하는 API 개발자',where:'DeepSeek Search & Fetch API',
     condition:'실제 호출은 공식 Search & Fetch 가이드의 이용 조건을 확인해야 합니다.',
     status:'available',sourceUrl:'https://api-docs.deepseek.com/updates/#opening-up-the-in-house-search-api',reviewedAt:'2026-11-04'
+  },
+  'google-introducing-gemini-4-neon': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Neon 모델 공개',
+    changed:'복잡한 소프트웨어 개발·업무·과학 작업을 빠르게 끝까지 처리하는 Gemini 4 Neon을 공개했습니다.',
+    audience:'개발자·기업·Google AI Pro·Ultra 구독자',where:'Gemini API(Google AI Studio)·기업용 Gemini·Google Antigravity·Gemini 앱',
+    condition:'Antigravity와 Gemini 앱은 Pro·Ultra 구독자 대상입니다. API 가격은 입력 100만 토큰당 3달러, 출력 15달러이며 컨텍스트 창은 100만 토큰입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/',reviewedAt:'2026-11-20'
+  },
+  'google-introducing-gemini-4-hydrogen': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Hydrogen 모델 공개',
+    changed:'일상적인 코딩과 에이전트 작업을 빠르게 처리하는 Gemini 4 Hydrogen을 공개했습니다.',
+    audience:'개발자·기업·Gemini 앱·Google 검색 이용자',where:'Google AI Studio·Gemini API·기업용 Gemini·Gemini 앱·Google 검색·Google Antigravity',
+    condition:'Antigravity는 유료 Google AI Pro·Ultra 구독자 대상입니다. API 가격은 입력 100만 토큰당 1.5달러, 출력 7.5달러입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/',reviewedAt:'2026-11-20'
+  },
+  'google-gemini-lower-memory-devices': {
+    product:'Gemini 앱',productId:'gemini-app',label:'저사양 Android 지원',
+    changed:'메모리가 적은 Android(Go 에디션) 기기에서도 Gemini 앱을 쓸 수 있게 됐습니다.',
+    audience:'지원되는 Android(Go 에디션) 기기 이용자',where:'Google Play의 Gemini 앱·전원 버튼 길게 누르기·파트너 기기 사전 설치',
+    condition:'지원되는 기기에서만 쓸 수 있으며 Transsion 등 파트너의 예정 기기에는 사전 설치됩니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/',reviewedAt:'2026-11-20'
+  },
+  'google-regional-voices': {
+    product:'Gemini 앱',productId:'gemini-app',label:'지역 음성',
+    changed:'지역 억양을 살린 새 음성 66개를 Gemini 앱에서 고를 수 있습니다.',
+    audience:'Gemini 앱 이용자',where:'Android·iOS Gemini 앱의 Gemini Live 메뉴·음성 설정',
+    condition:'발표 시점에 제공을 시작했습니다. 한국어를 포함한 일부 언어 음성이 들어 있습니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/',reviewedAt:'2026-11-20'
+  },
+  'google-google-wallet-gemini-app': {
+    product:'Gemini 앱',productId:'gemini-app',label:'Google Wallet 연결',
+    changed:'Google Wallet을 연결해 소비 습관을 반영한 개인 재무 답변을 받을 수 있습니다.',
+    audience:'미국의 Gemini 앱 이용자',where:'Gemini 앱(@Google Wallet 태그)',
+    condition:'미국 이용자 대상입니다. 카드·은행 계좌는 Plaid로 Wallet에 연결하면 더 깊은 분석을 받을 수 있습니다(선택).',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/',reviewedAt:'2026-11-20'
+  },
+  'deepseek-2026-11-13-releasing-the-full-suite-of-application-apis': {
+    product:'DeepSeek Flash',productId:'deepseek-flash',label:'앱 기능 API 공개',
+    changed:'웹 검색·파일 입력·URL 읽기·모델 안전 점검 같은 DeepSeek 앱 기능을 개발자용 API로 열었습니다.',
+    audience:'API 개발자',where:'deepseek-flash 모델의 Messages·Responses·Chat Completions API',
+    condition:'해당 매개변수나 도구(deepseek_web_search, deepseek_read_url 등)를 켜서 사용합니다.',
+    status:'available',sourceUrl:'https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis',reviewedAt:'2026-11-20'
   }
 };
 
