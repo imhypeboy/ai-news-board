@@ -1,5 +1,85 @@
 [
  {
+  "id": "google-genie-4-in-gemini-api",
+  "company": "google",
+  "title": "Genie 4 is now available on the Gemini API.",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/",
+  "date": "2026-11-20",
+  "kind": "model",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "google-switch-ai-assistants-transfer-history",
+  "company": "google",
+  "title": "ICYMI: Transfer your history from other AI apps into Gemini.",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history/",
+  "date": "2026-11-20",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-computer-use-mac",
+  "company": "google",
+  "title": "Let Gemini tackle repetitive chores on your Mac",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
+  "date": "2026-11-20",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "openai-deploying-daybreak-red",
+  "company": "openai",
+  "title": "Deploying Daybreak Red",
+  "url": "https://openai.com/business/learn/deploying-daybreak-red",
+  "date": "2026-11-19",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-codex-security-plugin-demo",
+  "company": "openai",
+  "title": "Explore the Codex Security Plugin",
+  "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+  "date": "2026-11-19",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-daybreak-blue-onboarding-demo",
+  "company": "openai",
+  "title": "Get started with Daybreak Blue",
+  "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+  "date": "2026-11-19",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-how-openai-performance-factory-keeps-chatgpt-fast",
+  "company": "openai",
+  "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+  "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+  "date": "2026-11-19",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-pr-scans-demo",
+  "company": "openai",
+  "title": "See PR scans in action",
+  "url": "https://openai.com/business/learn/pr-scans-demo",
+  "date": "2026-11-19",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "google-genie-4-now-available-project-genie",
   "company": "google",
   "title": "Genie 4 is now available",
