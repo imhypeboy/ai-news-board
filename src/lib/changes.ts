@@ -212,6 +212,76 @@ export const changes:Record<string,ChangeDetail> = {
     audience:'검색 기능을 연동하는 API 개발자',where:'DeepSeek Search & Fetch API',
     condition:'실제 호출은 공식 Search & Fetch 가이드의 이용 조건을 확인해야 합니다.',
     status:'available',sourceUrl:'https://api-docs.deepseek.com/updates/#opening-up-the-in-house-search-api',reviewedAt:'2026-11-04'
+  },
+  'openai-introducing-chatgpt-wallet': {
+    product:'ChatGPT Wallet',productId:'chatgpt-wallet',label:'에이전트 결제 지갑',
+    changed:'에이전트가 실제 카드 정보 없이 결제하고 구매마다 보안 확인을 거치는 ChatGPT Wallet을 공개했습니다.',
+    audience:'미국의 ChatGPT Pro 구독자(만 18세 이상)',where:'dots',
+    condition:'미국에서 발급된 적격 카드가 필요하며, 단계적으로 제공됩니다.',
+    status:'limited',sourceUrl:'https://openai.com/index/introducing-chatgpt-wallet',reviewedAt:'2026-11-23'
+  },
+  'xai-grok-build-01-end-of-life': {
+    product:'Grok Build',productId:'grok-build',label:'grok-build-0.1 종료',
+    changed:'grok-build-0.1이 2026년 11월 19일 서비스를 종료해 API에서 더 이상 제공되지 않습니다.',
+    audience:'grok-build-0.1을 쓰던 API 개발자',where:'xAI API',
+    condition:'종료일은 2026-11-19입니다. 대체 모델은 릴리스 노트에서 확인해야 합니다.',
+    status:'deprecated',sourceUrl:'https://docs.x.ai/docs/release-notes#grok-build-01-end-of-life',reviewedAt:'2026-11-23'
+  },
+  'google-introducing-gemini-4-hydrogen': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Hydrogen 공개',
+    changed:'일상적인 코딩과 에이전트 작업을 빠르게 처리하는 Gemini 4 Hydrogen을 공개했습니다.',
+    audience:'개발자·기업·Gemini 앱과 검색 이용자',where:'Google AI Studio·Gemini API·Gemini for business·Gemini 앱·Google 검색',
+    condition:'Google Antigravity에서는 유료 Google AI Pro·Ultra 구독자가 쓸 수 있습니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/',reviewedAt:'2026-11-23'
+  },
+  'google-genie-4-in-gemini-api': {
+    product:'Genie',productId:'genie',label:'Genie 4 API 제공',
+    changed:'텍스트나 이미지로 소리가 있는 720p·24fps 월드를 만들 수 있는 Genie 4를 Gemini API로 제공합니다.',
+    audience:'개발자',where:'Gemini API(Interactions API)·Google AI Studio',
+    condition:'요금은 공식 가격 안내를 확인해야 합니다. 모든 결과물에 SynthID 워터마크가 들어갑니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/',reviewedAt:'2026-11-23'
+  },
+  'google-computer-use-mac': {
+    product:'Gemini 앱',productId:'gemini-app',label:'Mac 컴퓨터 사용',
+    changed:'Mac용 Gemini 앱에서 파일·데스크톱 앱·웹의 반복 작업을 Gemini가 대신 처리합니다.',
+    audience:'만 18세 이상 개인 Google 계정의 Google AI Plus·Pro·Ultra 이용자',where:'Mac용 Gemini 앱(gemini.google/mac)',
+    condition:'Apple Silicon Mac과 macOS Sequoia 15.0 이상이 필요합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/',reviewedAt:'2026-11-23'
+  },
+  'google-gemini-lower-memory-devices': {
+    product:'Gemini 앱',productId:'gemini-app',label:'저사양 기기 지원',
+    changed:'메모리가 적은 Android(Go edition) 기기에서도 Gemini 앱을 쓸 수 있습니다.',
+    audience:'적격 Android(Go edition) 기기 이용자',where:'Gemini 앱(Google Play)',
+    condition:'적격 기기만 지원합니다. 지원 휴대폰은 전원 버튼 길게 누르기로도 실행할 수 있습니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/',reviewedAt:'2026-11-23'
+  },
+  'google-regional-voices': {
+    product:'Gemini 앱',productId:'gemini-app',label:'지역 음성 66개',
+    changed:'지역 방언을 반영한 음성 66개를 Gemini 앱에 추가했습니다. 한국어 음성도 포함됩니다.',
+    audience:'Gemini 앱 이용자',where:'Android·iOS의 Gemini 앱(Gemini Live 메뉴 등)',
+    condition:'선택한 음성이 앱 전체에 적용됩니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/',reviewedAt:'2026-11-23'
+  },
+  'google-google-wallet-gemini-app': {
+    product:'Gemini 앱',productId:'gemini-app',label:'Google Wallet 연결',
+    changed:'Google Wallet을 연결해 지출 내역을 반영한 개인 재무 답변을 받을 수 있습니다.',
+    audience:'미국의 Gemini 앱 이용자',where:'Gemini 앱에서 @Google Wallet 호출',
+    condition:'미국에서 제공합니다. 은행·카드 계정 연결은 Plaid를 통하는 선택 사항입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/',reviewedAt:'2026-11-23'
+  },
+  'google-connected-apps-holiday-errands': {
+    product:'Connected Apps',productId:'google-connected-apps',label:'연말 생활 앱 확대',
+    changed:'장보기·신용·세금 등 새 Connected Apps를 Search와 Gemini 앱에서 쓸 수 있습니다.',
+    audience:'미국 이용자',where:'Google 검색·Gemini 앱',
+    condition:'미국에서 제공합니다. Angi·Thumbtack 연결은 앞으로 몇 주 안에 추가됩니다.',
+    status:'available',sourceUrl:'https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/',reviewedAt:'2026-11-23'
+  },
+  'deepseek-2026-11-13-releasing-the-full-suite-of-application-apis': {
+    product:'DeepSeek 앱 API',productId:'deepseek-app-apis',label:'앱 기능 API 공개',
+    changed:'웹 검색·파일 입력·URL 읽기 등 DeepSeek 앱의 대화 기능을 API 매개변수로 쓸 수 있습니다.',
+    audience:'DeepSeek API 개발자',where:'Messages·Responses·Chat Completions API의 deepseek-flash',
+    condition:'기존 API에서 해당 매개변수를 켜서 사용합니다. 세부 이용 조건은 공식 가이드를 확인해야 합니다.',
+    status:'available',sourceUrl:'https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis',reviewedAt:'2026-11-23'
   }
 };
 
