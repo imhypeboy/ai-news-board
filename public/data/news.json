@@ -1908,35 +1908,5 @@
   "kind": "policy",
   "source": "openai-news",
   "summary": null
- },
- {
-  "id": "openai-priorities-principles-third-party-assessments",
-  "company": "openai",
-  "title": "Priorities and principles for effective third party assessments",
-  "url": "https://openai.com/index/priorities-principles-third-party-assessments",
-  "date": "2026-09-22",
-  "kind": "policy",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "anthropic-claude-haiku-5-5",
-  "company": "anthropic",
-  "title": "Introducing Claude Haiku 5.5",
-  "url": "https://www.anthropic.com/claude-haiku-5-5",
-  "date": "2026-09-22",
-  "kind": "model",
-  "source": "anthropic-news",
-  "summary": null
- },
- {
-  "id": "anthropic-claude-opus-5-5",
-  "company": "anthropic",
-  "title": "Introducing Claude Opus 5.5",
-  "url": "https://www.anthropic.com/claude-opus-5-5",
-  "date": "2026-09-22",
-  "kind": "model",
-  "source": "anthropic-news",
-  "summary": null
  }
 ]
