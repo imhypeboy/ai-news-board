@@ -1,5 +1,15 @@
 [
  {
+  "id": "openai-perplexity-and-intelligence",
+  "company": "openai",
+  "title": "Perplexity and Intelligence",
+  "url": "https://openai.com/index/perplexity-and-intelligence",
+  "date": "2026-11-22",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "google-connected-apps-holiday-errands",
   "company": "google",
   "title": "Get your year-end tasks done with new Connected Apps.",
@@ -1826,86 +1836,6 @@
   "url": "https://openai.com/index/two-years-of-openai-academy",
   "date": "2026-09-24",
   "kind": "company",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-airbnb-gpt-6-astra",
-  "company": "openai",
-  "title": "Airbnb widens access to GPT-6 Astra and OpenAI frontier models",
-  "url": "https://openai.com/index/airbnb-gpt-6-astra",
-  "date": "2026-09-23",
-  "kind": "company",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-better-prompt-caching-for-gpt-6",
-  "company": "openai",
-  "title": "Better prompt caching for GPT-6",
-  "url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
-  "date": "2026-09-23",
-  "kind": "feature",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-chatgpt-ads-expands-southeast-asia-taiwan",
-  "company": "openai",
-  "title": "ChatGPT Ads expands to Southeast Asia and Taiwan",
-  "url": "https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
-  "date": "2026-09-23",
-  "kind": "company",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-grab-openai-ai-skills-southeast-asia",
-  "company": "openai",
-  "title": "Grab and OpenAI bring practical AI skills to Southeast Asia",
-  "url": "https://openai.com/index/grab-openai-ai-skills-southeast-asia",
-  "date": "2026-09-23",
-  "kind": "policy",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-introducing-gpt-6-sol-and-luna",
-  "company": "openai",
-  "title": "Introducing GPT-6 Sol and Luna",
-  "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
-  "date": "2026-09-23",
-  "kind": "model",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-introducing-mentalhealthbench",
-  "company": "openai",
-  "title": "Introducing MentalHealthBench",
-  "url": "https://openai.com/index/introducing-mentalhealthbench",
-  "date": "2026-09-23",
-  "kind": "research",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-openai-extends-cyber-access-to-ukraine-for-civilian-defense",
-  "company": "openai",
-  "title": "OpenAI extends cyber access to Ukraine for civilian defense",
-  "url": "https://openai.com/index/openai-extends-cyber-access-to-ukraine-for-civilian-defense",
-  "date": "2026-09-23",
-  "kind": "policy",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-sam-altman-un-security-council-remarks",
-  "company": "openai",
-  "title": "Sam Altman’s remarks at the United Nations Security Council",
-  "url": "https://openai.com/index/sam-altman-un-security-council-remarks",
-  "date": "2026-09-23",
-  "kind": "policy",
   "source": "openai-news",
   "summary": null
  }
