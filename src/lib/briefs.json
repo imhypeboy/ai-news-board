@@ -848,5 +848,325 @@
     "text": "grok-imagine-image-quality 모델이 서비스 종료(retired)됐습니다.",
     "basis": "title",
     "sourceUrl": "https://docs.x.ai/docs/release-notes#grok-imagine-image-quality-retired"
+  },
+  "openai-perplexity-and-intelligence": {
+    "text": "OpenAI 수석 과학자가 AI 모델 진척을 비교하는 공통 지표로 퍼플렉시티(교차 엔트로피 손실)를 제안하고, OpenAI의 사전학습 진척 측정 결과를 공개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/perplexity-and-intelligence"
+  },
+  "google-connected-apps-holiday-errands": {
+    "text": "미국에서 Search와 Gemini 앱에 식료품 주문(Albertsons·Safeway·Shaw's·Target)과 신용·세금 조회(Experian·H&R Block) 등 연동 앱을 추가했습니다. Angi·Thumbtack은 곧 연결됩니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/"
+  },
+  "openai-introducing-medchembench": {
+    "text": "신약 후보 발굴에 쓰이는 약화학 추론 과제 99개로 AI 모델을 평가하는 벤치마크 MedChemBench를 공개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/introducing-medchembench"
+  },
+  "anthropic-ipo-close": {
+    "text": "Anthropic이 기업공개(IPO)를 마무리했다고 발표했습니다. 주당 83달러에 Class A 보통주를 공모했고, 11월 19일 나스닥에서 ANT 종목으로 거래를 시작했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/news/ipo-close"
+  },
+  "google-genie-4-in-gemini-api": {
+    "text": "Genie 4를 Gemini API(Interactions API)와 Google AI Studio에서 개발자가 쓸 수 있게 했습니다. 텍스트·이미지로 소리가 있는 720p 상호작용 월드를 만듭니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/"
+  },
+  "google-switch-ai-assistants-transfer-history": {
+    "text": "다른 AI 비서의 대화 기록과 선호 정보를 Gemini로 옮기는 방법을 안내합니다. ZIP 파일과 요약을 가져와 대화를 이어갈 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history/"
+  },
+  "google-computer-use-mac": {
+    "text": "Mac용 Gemini 앱에 컴퓨터 사용 기능을 추가했습니다. 별도 창에서 앱과 웹을 직접 조작해 반복 작업을 처리하며, 모든 동작은 사용자가 승인합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+  },
+  "openai-deploying-daybreak-red": {
+    "text": "Daybreak Red로 감독형 보안 조사를 수행하기 위한 격리 환경의 참조 아키텍처 가이드를 공개했습니다. 안전 장치와 설정, 조사 실행·모니터링 방법을 다룹니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/business/learn/deploying-daybreak-red"
+  },
+  "openai-codex-security-plugin-demo": {
+    "text": "Codex Security Plugin의 사용 흐름을 시작부터 결과 검토까지 보여 주는 시연 영상을 공개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/business/learn/codex-security-plugin-demo"
+  },
+  "openai-daybreak-blue-onboarding-demo": {
+    "text": "Daybreak Blue를 처음 설정하는 온보딩 과정을 보여 주는 시연 영상을 공개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/business/learn/daybreak-blue-onboarding-demo"
+  },
+  "openai-how-openai-performance-factory-keeps-chatgpt-fast": {
+    "text": "Codex 기반으로 성능 저하를 찾고 고치는 자동 시스템 Performance Factory를 소개합니다. 회귀 워크플로가 석 달 남짓 동안 1,700건 넘게 조사를 추적했다고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"
+  },
+  "openai-pr-scans-demo": {
+    "text": "풀 리퀘스트 작업 흐름에서 PR 스캔 결과를 검토하는 과정을 보여 주는 시연 영상을 공개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/business/learn/pr-scans-demo"
+  },
+  "google-genie-4-now-available-project-genie": {
+    "text": "Google AI Ultra 구독자에게 Genie 4 기반의 새 Project Genie를 제공합니다. 자연어로 환경을 실시간 편집하고 소리를 넣으며, 커뮤니티 갤러리에서 공유할 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+  },
+  "google-introducing-gemini-4-neon": {
+    "text": "복잡한 소프트웨어 개발·업무·과학 작업을 빠르게 끝내도록 만든 Gemini 4 Neon을 공개했습니다. 100만 토큰 컨텍스트를 지원하며 Gemini API 등에서 제공을 시작합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+  },
+  "google-gemini-lower-memory-devices": {
+    "text": "메모리가 적은 Android(Go 에디션) 기기에서도 Gemini 앱을 쓸 수 있게 했습니다. 앱 구조를 다시 만들어 Gemini Live와 이미지 생성 등을 지원합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
+  },
+  "xai-grok-build-01-end-of-life": {
+    "text": "grok-build-0.1이 11월 19일 서비스를 종료해 API에서 더 이상 제공되지 않습니다. 같은 릴리스 노트에 이미지 모델 요청 변경과 콘텐츠 가이드라인 설정 등도 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://docs.x.ai/docs/release-notes#grok-build-01-end-of-life"
+  },
+  "openai-advancing-chip-design-with-our-models": {
+    "text": "OpenAI 모델이 자체 추론 칩 Jalapeño의 회로 설계를 개선한 사례와 AMD 하드웨어 적용, Synopsys와의 설계 도구 연동 계획을 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/advancing-chip-design-with-our-models"
+  },
+  "openai-inside-the-codex-sandbox": {
+    "text": "Codex가 사용자 컴퓨터에서 명령을 실행할 때 파일 시스템·네트워크 제한을 지키는 샌드박스의 설계와 동작 방식을 설명합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/inside-the-codex-sandbox"
+  },
+  "openai-introducing-gpt-6-2-astra-sol": {
+    "text": "최상위 모델 GPT-6.2 Astra와 효율적인 GPT-6.2 Sol을 공개했습니다. 전문 업무 결과물과 코딩, 컴퓨터 사용을 개선했고 더 적은 출력 토큰으로 처리한다고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+  },
+  "openai-le-groupe-figaro-and-openai-announce-partnership": {
+    "text": "Le Groupe Figaro와 제휴해 Le Figaro 기사를 요약과 발췌, 원문 링크 형태로 ChatGPT에서 찾아볼 수 있게 합니다. 편집 독립성은 Le Figaro가 유지합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership"
+  },
+  "openai-managing-frontier-ai-risk": {
+    "text": "학습 단계부터 배포까지 최신 AI 모델의 위험을 관리하는 방식을 설명합니다. 정렬, 샌드박스, 차단 장치, 모니터링 등 여러 겹의 보호 체계를 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/managing-frontier-ai-risk"
+  },
+  "openai-research-acceleration-jagged-frontier": {
+    "text": "코딩 에이전트가 OpenAI의 AI 연구 속도를 얼마나 높였는지 내부 측정 결과를 공개합니다. 분야별 성과 차이와 사람이 계속 관여하는 방식도 다룹니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/research-acceleration-jagged-frontier"
+  },
+  "openai-the-silent-consensus": {
+    "text": "OpenAI 전략 미래 책임자가 하버드 강연을 바탕으로, 고성능 AI가 사회를 어떻게 바꿀 수 있고 사람들이 제도에 대한 통제권을 어떻게 지킬지 쓴 글입니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/the-silent-consensus"
+  },
+  "anthropic-anthropic-prices-initial-public-offering": {
+    "text": "Anthropic이 기업공개(IPO)의 공모가를 주당 83달러로 정했다고 발표했습니다. 11월 19일 나스닥에서 ANT 종목으로 거래를 시작할 예정입니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+  },
+  "google-alphagenome-disease-research": {
+    "text": "Google DeepMind 연구자가 유전체 분석 모델 AlphaGenome과 AlphaGenome Atlas가 질병 이해에 어떻게 쓰일 수 있는지 설명하는 글입니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research/"
+  },
+  "google-tasks-in-gemini-free-new-features": {
+    "text": "Gemini가 예약, 요금 관리, 장보기 같은 작업을 대신 처리하는 Tasks 기능을 소개합니다. Chat을 Task로 전환하거나 문자·이메일 전달로 쓸 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+  },
+  "google-gemini-4-carbon-builders": {
+    "text": "개발자 5팀이 Gemini 4 Carbon으로 만든 물리 시뮬레이션, 3D 설계, 데이터 도구 등의 사례를 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders/"
+  },
+  "openai-astra-law-6-2": {
+    "text": "GPT-6.2 Astra에 법률 검색 색인을 더한 Astra for Law의 새 버전을 공개했습니다. 모든 ChatGPT Enterprise 고객이 신뢰 접근 프로그램으로 이용을 요청할 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/astra-law-6-2"
+  },
+  "openai-expanding-chatgpt-for-academic-researchers": {
+    "text": "ChatGPT for Academic Researchers를 확대해 연구자 최대 20만 명에게 무료 접근을 제공합니다. 11월 23일부터 신청을 받고 5만 건의 새 지원을 선착순으로 지급합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/expanding-chatgpt-for-academic-researchers"
+  },
+  "openai-introducing-chatgpt-for-sales": {
+    "text": "영업팀을 위한 Sales 플러그인과 30개 이상의 파트너 플러그인을 ChatGPT에 추가했습니다. 고객 준비, 제안서, CRM 후속 작업을 돕습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/introducing-chatgpt-for-sales"
+  },
+  "openai-introducing-openai-for-chile": {
+    "text": "칠레 정부와 협력해 공공 부문의 책임 있는 AI 도입, 공무원 역량 강화, 현지 스타트업의 AI 앱 개발을 지원하는 OpenAI for Chile를 시작합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/introducing-openai-for-chile"
+  },
+  "openai-strengthening-nato-allied-cyber-defences-ai": {
+    "text": "Daybreak으로 NATO와 동맹국 사이버 기관의 방어 인력이 취약점 점검과 수정 검증에 고급 AI를 쓰도록 지원하는 협력을 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai"
+  },
+  "openai-strengthening-online-child-safety": {
+    "text": "아동 성착취물(CSAM) 탐지 도구, 유해 행동 개입, 개발자용 안내서, 수사 지원 등 온라인 아동 안전 강화 조치를 발표했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/strengthening-online-child-safety"
+  },
+  "google-regional-voices": {
+    "text": "Android와 iOS의 Gemini 앱에 지역 억양을 반영한 66개 음성을 추가했습니다. 한국어를 포함한 여러 언어에서 고를 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/"
+  },
+  "openai-step-toward-defining-the-standard-model": {
+    "text": "과학 블로그의 첫 외부 기고로, 물리학자가 GPT-6 Astra와 함께 표준모형의 격자 정의 후보를 연구한 과정을 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/step-toward-defining-the-standard-model"
+  },
+  "openai-advancing-computer-use-for-healthcare-teams": {
+    "text": "의료 현장의 임상·행정 업무에서 컴퓨터 사용 에이전트의 성능, 안전성, 비용을 측정한 새 결과와 의료 기관 협력 사례를 공개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/advancing-computer-use-for-healthcare-teams"
+  },
+  "openai-lvmh-media-division-partnership": {
+    "text": "LVMH 미디어 부문과 전략 협약을 맺고 소속 매체의 기사를 ChatGPT에서 더 쉽게 볼 수 있게 합니다. ChatGPT Enterprise도 팀에 도입됩니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/lvmh-media-division-partnership"
+  },
+  "openai-more-ways-to-move-care-forward-with-chatgpt-for-healthcare": {
+    "text": "ChatGPT for Healthcare에 컴퓨터 사용 에이전트, 개선된 임상 검색, 20개 넘는 의료 소프트웨어 연동 플러그인을 추가했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare"
+  },
+  "openai-our-first-phase-of-embedded-assessments": {
+    "text": "Apollo Research, METR, Transluce, Goodfire와 계약을 맺고 모델 정렬과 안전장치를 독립적으로 평가하는 첫 단계 임베디드 평가를 시작합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/our-first-phase-of-embedded-assessments"
+  },
+  "openai-our-new-blog-for-science": {
+    "text": "과학자와 연구자가 AI로 얻은 결과와 연구 방법을 공유하는 OpenAI 과학 블로그를 시작합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/our-new-blog-for-science"
+  },
+  "openai-science-at-the-frontier": {
+    "text": "ChatGPT for Academic Researchers 시범에 참여한 과학자 1,819명의 대화를 분석하고 251명을 조사한 보고서를 공개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/science-at-the-frontier"
+  },
+  "openai-the-kings-trust-and-openai": {
+    "text": "OpenAI가 영국 청년 자선단체 The King's Trust에 100만 파운드를 기부해 최대 2만 5천 명의 청년이 AI 직무 역량을 쌓도록 돕습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/the-kings-trust-and-openai"
+  },
+  "openai-introducing-chatgpt-wallet": {
+    "text": "에이전트가 실제 카드 정보 없이 구매를 결제하는 ChatGPT Wallet을 공개했습니다. 처음에는 미국 ChatGPT Pro 구독자가 dots에서 쓸 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/introducing-chatgpt-wallet"
+  },
+  "google-google-wallet-gemini-app": {
+    "text": "미국 Gemini 앱 이용자가 Google Wallet을 연결해 지출 습관을 반영한 답변을 받을 수 있게 했습니다. 카드·은행 계정 연결은 선택입니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/"
+  },
+  "google-build-with-gemini-4-hydrogen": {
+    "text": "코딩과 에이전트 작업을 위한 Gemini 4 Hydrogen을 개발자가 쓸 수 있게 했습니다. Google AI Studio, Android Studio, Gemini for business 등에서 제공합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/"
+  },
+  "google-research-with-gemini-in-chrome": {
+    "text": "Chrome의 Gemini로 다른 탭을 열지 않고 글 요약, 제품 비교, 개념 설명 같은 답을 얻는 방법을 안내합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/research-with-gemini-in-chrome/"
+  },
+  "google-gemini-4-hydrogen-search-upgrade": {
+    "text": "Google 검색에 Gemini 4 Hydrogen을 전 세계에 적용했습니다. 복합 질문의 의도를 파악해 표와 이미지가 포함된 답을 보여 줍니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+  },
+  "google-introducing-gemini-4-hydrogen": {
+    "text": "빠르고 효율적인 Gemini 4 Hydrogen을 공개했습니다. Google AI Studio, Gemini API, Gemini 앱, 검색 등 모든 등급에 제공하고, 사고 수준을 4단계로 조절합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+  },
+  "deepseek-2026-11-13-releasing-the-full-suite-of-application-apis": {
+    "text": "DeepSeek 앱의 웹 검색, 파일 입력, URL 읽기 기능을 기존 API의 매개변수로 켤 수 있게 했습니다. 검색·OCR·음성 인식·음성 합성은 별도 API로도 제공합니다.",
+    "basis": "article",
+    "sourceUrl": "https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis"
+  },
+  "openai-children-first-declaration": {
+    "text": "파리 평화 포럼에서 아동 대상 AI 안전 헌장에 서명하고, AI가 아동에게 미치는 영향을 측정하는 연구 네트워크에 200만 달러를 지원하기로 했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/children-first-declaration"
+  },
+  "google-gemini-on-apple-carplay": {
+    "text": "Apple CarPlay에서 Gemini Live를 쓸 수 있게 했습니다. 운전 중 음성으로 일정 확인, 이메일 요약, 브리핑을 받을 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/"
+  },
+  "openai-chatgpt-plus-for-veterans": {
+    "text": "전역 군인과 제대 군인에게 ChatGPT Plus 1년을 무료로 제공한 지 1년 만에 2만 명 넘게 신청했다고 밝히고, 이용 사례와 교육 계획을 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/chatgpt-plus-for-veterans"
+  },
+  "google-gemini-4-carbon-now-available": {
+    "text": "Gemini 4 Carbon을 개발자·기업·일반 이용자에게 제공합니다. 장시간 에이전트 작업과 사이버 보안에 강한 최상위 모델로, API와 Ultra 구독자용 앱 등에서 쓸 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+  },
+  "google-gemini-intelligence-november-features-devices": {
+    "text": "Android용 Gemini Intelligence를 Pixel 10과 motorola signature 27 등 더 많은 기기로 넓히고 새 기능을 추가했다고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/"
+  },
+  "google-multimodal-knowledge-agent-benchmark": {
+    "text": "Artificial Analysis와 함께 도면·차트처럼 시각 자료가 많은 업무에서 에이전트의 추론을 평가하는 벤치마크 MKA를 공개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/"
+  },
+  "openai-chatgpt-enterprise-aws-marketplace": {
+    "text": "ChatGPT Enterprise를 AWS Marketplace에서 구매할 수 있게 했습니다. 기존 AWS 결제와 약정 사용분을 활용해 도입할 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/chatgpt-enterprise-aws-marketplace"
+  },
+  "openai-closing-ai-guidance-gap-education": {
+    "text": "ThinkYoung 연구와 EMEA 교육 협력 사례를 바탕으로 교사 지원, AI 소양, 자기주도 학습에 필요한 지침 공백을 짚습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/closing-ai-guidance-gap-education"
+  },
+  "openai-helping-caregivers-use-ai-in-everyday-life": {
+    "text": "전미 가족 돌봄자의 달을 맞아 OpenAI Academy가 미국 5개 도시에서 돌봄자를 위한 무료 ChatGPT 실습 워크숍을 엽니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life"
+  },
+  "openai-introducing-businesses-chatgpt": {
+    "text": "기업이 정보를 등록·관리하고 ChatGPT 내 노출 통계를 보는 Business Hub와 Business Agents를 베타로 선보입니다. 에이전트는 미국의 일부 사업자부터 제공합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/introducing-businesses-chatgpt"
+  },
+  "openai-ai-effect-on-freelance-work": {
+    "text": "Upwork와의 공동 연구로 AI 시대에 프리랜서 수요가 어떻게 바뀌는지 분석했습니다. AI 관련 프로젝트는 예산과 작업 시간이 더 크다고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/ai-effect-on-freelance-work"
+  },
+  "anthropic-roadshow-launch": {
+    "text": "Anthropic이 기업공개(IPO) 로드쇼를 시작했습니다. Class A 보통주 8억 2,500만 주를 공모하고, 희망 공모가는 70~78달러입니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/news/roadshow-launch"
+  },
+  "google-adobe-google-partnership-integration": {
+    "text": "Adobe MAX에서 Adobe와의 제휴 확대를 발표했습니다. Adobe의 창작·생산성 도구를 Google 제품에, Google의 AI 모델을 Adobe 앱에 연결합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/"
+  },
+  "openai-control-room": {
+    "text": "연구 인프라의 모델 작업을 한곳에서 추적하고 안전 문제가 생기면 신속히 중단하는 Control Room을 소개합니다. 중단 결정 후 35초 안에 모델 출력을 멈춥니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/control-room"
+  },
+  "anthropic-claude-fable-and-mythos-5-2": {
+    "text": "코딩, 추론, 비전을 개선한 Claude Fable 5.2와 Claude Mythos 5.2를 공개했습니다. 어려운 기술 과제를 위한 모델이며 Fable은 모든 이용자에게 제공합니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
   }
 }
