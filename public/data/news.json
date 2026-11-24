@@ -1,5 +1,55 @@
 [
  {
+  "id": "openai-introducing-shirudo",
+  "company": "openai",
+  "title": "OpenAI and Cisco introduce Shirudo",
+  "url": "https://openai.com/index/introducing-shirudo",
+  "date": "2026-11-24",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-google-search-personal-intelligence-apps",
+  "company": "google",
+  "title": "A more tailored Google Search that’s uniquely yours",
+  "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+  "date": "2026-11-24",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-canvas-tasks",
+  "company": "google",
+  "title": "Here are 4 things you didn’t know you could do with Gemini Canvas.",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/",
+  "date": "2026-11-24",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-4-hydrogen-builders",
+  "company": "google",
+  "title": "See what 6 builders are making with Gemini 4 Hydrogen",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/",
+  "date": "2026-11-24",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "openai-connected-intelligence-for-in-house-legal",
+  "company": "openai",
+  "title": "Connected intelligence for in-house legal",
+  "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+  "date": "2026-11-23",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "openai-perplexity-and-intelligence",
   "company": "openai",
   "title": "Perplexity and Intelligence",
@@ -1827,16 +1877,6 @@
   "date": "2026-09-28",
   "kind": "model",
   "source": "anthropic-news",
-  "summary": null
- },
- {
-  "id": "openai-two-years-of-openai-academy",
-  "company": "openai",
-  "title": "Two years of OpenAI Academy",
-  "url": "https://openai.com/index/two-years-of-openai-academy",
-  "date": "2026-09-24",
-  "kind": "company",
-  "source": "openai-news",
   "summary": null
  }
 ]
