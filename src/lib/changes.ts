@@ -212,6 +212,41 @@ export const changes:Record<string,ChangeDetail> = {
     audience:'검색 기능을 연동하는 API 개발자',where:'DeepSeek Search & Fetch API',
     condition:'실제 호출은 공식 Search & Fetch 가이드의 이용 조건을 확인해야 합니다.',
     status:'available',sourceUrl:'https://api-docs.deepseek.com/updates/#opening-up-the-in-house-search-api',reviewedAt:'2026-11-04'
+  },
+  'google-introducing-gemini-4-neon': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Neon 모델 공개',
+    changed:'소프트웨어 개발·업무·과학 작업을 빠르게 끝내는 Gemini 4 Neon을 공개했습니다.',
+    audience:'개발자·기업, Google AI Pro·Ultra 구독자',where:'Gemini API(Google AI Studio)·Gemini for business·Antigravity·Gemini 앱',
+    condition:'Antigravity는 유료 Pro·Ultra, Gemini 앱은 Pro·Ultra 구독자 대상이며 순차 제공됩니다. API는 입력 100만 토큰당 $3, 출력 $15이고 컨텍스트는 100만 토큰입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/',reviewedAt:'2026-11-25'
+  },
+  'google-introducing-gemini-4-hydrogen': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Hydrogen 모델 공개',
+    changed:'일상적 코딩과 에이전트 작업을 빠르게 처리하는 Gemini 4 Hydrogen을 공개했습니다.',
+    audience:'개발자·기업·Gemini 앱과 검색 이용자',where:'Google AI Studio·Gemini API·Gemini for business·Gemini 앱·Google 검색·Antigravity',
+    condition:'원문은 모든 등급에 제공한다고 밝히며 Antigravity는 유료 Pro·Ultra 구독자 대상입니다. API 가격은 입력 100만 토큰당 $1.50, 출력 $7.50입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/',reviewedAt:'2026-11-25'
+  },
+  'google-genie-4-in-gemini-api': {
+    product:'Genie',productId:'genie',label:'Genie 4 API 제공',
+    changed:'Genie 4를 개발자가 Gemini API에서 쓸 수 있게 했습니다. 텍스트·이미지로 소리가 있는 720p 24fps 세계를 생성합니다.',
+    audience:'Gemini API 개발자',where:'Gemini API(Interactions API)·Google AI Studio',
+    condition:'가격과 이용 방법은 원문이 안내한 Gemini API 문서를 확인해야 합니다. 모든 출력에 SynthID 워터마크가 들어갑니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/',reviewedAt:'2026-11-25'
+  },
+  'xai-grok-build-01-end-of-life': {
+    product:'Grok Build',productId:'grok-build',label:'grok-build-0.1 종료',
+    changed:'grok-build-0.1이 2026년 11월 19일 서비스를 종료해 API에서 더 이상 제공되지 않습니다.',
+    audience:'grok-build-0.1을 사용하던 API 이용자',where:'xAI API',
+    condition:'종료일 이후에는 해당 모델을 호출할 수 없습니다.',
+    status:'deprecated',sourceUrl:'https://docs.x.ai/docs/release-notes#grok-build-01-end-of-life',reviewedAt:'2026-11-25'
+  },
+  'deepseek-2026-11-13-releasing-the-full-suite-of-application-apis': {
+    product:'DeepSeek Flash',productId:'deepseek-flash',label:'애플리케이션 API 공개',
+    changed:'웹 검색·파일 입력·URL 읽기 등 DeepSeek 앱의 기능을 개발자용 API로 열었습니다.',
+    audience:'DeepSeek API 개발자',where:'deepseek-flash의 Messages·Responses·Chat Completions API',
+    condition:'기존 API에서 해당 매개변수나 도구를 켜서 씁니다. 세부 조건은 원문 가이드를 확인해야 합니다.',
+    status:'available',sourceUrl:'https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis',reviewedAt:'2026-11-25'
   }
 };
 
