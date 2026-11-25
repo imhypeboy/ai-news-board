@@ -254,7 +254,20 @@ export const changes:Record<string,ChangeDetail> = {
     audience:'미국 ChatGPT Pro 구독자',where:'dots',
     condition:'처음에는 미국 ChatGPT Pro 구독자에게 dots로 제한 제공하며, 구매마다 Face ID·지문 같은 보안 확인이 필요합니다.',
     status:'limited',sourceUrl:'https://openai.com/index/introducing-chatgpt-wallet',reviewedAt:'2026-11-25'
-  }
+  },
+  'xai-grok-build-01-end-of-life': {
+    product:'Grok Build',productId:'grok-build',label:'grok-build-0.1 종료',
+    changed:'grok-build-0.1이 2026년 11월 19일 서비스를 종료해 API에서 더 이상 제공되지 않습니다.',
+    audience:'grok-build-0.1을 사용하던 API 이용자',where:'xAI API',
+    condition:'종료일 이후에는 해당 모델을 호출할 수 없습니다.',
+    status:'deprecated',sourceUrl:'https://docs.x.ai/docs/release-notes#grok-build-01-end-of-life',reviewedAt:'2026-11-25'
+  },
+  'deepseek-2026-11-13-releasing-the-full-suite-of-application-apis': {
+    product:'DeepSeek Flash',productId:'deepseek-flash',label:'애플리케이션 API 공개',
+    changed:'웹 검색·파일 입력·URL 읽기 등 DeepSeek 앱의 기능을 개발자용 API로 열었습니다.',
+    audience:'DeepSeek API 개발자',where:'deepseek-flash의 Messages·Responses·Chat Completions API',
+    condition:'기존 API에서 해당 매개변수나 도구를 켜서 씁니다. 세부 조건은 원문 가이드를 확인해야 합니다.',
+    status:'available',sourceUrl:'https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis',reviewedAt:'2026-11-25'
 };
 
 export const AVAILABILITY_NAME = {available:'제공 중',preview:'프리뷰',limited:'제한 공개',deprecated:'이전 필요'} as const;
