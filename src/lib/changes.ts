@@ -212,6 +212,48 @@ export const changes:Record<string,ChangeDetail> = {
     audience:'검색 기능을 연동하는 API 개발자',where:'DeepSeek Search & Fetch API',
     condition:'실제 호출은 공식 Search & Fetch 가이드의 이용 조건을 확인해야 합니다.',
     status:'available',sourceUrl:'https://api-docs.deepseek.com/updates/#opening-up-the-in-house-search-api',reviewedAt:'2026-11-04'
+  },
+  'google-introducing-gemini-4-neon': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Neon 모델 공개',
+    changed:'복잡한 소프트웨어 개발·업무·과학 작업을 빠르게 끝내는 Gemini 4 Neon을 공개했습니다.',
+    audience:'개발자·기업, 유료 Google AI Pro·Ultra 구독자',where:'Gemini API(Google AI Studio)·Gemini for business·Antigravity·Gemini 앱',
+    condition:'API 가격은 입력 100만 토큰당 $3, 출력 $15이고 컨텍스트는 100만 토큰입니다. Antigravity·Gemini 앱은 Pro·Ultra 구독자 대상이며 순차 제공됩니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/',reviewedAt:'2026-11-25'
+  },
+  'google-introducing-gemini-4-hydrogen': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Hydrogen 모델 공개',
+    changed:'빠르고 비용 효율적인 일상 코딩·에이전트 작업용 Gemini 4 Hydrogen을 모든 등급에 공개했습니다.',
+    audience:'Google AI Studio·Gemini API 이용자, Gemini 앱·검색 이용자, Gemini for business',where:'Google AI Studio·Gemini API·Gemini for business·Gemini 앱·Google 검색·Antigravity',
+    condition:'API 가격은 입력 100만 토큰당 $1.50, 출력 $7.50이며 100만 토큰 컨텍스트 전체에 같습니다. Antigravity는 유료 Pro·Ultra 구독자 대상입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/',reviewedAt:'2026-11-25'
+  },
+  'google-genie-4-in-gemini-api': {
+    product:'Genie',productId:'genie',label:'Genie 4 API 제공',
+    changed:'텍스트·참조 이미지로 24fps 720p 월드를 만드는 Genie 4를 개발자에게 열었습니다.',
+    audience:'Gemini API 개발자',where:'Gemini API(Interactions API)·Google AI Studio',
+    condition:'모든 출력에 SynthID 워터마크가 들어가며 가격은 Gemini API 문서에서 확인해야 합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/',reviewedAt:'2026-11-25'
+  },
+  'google-computer-use-mac': {
+    product:'Gemini 앱',productId:'gemini-app',label:'Mac 컴퓨터 사용',
+    changed:'Mac용 Gemini 앱이 로컬 파일·데스크톱 앱·웹의 반복 작업을 별도 창에서 대신 수행합니다.',
+    audience:'Mac용 Gemini 앱 이용자',where:'Mac용 Gemini 앱',
+    condition:'접근할 앱을 사용자가 고르고 실시간 미리보기를 보며 동작을 승인해야 합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/',reviewedAt:'2026-11-25'
+  },
+  'openai-introducing-gpt-6-2-astra-sol': {
+    product:'GPT-6.2',productId:'gpt-6-2',label:'Astra·Sol 출시',
+    changed:'어려운 프로젝트용 GPT-6.2 Astra와 일상 업무용 GPT-6.2 Sol을 출시했습니다.',
+    audience:'ChatGPT Plus·Pro·Enterprise·Edu 이용자와 API 개발자',where:'ChatGPT Work·Codex·OpenAI API(gpt-6.2-astra, gpt-6.2-sol)',
+    condition:'Enterprise·Edu는 워크스페이스 관리자가 켜야 합니다. API 가격은 Astra가 입력 100만 토큰당 $8·출력 $40, Sol이 입력 $2·출력 $10입니다.',
+    status:'available',sourceUrl:'https://openai.com/index/introducing-gpt-6-2-astra-sol',reviewedAt:'2026-11-25'
+  },
+  'openai-introducing-chatgpt-wallet': {
+    product:'ChatGPT Wallet',productId:'chatgpt-wallet',label:'Wallet 제한 공개',
+    changed:'에이전트가 카드 정보를 보지 않고 사용자 승인을 받아 결제하는 ChatGPT Wallet을 공개했습니다.',
+    audience:'미국 ChatGPT Pro 구독자',where:'dots',
+    condition:'처음에는 미국 ChatGPT Pro 구독자에게 dots로 제한 제공하며, 구매마다 Face ID·지문 같은 보안 확인이 필요합니다.',
+    status:'limited',sourceUrl:'https://openai.com/index/introducing-chatgpt-wallet',reviewedAt:'2026-11-25'
   }
 };
 
