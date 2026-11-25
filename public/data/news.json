@@ -1,11 +1,61 @@
 [
  {
+  "id": "google-gemini-golden-state",
+  "company": "google",
+  "title": "How Gemini is changing the game for Golden State's organization and fans.",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+  "date": "2026-11-25",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-4-neon-builders",
+  "company": "google",
+  "title": "See what 5 builders are making with Gemini 4 Neon",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
+  "date": "2026-11-25",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-humanitys-first-exam",
+  "company": "google",
+  "title": "We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+  "date": "2026-11-25",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "openai-gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+  "company": "openai",
+  "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+  "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+  "date": "2026-11-24",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "openai-introducing-shirudo",
   "company": "openai",
   "title": "OpenAI and Cisco introduce Shirudo",
   "url": "https://openai.com/index/introducing-shirudo",
   "date": "2026-11-24",
   "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-searching-for-distant-planets-with-astra",
+  "company": "openai",
+  "title": "Searching for distant planets with Astra",
+  "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+  "date": "2026-11-24",
+  "kind": "feature",
   "source": "openai-news",
   "summary": null
  },
