@@ -268,6 +268,7 @@ export const changes:Record<string,ChangeDetail> = {
     audience:'DeepSeek API 개발자',where:'deepseek-flash의 Messages·Responses·Chat Completions API',
     condition:'기존 API에서 해당 매개변수나 도구를 켜서 씁니다. 세부 조건은 원문 가이드를 확인해야 합니다.',
     status:'available',sourceUrl:'https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis',reviewedAt:'2026-11-25'
+  }
 };
 
 export const AVAILABILITY_NAME = {available:'제공 중',preview:'프리뷰',limited:'제한 공개',deprecated:'이전 필요'} as const;
