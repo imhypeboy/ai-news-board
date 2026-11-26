@@ -17,6 +17,27 @@ export interface ChangeDetail {
 
 /** Editorial facts checked against the linked official announcement. No inferred benchmark scores. */
 export const changes:Record<string,ChangeDetail> = {
+  'xai-grok-build-01-end-of-life': {
+    product:'Grok Build',productId:'grok-build',label:'build-0.1 서비스 종료',
+    changed:'grok-build-0.1이 2026년 11월 19일 서비스를 종료해 API에서 더 이상 제공되지 않습니다.',
+    audience:'xAI API 개발자',where:'xAI API',
+    condition:'2026-11-19부터 grok-build-0.1은 제공되지 않습니다.',
+    status:'deprecated',sourceUrl:'https://docs.x.ai/docs/release-notes#grok-build-01-end-of-life',reviewedAt:'2026-11-27'
+  },
+  'google-google-wallet-gemini-app': {
+    product:'Gemini 앱',productId:'gemini-app',label:'Google Wallet 연결',
+    changed:'Google Wallet을 연결해 지출 내역을 반영한 개인 금융 답변을 받을 수 있습니다.',
+    audience:'미국 Gemini 앱 이용자',where:'Gemini 앱',
+    condition:'발표 당시 미국의 모든 Gemini 앱 이용자에게 제공을 시작했습니다. 금융 계정 연결은 선택 사항입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/',reviewedAt:'2026-11-27'
+  },
+  'google-genie-4-in-gemini-api': {
+    product:'Genie',productId:'genie',label:'Genie 4 API 제공',
+    changed:'Genie 4를 Gemini API(Interactions API)와 Google AI Studio에서 쓸 수 있습니다.',
+    audience:'개발자',where:'Gemini API(Interactions API)·Google AI Studio',
+    condition:'가격과 이용 방법은 Gemini API 문서에서 확인해야 합니다. 모든 출력에 SynthID 워터마크가 포함됩니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/',reviewedAt:'2026-11-27'
+  },
   'google-edit-files-directly': {
     product:'Gemini 앱',productId:'gemini-app',label:'파일 직접 편집',
     changed:'대화에서 만든 문서·PDF 등을 미리 보고 직접 수정할 수 있습니다.',
