@@ -25,7 +25,7 @@ const PERIOD_NAME: Record<string, string> = {'7': '최근 7일', '14': '최근 1
 const defaultPeriod = (view: View) => view === 'flow' ? '30' : '7';
 const trigger = (id: string) => document.getElementById('update-' + id)?.querySelector<HTMLButtonElement>('[data-select-update]');
 
-export default function Board({items, statuses, sourceNames, today, now, initialView = 'updates'}: Props) {
+export default function Board({items, statuses, sourceNames, today, now, initialView = 'flow'}: Props) {
   const [wide, setWide] = useState(false);
   const [view, setView] = useState(initialView);
   const [period, setPeriod] = useState(defaultPeriod(initialView));
@@ -55,7 +55,8 @@ export default function Board({items, statuses, sourceNames, today, now, initial
     const syncView = () => {
       const hash = window.location.hash;
       const param = new URLSearchParams(window.location.search).get('view');
-      const next: View = hash === '#flow' || (hash !== '#updates' && param === 'flow') ? 'flow' : 'updates';
+      // 기본 보기는 변화 흐름. 업데이트는 #updates 또는 ?view=updates일 때만 (예전 ?view=flow 주소도 그대로 동작)
+      const next: View = hash === '#updates' || (hash !== '#flow' && param === 'updates') ? 'updates' : 'flow';
       setView(next);
       setPeriod(defaultPeriod(next));
       setSelected(null);
@@ -131,7 +132,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
   }
   function setAddress(next: View, push = false) {
     const url = new URL(window.location.href);
-    if (next === 'flow') url.searchParams.set('view', 'flow');
+    if (next === 'updates') url.searchParams.set('view', 'updates');
     else url.searchParams.delete('view');
     url.hash = next;
     if (url.href === window.location.href) return;
@@ -183,8 +184,8 @@ export default function Board({items, statuses, sourceNames, today, now, initial
   return <main className="site" id="top">
     <header className="header">
       <a className="logo" href="#top">AI <span>●</span> INDEX</a>
-      <nav aria-label="주요 메뉴">{(['updates', 'flow'] as const).map(next =>
-        <a key={next} href={next === 'flow' ? '?view=flow#flow' : '?view=updates#updates'} aria-current={view === next ? 'page' : undefined} onClick={event => {
+      <nav aria-label="주요 메뉴">{(['flow', 'updates'] as const).map(next =>
+        <a key={next} href={next === 'flow' ? './#flow' : '?view=updates#updates'} aria-current={view === next ? 'page' : undefined} onClick={event => {
           if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
           event.preventDefault();
           switchView(next, true);

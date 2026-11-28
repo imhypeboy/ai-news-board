@@ -5,7 +5,15 @@ import Board from './board';
 import type { Item } from '../lib/types.ts';
 
 const item:Item={id:'openai-presentation-fixture',company:'openai',title:'Original announcement',summary:'새로운 음성 입력 기능을 공개했습니다.',url:'https://example.com/announcement',date:'2026-11-03',kind:'feature',source:'openai-news'};
-function render(items:Item[]){return renderToStaticMarkup(createElement(Board,{items,statuses:{},sourceNames:{'openai-news':'공식 뉴스'},today:'2026-11-04',now:'2026-11-04T00:00:00Z'}));}
+function render(items:Item[]){return renderToStaticMarkup(createElement(Board,{items,statuses:{},sourceNames:{'openai-news':'공식 뉴스'},today:'2026-11-04',now:'2026-11-04T00:00:00Z',initialView:'updates'}));}
+
+describe('기본 보기',()=>{
+  it('홈은 변화 흐름이 먼저: 메뉴 순서와 기본 화면',()=>{
+    const html=renderToStaticMarkup(createElement(Board,{items:[item],statuses:{},sourceNames:{},today:'2026-11-04',now:'2026-11-04T00:00:00Z'}));
+    expect(html.indexOf('변화 흐름')).toBeLessThan(html.indexOf('>업데이트<'));
+    expect(html).toContain('data-view="flow"');
+  });
+});
 
 describe('board content presentation',()=>{
   it('preserves Korean primary content, original attribution and source links',()=>{

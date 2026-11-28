@@ -129,6 +129,146 @@ export const changes:Record<string,ChangeDetail> = {
     condition:'요청을 바꿀 필요는 없으며, 더 낮은 이미지당 가격이 적용됩니다.',
     status:'available',sourceUrl:'https://docs.x.ai/developers/release-notes#grok-imagine-image-quality-retired',reviewedAt:'2026-11-12'
   },
+  'google-google-wallet-gemini-app': {
+    product:'Gemini 앱',productId:'gemini-app',label:'Google Wallet 연결',
+    changed:'Google Wallet을 연결해 지출 내역을 반영한 개인 금융 답변을 받을 수 있습니다.',
+    audience:'미국 Gemini 앱 이용자',where:'Gemini 앱',
+    condition:'발표 당시 미국의 모든 Gemini 앱 이용자에게 제공을 시작했습니다. 금융 계정 연결은 선택 사항입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/',reviewedAt:'2026-11-27'
+  },
+  'google-introducing-gemini-4-hydrogen': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Hydrogen 공개',
+    changed:'일상 코딩과 에이전트 작업을 빠르게 처리하는 Gemini 4 Hydrogen을 공개했습니다.',
+    audience:'개발자·기업·Gemini 앱 이용자',where:'Google AI Studio·Gemini API·Gemini for business·Gemini 앱·Google 검색·Antigravity',
+    condition:'Antigravity는 유료 Google AI Pro·Ultra 구독자 대상입니다. 입력 100만 토큰당 1.5달러, 출력 7.5달러로 컨텍스트 전체에 같은 가격입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/',reviewedAt:'2026-11-26',order:0
+  },
+  'google-build-with-gemini-4-hydrogen': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Hydrogen 개발자 제공',
+    changed:'개발자가 Gemini 4 Hydrogen으로 저장소 코딩·디버깅과 에이전트 작업을 만들 수 있습니다.',
+    audience:'개발자·기업·Google AI Pro/Ultra 구독자',where:'Google AI Studio·Android Studio·Gemini for business·Antigravity',
+    condition:'Antigravity는 유료 Google AI Pro·Ultra 구독자 대상입니다. 모델 상세는 Gemini API What’s New 안내를 따릅니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/',reviewedAt:'2026-11-26',order:1
+  },
+  'google-gemini-4-hydrogen-search-upgrade': {
+    product:'Google 검색',productId:'google-search',label:'Hydrogen 검색 적용',
+    changed:'Google 검색에 Gemini 4 Hydrogen을 적용해 복합 질문에 표와 이미지가 포함된 답을 보여 줍니다.',
+    audience:'Google 검색 이용자',where:'Google 검색',
+    condition:'발표문은 전 세계 적용을 밝혔으며, 구체적 지역·언어 조건은 명시하지 않았습니다.',
+    status:'available',sourceUrl:'https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/',reviewedAt:'2026-11-24'
+  },
+  'deepseek-2026-11-13-releasing-the-full-suite-of-application-apis': {
+    product:'DeepSeek 애플리케이션 API',productId:'deepseek-application-apis',label:'앱 기능 API 공개',
+    changed:'웹 검색·파일 입력·URL 읽기·모델 안전 점검 같은 DeepSeek 앱 기능을 API 매개변수로 쓸 수 있게 됐습니다.',
+    audience:'API 개발자',where:'deepseek-flash의 Messages·Responses·Chat Completions API',
+    condition:'기존 API에서 해당 매개변수를 켜면 쓸 수 있습니다. 대중 서비스는 콘텐츠 안전 심사 등 의무를 이행해야 하며 가격은 Models & Pricing을 확인해야 합니다.',
+    status:'available',sourceUrl:'https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis',reviewedAt:'2026-11-26'
+  },
+  'google-regional-voices': {
+    product:'Gemini 앱',productId:'gemini-app',label:'지역 음성 66종',
+    changed:'Gemini 앱에 지역 억양을 반영한 66개 음성이 추가됐습니다.',
+    audience:'Gemini 앱 이용자',where:'Gemini 앱(Android·iOS)',
+    condition:'한국어를 포함한 여러 언어에서 선택할 수 있습니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/',reviewedAt:'2026-11-24'
+  },
+  'google-tasks-in-gemini-free-new-features': {
+    product:'Gemini 앱',productId:'gemini-app',label:'Tasks 무료 제공',
+    changed:'Gemini의 Tasks를 무료로 제공하고, 일정 예약·청구서·장보기 같은 고급 기능을 추가합니다.',
+    audience:'Gemini 앱 이용자',where:'Gemini 앱 작업 모드·문자·gemini@google.com 메일 전달',
+    condition:'미국·일본·한국·캐나다·호주·인도에서 무료입니다. 고급 기능은 미국부터 제공합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/',reviewedAt:'2026-11-19'
+  },
+  'google-introducing-gemini-4-neon': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Neon 공개',
+    changed:'소프트웨어 개발·업무·과학 작업을 빠르게 끝내는 Gemini 4 Neon을 공개했습니다.',
+    audience:'개발자·기업·Google AI Pro/Ultra 구독자',where:'Gemini API(Google AI Studio)·Gemini for business·Antigravity·Gemini 앱',
+    condition:'Antigravity와 Gemini 앱은 유료 Pro·Ultra 구독자 대상입니다. 입력 100만 토큰당 3달러, 출력 15달러이며 컨텍스트는 100만 토큰입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/',reviewedAt:'2026-11-26',order:3
+  },
+  'google-gemini-lower-memory-devices': {
+    product:'Gemini 앱',productId:'gemini-app',label:'저사양 Android 지원',
+    changed:'메모리가 적은 Android(Go 에디션) 기기에서도 Gemini 앱을 쓸 수 있습니다.',
+    audience:'지원되는 Android(Go 에디션) 기기 이용자',where:'Gemini 앱(Google Play)',
+    condition:'지원 기기에서만 쓸 수 있고, 일부 기기에는 앞으로 사전 설치됩니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/',reviewedAt:'2026-11-24'
+  },
+  'openai-introducing-chatgpt-wallet': {
+    product:'ChatGPT Wallet',productId:'chatgpt-wallet',label:'ChatGPT Wallet 출시',
+    changed:'에이전트가 실제 카드 정보 없이 결제하고 구매마다 보안 확인을 거치는 지갑을 공개했습니다.',
+    audience:'ChatGPT Pro 구독자',where:'ChatGPT',
+    condition:'처음에는 미국의 18세 이상 Pro 구독자가 미국 발급 카드로 쓸 수 있고, 이후 확대할 계획입니다.',
+    status:'limited',sourceUrl:'https://openai.com/index/introducing-chatgpt-wallet',reviewedAt:'2026-11-26'
+  },
+  'xai-grok-build-01-end-of-life': {
+    product:'Grok Build',productId:'grok-build',label:'build-0.1 서비스 종료',
+    changed:'grok-build-0.1이 2026년 11월 19일 서비스를 종료해 API에서 더 이상 제공되지 않습니다.',
+    audience:'xAI API 개발자',where:'xAI API',
+    condition:'2026-11-19부터 grok-build-0.1은 제공되지 않습니다.',
+    status:'deprecated',sourceUrl:'https://docs.x.ai/docs/release-notes#grok-build-01-end-of-life',reviewedAt:'2026-11-27'
+  },
+  'google-genie-4-in-gemini-api': {
+    product:'Genie',productId:'genie',label:'Genie 4 API 제공',
+    changed:'Genie 4를 Gemini API(Interactions API)와 Google AI Studio에서 쓸 수 있습니다.',
+    audience:'개발자',where:'Gemini API(Interactions API)·Google AI Studio',
+    condition:'가격과 이용 방법은 Gemini API 문서에서 확인해야 합니다. 모든 출력에 SynthID 워터마크가 포함됩니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/',reviewedAt:'2026-11-27',order:1
+  },
+  'google-computer-use-mac': {
+    product:'Gemini 앱',productId:'gemini-app',label:'Mac 컴퓨터 사용',
+    changed:'Mac용 Gemini 앱이 로컬 파일·데스크톱 앱·웹의 반복 작업을 별도 창에서 대신 처리합니다.',
+    audience:'Google AI Plus·Pro·Ultra 이용자',where:'Mac용 Gemini 앱(gemini.google/mac)',
+    condition:'18세 이상 개인 Google 계정에서 제공합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/',reviewedAt:'2026-11-26'
+  },
+  'google-connected-apps-holiday-errands': {
+    product:'Connected Apps',productId:'google-connected-apps',label:'연말 연동 앱 추가',
+    changed:'Search와 Gemini 앱에 식료품·금융·세금 관련 연동 앱이 추가됐습니다.',
+    audience:'미국 이용자',where:'Google 검색·Gemini 앱',
+    condition:'미국에서 제공하며 Angi·Thumbtack 연결은 몇 주 안에 추가될 예정입니다.',
+    status:'available',sourceUrl:'https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/',reviewedAt:'2026-11-24'
+  },
+  'openai-introducing-gpt-6-2-astra-sol': {
+    product:'GPT-6.2',productId:'gpt-6-2',label:'Astra·Sol 출시',
+    changed:'어려운 프로젝트용 GPT-6.2 Astra와 일상 업무용 GPT-6.2 Sol을 출시했습니다.',
+    audience:'ChatGPT Plus·Pro·Enterprise·Edu 이용자와 API 개발자',where:'ChatGPT Work·Codex·OpenAI API(gpt-6.2-astra, gpt-6.2-sol)',
+    condition:'Enterprise·Edu는 워크스페이스 관리자가 켜야 합니다. API 가격은 Astra가 입력 100만 토큰당 $8·출력 $40, Sol이 입력 $2·출력 $10입니다.',
+    status:'available',sourceUrl:'https://openai.com/index/introducing-gpt-6-2-astra-sol',reviewedAt:'2026-11-25'
+  },
+  'google-google-search-personal-intelligence-apps': {
+    product:'Google 검색',productId:'google-search',label:'Wallet 개인 맞춤 연결',
+    changed:'검색 AI 모드의 Personal Intelligence에 Google Wallet을 연결해 지출 정보를 바탕으로 답을 받을 수 있습니다.',
+    audience:'개인 맞춤 연결에 동의한 Google 검색 이용자',where:'Google 검색 AI 모드·AI 개요',
+    condition:'Wallet 연결은 순차 제공되고, Drive와 Gemini 앱 연결은 몇 주 안에 추가됩니다. 검색 설정에서 언제든 끌 수 있습니다.',
+    status:'available',sourceUrl:'https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/',reviewedAt:'2026-11-28'
+  },
+  'google-genie-4-now-available-project-genie': {
+    product:'Genie',productId:'genie',label:'Project Genie에 Genie 4',
+    changed:'Project Genie에서 Genie 4로 실시간 편집과 오디오가 있는 상호작용 세계를 만들 수 있습니다.',
+    audience:'Google AI Ultra 구독자',where:'Project Genie 웹사이트',
+    condition:'자격을 갖춘 Ultra 구독자에게 순차 제공됩니다. Google AI Pro 이용자는 대기 명단에 등록할 수 있습니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/',reviewedAt:'2026-11-28',order:0
+  },
+  'openai-introducing-chatgpt-for-sales': {
+    product:'ChatGPT 영업용',productId:'chatgpt-for-sales',label:'영업 플러그인 출시',
+    changed:'영업 플러그인과 30개 이상의 파트너 플러그인으로 고객 조사·통화 준비·후속 조치를 ChatGPT에서 할 수 있습니다.',
+    audience:'영업팀 (ChatGPT Business·Enterprise 워크스페이스 포함)',where:'ChatGPT 플러그인',
+    condition:'플러그인과 기능 제공 여부는 요금제·지역·워크스페이스 설정에 따라 다릅니다. Business·Enterprise는 관리자가 관리자 콘솔에서 허용해야 합니다.',
+    status:'available',sourceUrl:'https://openai.com/index/introducing-chatgpt-for-sales/',reviewedAt:'2026-11-28'
+  },
+  'openai-more-ways-to-move-care-forward-with-chatgpt-for-healthcare': {
+    product:'ChatGPT 의료',productId:'chatgpt-healthcare',label:'의료 컴퓨터 사용 에이전트',
+    changed:'의료 소프트웨어를 직접 조작하는 컴퓨터 사용 에이전트와 개선된 임상 검색, 20개 이상의 의료 플러그인을 추가했습니다.',
+    audience:'의료 서비스용 ChatGPT 고객·인증된 미국 의료진·헬스케어 API 개발자',where:'ChatGPT Work·Codex·OpenAI 헬스케어 API',
+    condition:'워크스페이스 설정에 따라 제공되며 새 의료 플러그인은 관리자가 켜야 합니다. 의료진용 ChatGPT는 미국의 인증된 의료진에게 무료입니다.',
+    status:'available',sourceUrl:'https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/',reviewedAt:'2026-11-28'
+  },
+  'openai-introducing-shirudo': {
+    product:'Shirudo',productId:'shirudo',label:'오픈소스 공개',
+    changed:'패치를 배포하는 동안 실행 중인 Linux 시스템을 재시작 없이 보호하는 오픈소스 런타임을 Cisco와 공개했습니다.',
+    audience:'Linux 인프라 운영자·보안 연구자',where:'GitHub 공개 저장소',
+    condition:'오픈소스로 공개돼 누구나 쓰고 기여할 수 있습니다. 패치를 대신하지 않고 배포 전까지 서비스를 보호하는 용도입니다.',
+    status:'available',sourceUrl:'https://openai.com/index/introducing-shirudo/',reviewedAt:'2026-11-28'
+  },
   'anthropic-claude-fable-and-mythos-5-1': {
     product:'Claude Fable·Mythos',productId:'claude-fable',label:'Fable 5.1 출시',
     changed:'Fable 5.1을 정식 제공하고, 같은 모델인 Mythos 5.1은 신뢰 접근 프로그램으로만 제공합니다.',
