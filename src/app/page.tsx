@@ -7,6 +7,6 @@ import Board from './board';
 
 export default async function Page({searchParams}: {searchParams: Promise<{view?: string}>}) {
   const now = new Date();
-  const initialView = (await searchParams).view === 'flow' ? 'flow' : 'updates';
+  const initialView = (await searchParams).view === 'updates' ? 'updates' : 'flow';
   return <Board initialView={initialView} items={news as Item[]} statuses={status as Record<string, SourceStatus>} sourceNames={Object.fromEntries(sources(now).map(s => [s.id, s.name]))} today={kstDate(now)} now={now.toISOString()} />;
 }
