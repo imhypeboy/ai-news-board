@@ -1908,25 +1908,5 @@
   "kind": "policy",
   "source": "openai-news",
   "summary": null
- },
- {
-  "id": "openai-lenfest-ai-collaborative-expansion",
-  "company": "openai",
-  "title": "The Lenfest Institute grows landmark program with expanded OpenAI support",
-  "url": "https://openai.com/index/lenfest-ai-collaborative-expansion",
-  "date": "2026-09-28",
-  "kind": "company",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "anthropic-claude-sonnet-5-5",
-  "company": "anthropic",
-  "title": "Introducing Claude Sonnet 5.5",
-  "url": "https://www.anthropic.com/claude-sonnet-5-5",
-  "date": "2026-09-28",
-  "kind": "model",
-  "source": "anthropic-news",
-  "summary": null
  }
 ]
