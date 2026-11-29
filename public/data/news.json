@@ -1868,45 +1868,5 @@
   "kind": "model",
   "source": "openai-news",
   "summary": null
- },
- {
-  "id": "openai-devday-2026-recap",
-  "company": "openai",
-  "title": "DevDay 2026 Recap",
-  "url": "https://openai.com/index/devday-2026-recap",
-  "date": "2026-09-29",
-  "kind": "company",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-how-we-will-do-better-for-australia",
-  "company": "openai",
-  "title": "How we will do better for Australia",
-  "url": "https://openai.com/index/how-we-will-do-better-for-australia",
-  "date": "2026-09-29",
-  "kind": "company",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-introducing-dots",
-  "company": "openai",
-  "title": "Introducing dots",
-  "url": "https://openai.com/index/introducing-dots",
-  "date": "2026-09-29",
-  "kind": "feature",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-towards-safety-cases-for-frontier-ai-training",
-  "company": "openai",
-  "title": "Towards safety cases for frontier AI training",
-  "url": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training",
-  "date": "2026-09-29",
-  "kind": "policy",
-  "source": "openai-news",
-  "summary": null
  }
 ]
