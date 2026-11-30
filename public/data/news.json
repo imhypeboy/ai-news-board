@@ -1838,35 +1838,5 @@
   "kind": "research",
   "source": "google-deepmind",
   "summary": null
- },
- {
-  "id": "openai-disrupting-a-coordinated-model-distillation-campaign",
-  "company": "openai",
-  "title": "Disrupting a coordinated model-distillation campaign",
-  "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
-  "date": "2026-09-30",
-  "kind": "policy",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-helping-small-businesses-put-ai-to-work",
-  "company": "openai",
-  "title": "Helping small businesses put AI to work",
-  "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work",
-  "date": "2026-09-30",
-  "kind": "policy",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-introducing-gpt-6-1-sol",
-  "company": "openai",
-  "title": "Introducing GPT-6.1 Sol",
-  "url": "https://openai.com/index/introducing-gpt-6-1-sol",
-  "date": "2026-09-30",
-  "kind": "model",
-  "source": "openai-news",
-  "summary": null
  }
 ]
