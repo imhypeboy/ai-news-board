@@ -1,5 +1,35 @@
 [
  {
+  "id": "google-google-antigravity-varun-mohan",
+  "company": "google",
+  "title": "How agents are reshaping software engineering",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "date": "2026-12-01",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "google-black-friday-trends-2026",
+  "company": "google",
+  "title": "What this year’s Black Friday trends say about how people shop",
+  "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+  "date": "2026-12-01",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "openai-people-must-remain-in-control-of-the-future",
+  "company": "openai",
+  "title": "People must remain in control of the future",
+  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "date": "2026-11-30",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "google-gemini-golden-state",
   "company": "google",
   "title": "How Gemini is changing the game for Golden State's organization and fans.",
@@ -1807,36 +1837,6 @@
   "date": "2026-10-02",
   "kind": "feature",
   "source": "xai-release-notes",
-  "summary": null
- },
- {
-  "id": "anthropic-barclays-scales-claude",
-  "company": "anthropic",
-  "title": "Barclays scales Claude to upgrade operations and improve client experience",
-  "url": "https://www.anthropic.com/news/barclays-scales-claude",
-  "date": "2026-10-01",
-  "kind": "feature",
-  "source": "anthropic-news",
-  "summary": null
- },
- {
-  "id": "google-gemini-4-argon",
-  "company": "google",
-  "title": "Gemini 4 Argon: our next era of frontier intelligence",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
-  "date": "2026-10-01",
-  "kind": "model",
-  "source": "google-gemini",
-  "summary": null
- },
- {
-  "id": "google-synthid-bio",
-  "company": "google",
-  "title": "We’re introducing SynthID Bio, bringing our watermarking technology to synthetic biology.",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synthid-bio/",
-  "date": "2026-10-01",
-  "kind": "research",
-  "source": "google-deepmind",
   "summary": null
  }
 ]
