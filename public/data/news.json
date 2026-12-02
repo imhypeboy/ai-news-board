@@ -1,5 +1,45 @@
 [
  {
+  "id": "openai-bringing-dots-to-more-people-in-chatgpt",
+  "company": "openai",
+  "title": "Bringing dots to more people in ChatGPT",
+  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "date": "2026-12-02",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-openai-aws-reinvent-2026",
+  "company": "openai",
+  "title": "OpenAI and AWS expand partnership at re:Invent",
+  "url": "https://openai.com/index/openai-aws-reinvent-2026",
+  "date": "2026-12-02",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-ask-family-link-parental-controls",
+  "company": "google",
+  "title": "Ask Family Link makes managing parental controls easier",
+  "url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
+  "date": "2026-12-02",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-cellgemma",
+  "company": "google",
+  "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+  "date": "2026-12-02",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
   "id": "google-google-antigravity-varun-mohan",
   "company": "google",
   "title": "How agents are reshaping software engineering",
@@ -1777,66 +1817,6 @@
   "date": "2026-10-05",
   "kind": "feature",
   "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-practical-guide-building-gpt-6",
-  "company": "openai",
-  "title": "A model guide for the GPT-6 family",
-  "url": "https://openai.com/index/practical-guide-building-gpt-6",
-  "date": "2026-10-03",
-  "kind": "feature",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-albertsons-reimagining-retail",
-  "company": "openai",
-  "title": "How Albertsons Companies is reimagining retail from the inside out",
-  "url": "https://openai.com/index/albertsons-reimagining-retail",
-  "date": "2026-10-02",
-  "kind": "company",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-the-eternal-complement",
-  "company": "openai",
-  "title": "The eternal complement",
-  "url": "https://openai.com/index/the-eternal-complement",
-  "date": "2026-10-02",
-  "kind": "company",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "anthropic-claude-frontier-academy",
-  "company": "anthropic",
-  "title": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
-  "url": "https://www.anthropic.com/news/claude-frontier-academy",
-  "date": "2026-10-02",
-  "kind": "company",
-  "source": "anthropic-news",
-  "summary": null
- },
- {
-  "id": "google-guided-vision-gemini-live",
-  "company": "google",
-  "title": "Guided Vision in Gemini Live: built for accessibility",
-  "url": "https://blog.google/innovation-and-ai/products/gemini-app/guided-vision-gemini-live/",
-  "date": "2026-10-02",
-  "kind": "feature",
-  "source": "google-gemini",
-  "summary": null
- },
- {
-  "id": "xai-grok-voice-transcribe-10-end-of-life",
-  "company": "xai",
-  "title": "grok-voice-transcribe-1.0 end of life",
-  "url": "https://docs.x.ai/docs/release-notes#grok-voice-transcribe-10-end-of-life",
-  "date": "2026-10-02",
-  "kind": "feature",
-  "source": "xai-release-notes",
   "summary": null
  }
 ]
