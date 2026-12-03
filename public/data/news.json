@@ -1,11 +1,71 @@
 [
  {
+  "id": "openai-how-we-measure-alignment",
+  "company": "openai",
+  "title": "How we measure alignment",
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "date": "2026-12-03",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-the-demand-for-frontier-intelligence",
+  "company": "openai",
+  "title": "The demand for frontier intelligence",
+  "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "date": "2026-12-03",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-holiday-trends-tips-prompts-2026",
+  "company": "google",
+  "title": "3 Gemini holiday trends — and prompts to try",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+  "date": "2026-12-03",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-4-live-gemini-4-live-translate",
+  "company": "google",
+  "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+  "date": "2026-12-03",
+  "kind": "model",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-4-builders-projects",
+  "company": "google",
+  "title": "See what 14 builders are making with Gemini 4 models",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+  "date": "2026-12-03",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
   "id": "openai-bringing-dots-to-more-people-in-chatgpt",
   "company": "openai",
   "title": "Bringing dots to more people in ChatGPT",
   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
   "date": "2026-12-02",
   "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-joint-statement-post-quantum-cryptography",
+  "company": "openai",
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "date": "2026-12-02",
+  "kind": "policy",
   "source": "openai-news",
   "summary": null
  },
@@ -17,6 +77,26 @@
   "date": "2026-12-02",
   "kind": "company",
   "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-expanding-our-salesforce-partnership",
+  "company": "openai",
+  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "date": "2026-12-02",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-joint-statement-post-quantum-cryptography",
+  "company": "anthropic",
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+  "date": "2026-12-02",
+  "kind": "policy",
+  "source": "anthropic-news",
   "summary": null
  },
  {
@@ -375,7 +455,7 @@
   "title": "Managing frontier AI risk: From training to deployment",
   "url": "https://openai.com/index/managing-frontier-ai-risk",
   "date": "2026-11-18",
-  "kind": "policy",
+  "kind": "feature",
   "source": "openai-news",
   "summary": null
  },
@@ -555,7 +635,7 @@
   "title": "Our first phase of embedded assessments",
   "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
   "date": "2026-11-16",
-  "kind": "policy",
+  "kind": "feature",
   "source": "openai-news",
   "summary": null
  },
@@ -795,7 +875,7 @@
   "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
   "url": "https://openai.com/index/control-room",
   "date": "2026-11-09",
-  "kind": "policy",
+  "kind": "research",
   "source": "openai-news",
   "summary": null
  },
@@ -1325,7 +1405,7 @@
   "title": "Broad access through consistent standards",
   "url": "https://openai.com/index/broad-access-through-consistent-standards",
   "date": "2026-10-22",
-  "kind": "policy",
+  "kind": "feature",
   "source": "openai-news",
   "summary": null
  },
@@ -1785,7 +1865,7 @@
   "title": "Our approach to EU text provenance rules",
   "url": "https://openai.com/index/eu-text-provenance",
   "date": "2026-10-06",
-  "kind": "policy",
+  "kind": "feature",
   "source": "openai-news",
   "summary": null
  },
