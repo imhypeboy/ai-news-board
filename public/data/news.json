@@ -10,6 +10,26 @@
   "summary": null
  },
  {
+  "id": "openai-joint-statement-recent-advances-cryptography",
+  "company": "openai",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "date": "2026-12-05",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-joint-statement-cryptography",
+  "company": "anthropic",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "date": "2026-12-05",
+  "kind": "feature",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
   "id": "openai-how-we-measure-alignment",
   "company": "openai",
   "title": "How we measure alignment",
@@ -1857,46 +1877,6 @@
   "date": "2026-10-07",
   "kind": "research",
   "source": "google-deepmind",
-  "summary": null
- },
- {
-  "id": "openai-advancing-computer-use-with-ironclad",
-  "company": "openai",
-  "title": "Advancing computer use with Ironclad",
-  "url": "https://openai.com/index/advancing-computer-use-with-ironclad",
-  "date": "2026-10-06",
-  "kind": "research",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-eu-text-provenance",
-  "company": "openai",
-  "title": "Our approach to EU text provenance rules",
-  "url": "https://openai.com/index/eu-text-provenance",
-  "date": "2026-10-06",
-  "kind": "feature",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-sharing-ai-progress-in-mathematics",
-  "company": "openai",
-  "title": "Sharing AI progress in mathematics",
-  "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
-  "date": "2026-10-06",
-  "kind": "research",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "anthropic-cyber-verification-program",
-  "company": "anthropic",
-  "title": "Expanding the Cyber Verification Program",
-  "url": "https://www.anthropic.com/news/cyber-verification-program",
-  "date": "2026-10-06",
-  "kind": "policy",
-  "source": "anthropic-news",
   "summary": null
  }
 ]
