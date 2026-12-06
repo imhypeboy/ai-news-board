@@ -20,16 +20,6 @@
   "summary": null
  },
  {
-  "id": "anthropic-joint-statement-cryptography",
-  "company": "anthropic",
-  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-  "date": "2026-12-05",
-  "kind": "feature",
-  "source": "anthropic-news",
-  "summary": null
- },
- {
   "id": "openai-how-we-measure-alignment",
   "company": "openai",
   "title": "How we measure alignment",
@@ -1300,22 +1290,22 @@
   "summary": null
  },
  {
-  "id": "anthropic-s1-sec",
-  "company": "anthropic",
-  "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
-  "url": "https://www.anthropic.com/news/s1-sec",
-  "date": "2026-10-27",
-  "kind": "company",
-  "source": "anthropic-news",
-  "summary": null
- },
- {
   "id": "anthropic-expanding-partnership-gsa",
   "company": "anthropic",
   "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
   "date": "2026-10-27",
   "kind": "policy",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-claude-opus-5-5",
+  "company": "anthropic",
+  "title": "Introducing Claude Opus 5.5",
+  "url": "https://www.anthropic.com/claude-opus-5-5",
+  "date": "2026-10-27",
+  "kind": "model",
   "source": "anthropic-news",
   "summary": null
  },
@@ -1370,10 +1360,10 @@
   "summary": null
  },
  {
-  "id": "anthropic-public-benefit-fund",
+  "id": "anthropic-s1-sec",
   "company": "anthropic",
-  "title": "Investing in the public benefit",
-  "url": "https://www.anthropic.com/news/public-benefit-fund",
+  "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+  "url": "https://www.anthropic.com/news/s1-sec",
   "date": "2026-10-26",
   "kind": "company",
   "source": "anthropic-news",
@@ -1577,6 +1567,16 @@
   "date": "2026-10-19",
   "kind": "research",
   "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-public-benefit-fund",
+  "company": "anthropic",
+  "title": "Investing in the public benefit",
+  "url": "https://www.anthropic.com/news/public-benefit-fund",
+  "date": "2026-10-18",
+  "kind": "company",
+  "source": "anthropic-news",
   "summary": null
  },
  {
@@ -1857,6 +1857,16 @@
   "date": "2026-10-07",
   "kind": "policy",
   "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-joint-statement-cryptography",
+  "company": "anthropic",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "date": "2026-10-07",
+  "kind": "feature",
+  "source": "anthropic-news",
   "summary": null
  },
  {
