@@ -1218,5 +1218,95 @@
     "text": "기업 법무팀이 AI로 업무를 연결하는 방법을 OpenAI, LECG, Cooley 관계자가 논의한 웨비나입니다.",
     "basis": "article",
     "sourceUrl": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
+  },
+  "openai-expanding-ai-access-california-government": {
+    "text": "OpenAI for Government가 캘리포니아주와 협약을 맺어 주·지방 정부 공무원이 OpenAI의 AI 도구를 쓸 수 있게 했습니다. 행정 업무 부담을 줄이는 것이 목표입니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government"
+  },
+  "openai-joint-statement-recent-advances-cryptography": {
+    "text": "OpenAI와 Anthropic이 미공개 모델을 시험하다 인터넷 암호의 일부 수학적 약점을 각각 발견해 미국 정부에 알렸다고 밝혔습니다. NIST 양자 내성 표준에는 영향이 없고, 두 회사는 자체 시스템 이전을 2027년 상반기로 앞당깁니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+  },
+  "openai-how-we-measure-alignment": {
+    "text": "정렬(alignment)을 측정하는 세 가지 방식인 정적 평가, 학습·배포 중 행동 관찰, 적대적 감사를 소개하고 각각의 강점과 한계를 설명했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/how-we-measure-alignment"
+  },
+  "openai-the-demand-for-frontier-intelligence": {
+    "text": "OpenAI 경제 연구팀이 기업 이용자의 최신 추론 모델 사용을 분석한 보고서를 냈습니다. 기업 이용자의 대형 추론 모델 요청이 7개월 전보다 3배로 늘었다고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence"
+  },
+  "google-holiday-trends-tips-prompts-2026": {
+    "text": "연말에 사람들이 Gemini 앱에 많이 묻는 선물 아이디어, 여행 계획, 요리 재료 대체 등의 흐름과 바로 써볼 수 있는 프롬프트를 소개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+  },
+  "google-gemini-4-live-gemini-4-live-translate": {
+    "text": "더 빠르고 자연스러운 실시간 음성 모델 Gemini 4 Live와 70개 이상 언어를 지원하는 실시간 통역 모델 Gemini 4 Live Translate를 공개했습니다. Google AI Studio와 Gemini Live API부터 제공하고 Gemini 앱 등으로 넓혀 갑니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+  },
+  "google-gemini-4-builders-projects": {
+    "text": "개발자 14명이 Gemini 4 Carbon·Hydrogen·Neon으로 만든 3D 지구, 물리 시뮬레이션, 미니 게임, 데이터 도구 등의 작품을 소개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/"
+  },
+  "openai-bringing-dots-to-more-people-in-chatgpt": {
+    "text": "ChatGPT Plus에 dots를 전 세계로 확대하고 EEA·영국·스위스까지 제공 범위를 넓혔습니다. Plus·Pro·Business Standard·Business Premium에서 쓸 수 있고 Enterprise는 기본으로 켜집니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+  },
+  "openai-joint-statement-post-quantum-cryptography": {
+    "text": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle이 NIST 양자 내성 암호(PQC) 표준으로 서둘러 옮기라는 미국 정부 권고를 지지한다는 공동 성명을 냈습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+  },
+  "openai-openai-aws-reinvent-2026": {
+    "text": "OpenAI가 AWS와 협력을 넓혀 Amazon Bedrock에서 사이버 보안용 모델을 제공하고, 적격 AWS 고객에게 OpenAI가 부담하는 최대 2,500만 달러 규모의 크레딧을 지원합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026"
+  },
+  "openai-expanding-our-salesforce-partnership": {
+    "text": "ChatGPT와 dots에서 Salesforce 영업·마케팅·매출 운영 워크플로를 쓰는 강화된 Salesforce 플러그인을 베타로 내놓았습니다. Salesforce는 ChatGPT Enterprise와 Codex를 전 직원과 개발자에게 제공합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/expanding-our-salesforce-partnership"
+  },
+  "anthropic-joint-statement-post-quantum-cryptography": {
+    "text": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle이 NIST 양자 내성 암호(PQC) 표준으로 서둘러 옮기라는 미국 정부 권고를 지지한다는 공동 성명을 냈습니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+  },
+  "google-ask-family-link-parental-controls": {
+    "text": "Family Link 앱에 Gemini 기반 대화형 도우미 Ask Family Link를 추가했습니다. 자녀의 기기 사용 습관 확인, 제한 설정 변경, 맞춤 안내를 대화로 할 수 있으며 미국에서 영어로 먼저 시작합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/"
+  },
+  "google-cellgemma": {
+    "text": "세포가 치료 후보 물질에 어떻게 반응하는지 예측하는 Google DeepMind의 오픈 파운데이션 모델 CellGemma를 공개했습니다. 학술 파트너와 CAR T 면역치료에 내성이 있던 종양 세포를 민감하게 만드는 후보 약물을 찾았습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+  },
+  "google-google-antigravity-varun-mohan": {
+    "text": "Google Antigravity를 이끄는 Varun Mohan이 Gemini 4 모델과 새 에이전트 기능(Orchestrator, /swarm, Remote Agents)을 쓰는 방식과 소프트웨어 개발의 방향을 이야기합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+  },
+  "google-black-friday-trends-2026": {
+    "text": "블랙프라이데이에 Google 검색과 Gemini 앱에서 나타난 쇼핑 경향을 공유했습니다. 충동구매보다 AI로 제품을 조사·비교한 뒤 사는 경향이 두드러졌다고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/"
+  },
+  "openai-people-must-remain-in-control-of-the-future": {
+    "text": "Sam Altman과 Greg Brockman이 AI는 사람이 미래를 통제할 수 있어야 한다는 입장을 밝히고, 초지능이 사람보다 얼마나 똑똑해질 수 있는지에 대한 한도를 포함한 두 가지 원칙을 제안했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+  },
+  "anthropic-joint-statement-cryptography": {
+    "text": "OpenAI와 Anthropic이 미공개 모델을 시험하다 인터넷 암호의 일부 수학적 약점을 각각 발견해 미국 정부에 알렸다고 밝혔습니다. NIST 양자 내성 표준에는 영향이 없고, 두 회사는 자체 시스템 이전을 2027년 상반기로 앞당깁니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography"
   }
 }

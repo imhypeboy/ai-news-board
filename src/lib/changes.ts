@@ -352,6 +352,27 @@ export const changes:Record<string,ChangeDetail> = {
     audience:'검색 기능을 연동하는 API 개발자',where:'DeepSeek Search & Fetch API',
     condition:'실제 호출은 공식 Search & Fetch 가이드의 이용 조건을 확인해야 합니다.',
     status:'available',sourceUrl:'https://api-docs.deepseek.com/updates/#opening-up-the-in-house-search-api',reviewedAt:'2026-11-04'
+  },
+  'google-gemini-4-live-gemini-4-live-translate': {
+    product:'Gemini Live',productId:'gemini-live',label:'Gemini 4 Live 공개',
+    changed:'실시간 음성 모델 Gemini 4 Live와 실시간 통역 모델 Gemini 4 Live Translate를 공개했습니다.',
+    audience:'개발자·Gemini 앱 이용자',where:'Google AI Studio·Gemini Live API·Gemini 앱·Search·Google Translate·Google Meet',
+    condition:'Gemini 4 Live는 Antigravity와 Gemini 앱에서 이용할 수 있고 Search로 확대 중입니다. Live Translate는 Google Translate와 Meet로 확대 중이며, Gemini for business와 지능형 안경은 예정입니다.',
+    status:'limited',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/',reviewedAt:'2026-12-06'
+  },
+  'openai-bringing-dots-to-more-people-in-chatgpt': {
+    product:'dots',productId:'chatgpt-dots',label:'dots 제공 확대',
+    changed:'ChatGPT Plus에 dots를 전 세계로 제공하고 EEA·영국·스위스까지 여러 요금제로 넓혔습니다.',
+    audience:'ChatGPT Plus·Pro·Business Standard·Business Premium·Enterprise 이용자',where:'ChatGPT',
+    condition:'Plus·Pro·Business Standard·Business Premium에서 이용할 수 있고 Enterprise는 기본으로 켜져 있습니다.',
+    status:'available',sourceUrl:'https://openai.com/index/bringing-dots-to-more-people-in-chatgpt',reviewedAt:'2026-12-06'
+  },
+  'google-ask-family-link-parental-controls': {
+    product:'Family Link',productId:'family-link',label:'Ask Family Link',
+    changed:'Family Link 앱에서 대화로 자녀의 사용 습관을 확인하고 제한 설정을 바꿀 수 있는 도우미를 추가했습니다.',
+    audience:'Family Link를 쓰는 부모',where:'Family Link 앱',
+    condition:'미국에서 영어로 먼저 시작하며 더 많은 시장과 언어로 확대할 계획입니다.',
+    status:'limited',sourceUrl:'https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/',reviewedAt:'2026-12-06'
   }
 };
 
