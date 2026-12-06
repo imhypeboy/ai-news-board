@@ -269,6 +269,27 @@ export const changes:Record<string,ChangeDetail> = {
     condition:'오픈소스로 공개돼 누구나 쓰고 기여할 수 있습니다. 패치를 대신하지 않고 배포 전까지 서비스를 보호하는 용도입니다.',
     status:'available',sourceUrl:'https://openai.com/index/introducing-shirudo/',reviewedAt:'2026-11-28'
   },
+  'openai-expanding-our-salesforce-partnership': {
+    product:'Salesforce 플러그인',productId:'chatgpt-salesforce-plugin',label:'Salesforce 플러그인 베타',
+    changed:'ChatGPT에서 Sales·Marketing·Revenue Cloud 정보로 일하고 dots에 이어지는 업무를 맡길 수 있는 강화된 Salesforce 플러그인을 베타로 공개했습니다.',
+    audience:'Salesforce를 쓰는 영업·마케팅·매출 운영팀',where:'ChatGPT·dots·Slack',
+    condition:'ChatGPT Business·Enterprise 관리자가 관리 콘솔의 Plugins에서 켜야 합니다. 플러그인과 dots 이용 범위는 요금제와 워크스페이스 설정에 따라 다릅니다.',
+    status:'preview',sourceUrl:'https://openai.com/index/expanding-our-salesforce-partnership/',reviewedAt:'2026-12-07'
+  },
+  'openai-openai-aws-reinvent-2026': {
+    product:'Daybreak Red',productId:'daybreak-red',label:'Amazon Bedrock 제공',
+    changed:'자격을 갖춘 AWS 고객이 Amazon Bedrock에서 Daybreak Red로 GPT-6 Cyber를, Daybreak Blue로 GPT-6 Sol·Luna를 쓸 수 있습니다. Bedrock Managed Agents for OpenAI도 공개 프리뷰로 나왔습니다.',
+    audience:'자격을 갖춘 AWS 고객의 보안·개발팀',where:'Amazon Bedrock·AWS AI Factories(온프레미스)',
+    condition:'자격 요건 확인이 필요합니다. 필수 서비스 산업 고객은 2027-03-31까지 쓸 수 있는 크레딧 5만 달러를 받을 수 있고, GPT-6.2 Cyber는 곧 제공됩니다.',
+    status:'limited',sourceUrl:'https://openai.com/index/openai-aws-reinvent-2026/',reviewedAt:'2026-12-07',previousId:'openai-introducing-gpt-6-cyber'
+  },
+  'openai-expanding-ai-access-california-government': {
+    product:'ChatGPT Enterprise',productId:'chatgpt-enterprise',label:'캘리포니아 공공기관 제공',
+    changed:'캘리포니아 주·지방정부 기관이 주 전체 협약으로 ChatGPT Enterprise를 쓸 수 있습니다.',
+    audience:'자격을 갖춘 캘리포니아 주·지방정부 기관',where:'ChatGPT Enterprise',
+    condition:'최소 사용자 수·지출 약정 없이 사용자당 월 요금이 면제되고 사용량 요금은 50% 할인됩니다. 견적 요청과 양식 20A 제출이 필요합니다.',
+    status:'available',sourceUrl:'https://openai.com/index/expanding-ai-access-california-government/',reviewedAt:'2026-12-07',previousId:'openai-chatgpt-enterprise-aws-marketplace'
+  },
   'anthropic-claude-fable-and-mythos-5-1': {
     product:'Claude Fable·Mythos',productId:'claude-fable',label:'Fable 5.1 출시',
     changed:'Fable 5.1을 정식 제공하고, 같은 모델인 Mythos 5.1은 신뢰 접근 프로그램으로만 제공합니다.',
@@ -352,7 +373,28 @@ export const changes:Record<string,ChangeDetail> = {
     audience:'검색 기능을 연동하는 API 개발자',where:'DeepSeek Search & Fetch API',
     condition:'실제 호출은 공식 Search & Fetch 가이드의 이용 조건을 확인해야 합니다.',
     status:'available',sourceUrl:'https://api-docs.deepseek.com/updates/#opening-up-the-in-house-search-api',reviewedAt:'2026-11-04'
-  }
+  },
+  'google-gemini-4-live-gemini-4-live-translate': {
+    product:'Gemini Live',productId:'gemini-live',label:'Gemini 4 Live 공개',
+    changed:'지연을 줄인 실시간 음성 모델 Gemini 4 Live와 70개 이상 언어 실시간 통역 모델 Gemini 4 Live Translate를 공개했습니다.',
+    audience:'Gemini 앱 이용자·개발자',where:'Gemini 앱·Google AI Studio·Gemini Live API·Antigravity·Google Translate·Google Meet',
+    condition:'Gemini 4 Live는 Gemini 앱과 Antigravity에서 쓸 수 있고 Search에는 순차 제공됩니다. Live Translate는 Google Translate·Google Meet에 순차 제공되며, 기업용 Gemini와 지능형 안경은 곧 제공됩니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/',reviewedAt:'2026-12-07'
+  },
+  'openai-bringing-dots-to-more-people-in-chatgpt': {
+    product:'ChatGPT dots',productId:'chatgpt-dots',label:'dots 제공 확대',
+    changed:'일을 선제적으로 돕는 개인 비서 dots를 ChatGPT Plus 전 세계로, 그리고 EEA·영국·스위스로 넓혔습니다.',
+    audience:'ChatGPT Plus·Pro·Business 이용자와 Enterprise 조직',where:'ChatGPT',
+    condition:'Plus, Pro, Business Standard, Business Premium에서 전 세계 이용할 수 있고 ChatGPT Enterprise는 기본으로 켜집니다.',
+    status:'available',sourceUrl:'https://openai.com/index/bringing-dots-to-more-people-in-chatgpt',reviewedAt:'2026-12-07'
+  },
+  'google-ask-family-link-parental-controls': {
+    product:'Family Link',productId:'family-link',label:'Ask Family Link',
+    changed:'Family Link 앱에서 대화로 자녀 기기 설정을 바꾸고 화면 사용 습관을 확인할 수 있는 Gemini 기반 도우미를 추가했습니다.',
+    audience:'Family Link를 쓰는 부모',where:'Family Link 앱',
+    condition:'미국 영어로 먼저 시작하며 더 많은 시장과 언어는 추후 제공 예정입니다.',
+    status:'limited',sourceUrl:'https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/',reviewedAt:'2026-12-07'
+  },
 };
 
 export const AVAILABILITY_NAME = {available:'제공 중',preview:'프리뷰',limited:'제한 공개',deprecated:'이전 필요'} as const;
