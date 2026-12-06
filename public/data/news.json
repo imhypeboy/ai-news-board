@@ -20,6 +20,16 @@
   "summary": null
  },
  {
+  "id": "anthropic-joint-statement-cryptography",
+  "company": "anthropic",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "date": "2026-12-05",
+  "kind": "feature",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
   "id": "openai-how-we-measure-alignment",
   "company": "openai",
   "title": "How we measure alignment",
@@ -1300,16 +1310,6 @@
   "summary": null
  },
  {
-  "id": "anthropic-claude-opus-5-5",
-  "company": "anthropic",
-  "title": "Introducing Claude Opus 5.5",
-  "url": "https://www.anthropic.com/claude-opus-5-5",
-  "date": "2026-10-27",
-  "kind": "model",
-  "source": "anthropic-news",
-  "summary": null
- },
- {
   "id": "google-college-student-favorite-features",
   "company": "google",
   "title": "15 college students share their favorite Gemini features",
@@ -1827,66 +1827,6 @@
   "date": "2026-10-08",
   "kind": "policy",
   "source": "anthropic-news",
-  "summary": null
- },
- {
-  "id": "openai-atlassian-partnership",
-  "company": "openai",
-  "title": "Atlassian and OpenAI expand partnership to turn enterprise knowledge into action",
-  "url": "https://openai.com/index/atlassian-partnership",
-  "date": "2026-10-07",
-  "kind": "company",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-gpt-6-for-everyone",
-  "company": "openai",
-  "title": "GPT-6 and Intelligent UI for everyone",
-  "url": "https://openai.com/index/gpt-6-for-everyone",
-  "date": "2026-10-07",
-  "kind": "feature",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-teens-learn-and-plan",
-  "company": "openai",
-  "title": "Helping teens learn, plan, and shape the future of AI",
-  "url": "https://openai.com/index/teens-learn-and-plan",
-  "date": "2026-10-07",
-  "kind": "policy",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "anthropic-joint-statement-cryptography",
-  "company": "anthropic",
-  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-  "date": "2026-10-07",
-  "kind": "feature",
-  "source": "anthropic-news",
-  "summary": null
- },
- {
-  "id": "google-embeddinggemma-2",
-  "company": "google",
-  "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
-  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/",
-  "date": "2026-10-07",
-  "kind": "research",
-  "source": "google-deepmind",
-  "summary": null
- },
- {
-  "id": "google-synth-id-ai-content",
-  "company": "google",
-  "title": "We're making it easier to identify AI-generated content globally.",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synth-id-ai-content/",
-  "date": "2026-10-07",
-  "kind": "research",
-  "source": "google-deepmind",
   "summary": null
  }
 ]

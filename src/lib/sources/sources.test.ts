@@ -70,6 +70,20 @@ describe('Anthropic 뉴스 페이지', () => {
   it('S-1은 회사 소식', () => {
     expect(items[0]).toMatchObject({ url: 'https://www.anthropic.com/news/s1-sec', kind: 'company' });
   });
+
+  // 2026-12 상단 카드: 분류·날짜가 제목 링크 앞 <header>에 있음
+  const featured = (href: string, title: string, time: string) =>
+    `<article><header><p><a href="/news/announcements">Announcements</a></p><time>${time}</time></header><a href="${href}"><h3>${title}</h3><p>요약</p></a></article>`;
+  const top = parseAnthropic(
+    `<div>${featured('/news/joint-statement-cryptography', 'Joint statement on cryptography', 'Dec 5, 2026')}</div><div>${featured('/claude-haiku-5-5', 'Introducing Claude Haiku 5.5', 'Oct 7, 2026')}${featured('/claude-opus-5-5', 'Introducing Claude Opus 5.5', 'Sep 22, 2026')}</div>`,
+  );
+  it('상단 카드는 다음 카드가 아닌 자기 날짜를 쓴다', () => {
+    expect(top.map((i) => [i.id, i.date])).toEqual([
+      ['anthropic-joint-statement-cryptography', '2026-12-05'],
+      ['anthropic-claude-haiku-5-5', '2026-10-07'],
+      ['anthropic-claude-opus-5-5', '2026-09-22'],
+    ]);
+  });
 });
 
 describe('xAI 릴리스 노트', () => {
