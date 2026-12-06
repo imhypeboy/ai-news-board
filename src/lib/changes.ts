@@ -352,7 +352,28 @@ export const changes:Record<string,ChangeDetail> = {
     audience:'검색 기능을 연동하는 API 개발자',where:'DeepSeek Search & Fetch API',
     condition:'실제 호출은 공식 Search & Fetch 가이드의 이용 조건을 확인해야 합니다.',
     status:'available',sourceUrl:'https://api-docs.deepseek.com/updates/#opening-up-the-in-house-search-api',reviewedAt:'2026-11-04'
-  }
+  },
+  'google-gemini-4-live-gemini-4-live-translate': {
+    product:'Gemini Live',productId:'gemini-live',label:'Gemini 4 Live 공개',
+    changed:'지연을 줄인 실시간 음성 모델 Gemini 4 Live와 70개 이상 언어 실시간 통역 모델 Gemini 4 Live Translate를 공개했습니다.',
+    audience:'Gemini 앱 이용자·개발자',where:'Gemini 앱·Google AI Studio·Gemini Live API·Antigravity·Google Translate·Google Meet',
+    condition:'Gemini 4 Live는 Gemini 앱과 Antigravity에서 쓸 수 있고 Search에는 순차 제공됩니다. Live Translate는 Google Translate·Google Meet에 순차 제공되며, 기업용 Gemini와 지능형 안경은 곧 제공됩니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/',reviewedAt:'2026-12-07'
+  },
+  'openai-bringing-dots-to-more-people-in-chatgpt': {
+    product:'ChatGPT dots',productId:'chatgpt-dots',label:'dots 제공 확대',
+    changed:'일을 선제적으로 돕는 개인 비서 dots를 ChatGPT Plus 전 세계로, 그리고 EEA·영국·스위스로 넓혔습니다.',
+    audience:'ChatGPT Plus·Pro·Business 이용자와 Enterprise 조직',where:'ChatGPT',
+    condition:'Plus, Pro, Business Standard, Business Premium에서 전 세계 이용할 수 있고 ChatGPT Enterprise는 기본으로 켜집니다.',
+    status:'available',sourceUrl:'https://openai.com/index/bringing-dots-to-more-people-in-chatgpt',reviewedAt:'2026-12-07'
+  },
+  'google-ask-family-link-parental-controls': {
+    product:'Family Link',productId:'family-link',label:'Ask Family Link',
+    changed:'Family Link 앱에서 대화로 자녀 기기 설정을 바꾸고 화면 사용 습관을 확인할 수 있는 Gemini 기반 도우미를 추가했습니다.',
+    audience:'Family Link를 쓰는 부모',where:'Family Link 앱',
+    condition:'미국 영어로 먼저 시작하며 더 많은 시장과 언어는 추후 제공 예정입니다.',
+    status:'limited',sourceUrl:'https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/',reviewedAt:'2026-12-07'
+  },
 };
 
 export const AVAILABILITY_NAME = {available:'제공 중',preview:'프리뷰',limited:'제한 공개',deprecated:'이전 필요'} as const;
