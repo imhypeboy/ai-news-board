@@ -19,7 +19,7 @@
 - 의존성: 정확한 버전, `npm ci`, `.npmrc`의 `ignore-scripts=true`, 새 버전은 7일 묵힌 뒤(`scripts/check-release-age.mjs`)
 - `use cache`, `next/image` 최적화, Server Actions는 쓰지 않음 (2026-10 Next.js 취약점)
 - CSP nonce: `src/proxy.ts`. 레이아웃이 `headers()`를 읽어 페이지를 요청마다 그려야 Next.js 스크립트에 nonce가 붙음
-- 색은 CSS 변수 사용. 사용자가 지정한 검정 배경을 기본으로 유지. 접근성: 터치 영역 44px, 최소 글자 12px, `prefers-reduced-motion` 존중
+- 색은 CSS 변수 사용. 화면은 기기 설정을 따름(2026-12-07 사용자 결정): 라이트는 바탕 #ffffff·칸 #f5f5f7·글자 #1d1d1f(`styles/theme.css`, 칸에는 테두리 없음), 다크는 기존 검정 화면 그대로(앞 CSS 파일들의 값). 새 색은 두 모드 값을 모두 정하고 흰 바탕 글자 대비 4.5:1 이상. 접근성: 터치 영역 44px, 최소 글자 12px, `prefers-reduced-motion` 존중
 - 커밋 메시지·PR에 AI 작성 표시를 넣지 않음
 
 ## 단계

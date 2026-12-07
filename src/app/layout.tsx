@@ -8,6 +8,7 @@ import '../styles/mvp.css';
 import '../styles/mobile-board.css';
 import '../styles/signal.css';
 import '../styles/polish.css';
+import '../styles/theme.css';
 
 export const metadata: Metadata = {
   title: 'AI 소식 한눈에',
@@ -18,7 +19,10 @@ export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
-  themeColor: '#050505',
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
+    { media: '(prefers-color-scheme: dark)', color: '#050505' },
+  ],
 };
 
 export default async function RootLayout({ children }: { children: ReactNode }) {
