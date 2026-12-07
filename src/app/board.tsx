@@ -6,7 +6,7 @@ import { collectionAlerts } from '../lib/collection-health.ts';
 import { selectCarouselNews } from '../lib/major-news.ts';
 import { headline, searchableText } from '../lib/presentation.ts';
 import { COMPANIES, COMPANY_NAME, KINDS, KIND_NAME, type Company, type Item, type SourceStatus } from '../lib/types.ts';
-import NewsTicker from './news-ticker';
+import NewsTicker, { type HeroHeader } from './news-ticker';
 import SignalFlow from './signal-flow';
 import UpdateDetail from './update-detail';
 import { useReadingState } from './use-reading-state';
@@ -27,6 +27,9 @@ const trigger = (id: string) => document.getElementById('update-' + id)?.querySe
 
 export default function Board({items, statuses, sourceNames, today, now, initialView = 'flow'}: Props) {
   const [wide, setWide] = useState(false);
+  const heroItems = selectCarouselNews(items, today);
+  // 헤더가 히어로 오로라 위에 있으면 투명 + 흰 글자, 벗어나면 반투명 재질
+  const [heroHeader, setHeroHeader] = useState<HeroHeader>(heroItems.length > 0 ? 'top' : 'off');
   const [view, setView] = useState(initialView);
   const [period, setPeriod] = useState(defaultPeriod(initialView));
   const [company, setCompany] = useState<Company | 'all'>('all');
@@ -184,7 +187,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
   const filtersChanged = Boolean(company !== 'all' || kind !== 'all' || period !== defaultPeriod(view) || query.trim());
 
   return <main className="site" id="top">
-    <header className="header">
+    <header className="header" data-hero={heroHeader === 'off' ? undefined : heroHeader}>
       <a className="logo" href="#top">AI <span>●</span> INDEX</a>
       <nav aria-label="주요 메뉴">{(['flow', 'updates'] as const).map(next =>
         <a key={next} href={next === 'flow' ? './#flow' : '?view=updates#updates'} aria-current={view === next ? 'page' : undefined} onClick={event => {
@@ -195,7 +198,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
         }}>{next === 'flow' ? '변화 흐름' : '업데이트'}</a>
       )}</nav>
     </header>
-    <NewsTicker items={selectCarouselNews(items, today)} today={today} label={headline} onSelect={openItem}/>
+    <NewsTicker items={heroItems} today={today} label={headline} onSelect={openItem} onOverChange={setHeroHeader}/>
     <section className="updates section" id="updates" data-view={view}>
       <span id="flow" className="view-anchor" aria-hidden="true"/>
       {/* 보기 전환은 헤더 메뉴 하나만 써요. 제목은 화면 읽기용으로만 두고 메뉴 이름을 크게 반복하지 않아요. */}

@@ -5,24 +5,29 @@ import { COMPANY_NAME, KIND_NAME, type Item } from '../lib/types.ts';
 import { INITIAL } from './company-badge';
 import { relativeDay } from './relative-day';
 
+export type HeroHeader = 'top' | 'glass' | 'off';
+
 type Props = {
   items: Item[];
   today: string;
   label: (item: Item) => string;
   onSelect: (item: Item, keyboard: boolean) => void;
+  /** 헤더 아래에 무엇이 있는지: 맨 위(투명) · 오로라 위(어두운 유리) · 벗어남(기본 재질) */
+  onOverChange?: (state: HeroHeader) => void;
 };
 
 /** 자동으로 한 장씩 넘기는 간격 */
 const INTERVAL = 4000;
 
-/* 첫 화면 히어로: 오로라 배경 위 흰 두 줄 제목 + 설명 + 멈춤·이전·다음, 아래에 주요 소식 카드 줄.
+/* 첫 화면 히어로: 노을 오로라 무대(헤더 뒤까지, 화면 끝까지) 아래쪽 어두운 곳에 흰 두 줄 제목 + 설명 + 멈춤·이전·다음, 아래에 주요 소식 카드 줄.
    - 카드는 4초마다 왼쪽으로 한 장씩 계속 넘어감. 끝에 닿으면 같은 카드 묶음(복제본)으로 이어져 되감기 없이 돎.
    - 마우스를 올리거나, 안에 초점이 있거나, 손가락이 닿아 있거나, 탭이 숨으면 잠시 멈춤.
    - 멈춤 버튼으로 끌 수 있고(WCAG 2.2.2), 기기에서 동작 줄이기를 켜면 처음부터 꺼져 있음.
    - 복제본은 화면 읽기·Tab에서 빠짐 (inert).
    - 회사 로고 대신 회사 색 그라데이션과 첫 글자. */
-export default function NewsTicker({items, today, label, onSelect}: Props) {
+export default function NewsTicker({items, today, label, onSelect, onOverChange}: Props) {
   const strip = useRef<HTMLUListElement>(null);
+  const stage = useRef<HTMLDivElement>(null);
   const [playing, setPlaying] = useState(false);
   const [held, setHeld] = useState(false);
   const [hidden, setHidden] = useState(false);
@@ -36,6 +41,25 @@ export default function NewsTicker({items, today, label, onSelect}: Props) {
     document.addEventListener('visibilitychange', onVisibility);
     return () => document.removeEventListener('visibilitychange', onVisibility);
   }, []);
+
+  // 무대 아래 끝(바탕으로 녹는 부분 제외)이 헤더 아래에 있는 동안은 헤더를 투명하게
+  useEffect(() => {
+    if (!onOverChange) return;
+    let frame = 0;
+    const check = () => {
+      frame = 0;
+      const header = document.querySelector<HTMLElement>('.header');
+      const box = stage.current?.getBoundingClientRect();
+      // 아래쪽 카드가 걸치는 부분(약 260px)은 빼고, 어두운 하늘·노을이 헤더 아래에 있을 때만
+      const over = Boolean(box && box.bottom - 260 > (header?.offsetHeight ?? 0));
+      onOverChange(!over ? 'off' : window.scrollY < 8 ? 'top' : 'glass');
+    };
+    const schedule = () => { if (!frame) frame = requestAnimationFrame(check); };
+    check();
+    window.addEventListener('scroll', schedule, {passive: true});
+    window.addEventListener('resize', schedule);
+    return () => { cancelAnimationFrame(frame); window.removeEventListener('scroll', schedule); window.removeEventListener('resize', schedule); };
+  }, [onOverChange]);
 
   useEffect(() => {
     if (!running) return;
@@ -77,7 +101,7 @@ export default function NewsTicker({items, today, label, onSelect}: Props) {
   const card = (item: Item, clone: boolean) => <li key={(clone ? 'copy-' : '') + item.id} aria-hidden={clone || undefined} inert={clone || undefined}>
     <button type="button" className={`hero-card hero-${item.company}`} tabIndex={clone ? -1 : undefined}
       onClick={event => onSelect(item, event.detail === 0)}>
-      <span className="hero-visual" aria-hidden="true"><span>{INITIAL[item.company]}</span></span>
+      <span className="hero-visual" aria-hidden="true"><span className="hero-mark">{INITIAL[item.company]}</span></span>
       <span className="hero-body">
         <span className="hero-chips">
           <span>{COMPANY_NAME[item.company]}</span>
@@ -93,8 +117,10 @@ export default function NewsTicker({items, today, label, onSelect}: Props) {
     onPointerEnter={event => { if (event.pointerType === 'mouse') setHeld(true); }}
     onPointerLeave={event => { if (event.pointerType === 'mouse') setHeld(false); }}
     onFocus={() => setHeld(true)} onBlur={onBlur}>
+    <div className="hero-stage" ref={stage}>
     <div className="hero-head">
       <div className="hero-copy">
+        <p className="hero-eyebrow"><strong>AI INDEX</strong><span>OFFICIAL AI UPDATES</span></p>
         <h2 id="hero-title" className="hero-title">AI 회사들은 지금,<br/>무엇을 바꾸고 있습니까?</h2>
         <p className="hero-sub">최근 2주 공식 발표 가운데 먼저 볼 소식을 골랐습니다</p>
       </div>
@@ -104,6 +130,7 @@ export default function NewsTicker({items, today, label, onSelect}: Props) {
         <button type="button" className="hero-step" onClick={() => step(-1)} aria-label="이전 소식"><ArrowIcon back/></button>
         <button type="button" className="hero-step" onClick={() => step(1)} aria-label="다음 소식"><ArrowIcon/></button>
       </div>}
+    </div>
     </div>
     <ul className="hero-strip" ref={strip} onScroll={onScroll} aria-label="주요 공식 발표"
       onTouchStart={() => setHeld(true)} onTouchEnd={() => setHeld(false)} onTouchCancel={() => setHeld(false)}>
