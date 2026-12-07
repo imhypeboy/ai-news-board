@@ -132,7 +132,7 @@ export default function SignalFlow({tracks, today, company, companies, onCompany
     <div className="sig-steps" role="group" aria-label="열 이동">
       {COLUMN_NAMES.map((name, index) => <button key={name} aria-pressed={column === index} onClick={() => goTo(index)}>{name}</button>)}
     </div>
-    {tracks.length > 0 && <div className="sig-canvas" ref={canvas} onScroll={onScroll} tabIndex={0} aria-label="변화 흐름. 옆으로 밀어 주제, 핵심 변화, 연관 변화를 볼 수 있어요">
+    {tracks.length > 0 && <div className="sig-canvas" ref={canvas} onScroll={onScroll} tabIndex={0} aria-label="변화 흐름. 옆으로 밀어 주제, 핵심 변화, 연관 변화를 볼 수 있습니다">
       <div className="sig-grid">
         {COLUMN_NAMES.map(name => <span key={name} className="sig-marker" aria-hidden="true"/>)}
         {COLUMN_NAMES.map(name => <span key={name} className="sig-col-label">{name}</span>)}

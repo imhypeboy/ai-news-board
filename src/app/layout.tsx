@@ -13,7 +13,7 @@ import '../styles/theme.css';
 
 export const metadata: Metadata = {
   title: 'AI 소식 한눈에',
-  description: 'OpenAI·Anthropic·Google·xAI·DeepSeek의 공식 발표를 매일 모아 한눈에 보여 줘요.',
+  description: 'OpenAI·Anthropic·Google·xAI·DeepSeek의 공식 발표를 매일 모아 한눈에 보여 줍니다.',
 };
 
 export const viewport: Viewport = {

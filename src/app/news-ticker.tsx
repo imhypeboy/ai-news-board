@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type FocusEvent } from 'react';
 import { COMPANY_NAME, KIND_NAME, type Item } from '../lib/types.ts';
 import { INITIAL } from './company-badge';
 import { relativeDay } from './relative-day';
@@ -12,67 +12,113 @@ type Props = {
   onSelect: (item: Item, keyboard: boolean) => void;
 };
 
-/* 첫 화면 히어로: 큰 두 줄 제목 + 설명 + 이전·다음, 아래에 주요 소식 카드 줄.
-   - 카드 줄은 가로 스크롤(밀기·트랙패드·Tab 이동). 화살표는 카드 한 장만큼 이동하고 끝에 닿으면 꺼짐.
-   - 저절로 넘어가지 않음 (읽는 중에 내용이 바뀌지 않게, 멈춤 버튼도 필요 없음).
-   - 카드 높낮이는 고정 값으로 엇갈려 둘 뿐, 움직이지 않음.
-   - 회사 로고 대신 회사 색 그라데이션과 이름 첫 글자. */
+/** 자동으로 한 장씩 넘기는 간격 */
+const INTERVAL = 4000;
+
+/* 첫 화면 히어로: 오로라 배경 위 흰 두 줄 제목 + 설명 + 멈춤·이전·다음, 아래에 주요 소식 카드 줄.
+   - 카드는 4초마다 왼쪽으로 한 장씩 계속 넘어감. 끝에 닿으면 같은 카드 묶음(복제본)으로 이어져 되감기 없이 돎.
+   - 마우스를 올리거나, 안에 초점이 있거나, 손가락이 닿아 있거나, 탭이 숨으면 잠시 멈춤.
+   - 멈춤 버튼으로 끌 수 있고(WCAG 2.2.2), 기기에서 동작 줄이기를 켜면 처음부터 꺼져 있음.
+   - 복제본은 화면 읽기·Tab에서 빠짐 (inert).
+   - 회사 로고 대신 회사 색 그라데이션과 첫 글자. */
 export default function NewsTicker({items, today, label, onSelect}: Props) {
   const strip = useRef<HTMLUListElement>(null);
-  const [edge, setEdge] = useState({start: true, end: true});
+  const [playing, setPlaying] = useState(false);
+  const [held, setHeld] = useState(false);
+  const [hidden, setHidden] = useState(false);
+  const many = items.length > 1;
+  const running = many && playing && !held && !hidden;
 
-  const measure = useCallback(() => {
-    const el = strip.current;
-    if (!el) return;
-    setEdge({start: el.scrollLeft <= 4, end: el.scrollLeft + el.clientWidth >= el.scrollWidth - 4});
+  useEffect(() => {
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) setPlaying(true);
+    const onVisibility = () => setHidden(document.hidden);
+    onVisibility();
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => document.removeEventListener('visibilitychange', onVisibility);
   }, []);
 
   useEffect(() => {
-    measure();
-    window.addEventListener('resize', measure);
-    return () => window.removeEventListener('resize', measure);
-  }, [measure, items.length]);
+    if (!running) return;
+    const timer = window.setInterval(() => step(1), INTERVAL);
+    return () => window.clearInterval(timer);
+  });
 
   if (!items.length) return null;
 
-  function move(direction: 1 | -1) {
+  /** 원본 묶음 한 벌의 폭 (첫 복제 카드까지의 거리) */
+  function loopWidth(el: HTMLUListElement) {
+    const cards = el.children;
+    return many ? (cards[items.length] as HTMLElement).offsetLeft - (cards[0] as HTMLElement).offsetLeft : 0;
+  }
+  function cardStep(el: HTMLUListElement) {
+    const first = el.children[0] as HTMLElement;
+    return first.getBoundingClientRect().width + (parseFloat(getComputedStyle(el).columnGap) || 0);
+  }
+  function step(direction: 1 | -1) {
     const el = strip.current;
-    const card = el?.querySelector('li');
-    if (!el || !card) return;
-    const gap = parseFloat(getComputedStyle(el).columnGap) || 0;
+    if (!el || !many) return;
+    const size = cardStep(el);
+    // 처음에서 뒤로 가면 복제 묶음의 같은 자리로 먼저 옮겨 두고 넘김
+    if (direction < 0 && el.scrollLeft < size / 2) el.scrollLeft += loopWidth(el);
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    el.scrollBy({left: direction * (card.getBoundingClientRect().width + gap), behavior: reduce ? 'auto' : 'smooth'});
+    el.scrollBy({left: direction * size, behavior: reduce ? 'auto' : 'smooth'});
+  }
+  /** 복제 묶음에 들어서면 원본의 같은 자리로 조용히 옮김 (눈에 보이는 내용은 같음) */
+  function onScroll() {
+    const el = strip.current;
+    if (!el || !many) return;
+    const width = loopWidth(el);
+    if (width > 0 && el.scrollLeft >= width - 1) el.scrollLeft -= width;
+  }
+  function onBlur(event: FocusEvent<HTMLElement>) {
+    if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setHeld(false);
   }
 
-  return <section className="hero" aria-labelledby="hero-title">
+  const card = (item: Item, clone: boolean) => <li key={(clone ? 'copy-' : '') + item.id} aria-hidden={clone || undefined} inert={clone || undefined}>
+    <button type="button" className={`hero-card hero-${item.company}`} tabIndex={clone ? -1 : undefined}
+      onClick={event => onSelect(item, event.detail === 0)}>
+      <span className="hero-visual" aria-hidden="true"><span>{INITIAL[item.company]}</span></span>
+      <span className="hero-body">
+        <span className="hero-chips">
+          <span>{COMPANY_NAME[item.company]}</span>
+          <span>{KIND_NAME[item.kind]}</span>
+        </span>
+        <span className="hero-text">{label(item)}</span>
+        <time className="hero-date" dateTime={item.date}>{relativeDay(item.date, today)}</time>
+      </span>
+    </button>
+  </li>;
+
+  return <section className="hero" aria-labelledby="hero-title"
+    onPointerEnter={event => { if (event.pointerType === 'mouse') setHeld(true); }}
+    onPointerLeave={event => { if (event.pointerType === 'mouse') setHeld(false); }}
+    onFocus={() => setHeld(true)} onBlur={onBlur}>
     <div className="hero-head">
       <div className="hero-copy">
-        <h2 id="hero-title" className="hero-title">AI 회사들은 지금,<br/><span className="hero-title-accent">무엇을 바꾸고 있을까요?</span></h2>
-        <p className="hero-sub">최근 2주 공식 발표 가운데 먼저 볼 소식을 골랐어요</p>
+        <h2 id="hero-title" className="hero-title">AI 회사들은 지금,<br/>무엇을 바꾸고 있습니까?</h2>
+        <p className="hero-sub">최근 2주 공식 발표 가운데 먼저 볼 소식을 골랐습니다</p>
       </div>
-      {items.length > 1 && <div className="hero-arrows">
-        <button type="button" onClick={() => move(-1)} disabled={edge.start} aria-label="이전 소식"><ArrowIcon back/></button>
-        <button type="button" onClick={() => move(1)} disabled={edge.end} aria-label="다음 소식"><ArrowIcon/></button>
+      {many && <div className="hero-arrows">
+        <button type="button" className="hero-play" onClick={() => setPlaying(value => !value)}
+          aria-label={playing ? '자동 넘김 멈추기' : '자동 넘김 시작하기'}>{playing ? <PauseIcon/> : <PlayIcon/>}</button>
+        <button type="button" className="hero-step" onClick={() => step(-1)} aria-label="이전 소식"><ArrowIcon back/></button>
+        <button type="button" className="hero-step" onClick={() => step(1)} aria-label="다음 소식"><ArrowIcon/></button>
       </div>}
     </div>
-    <ul className="hero-strip" ref={strip} onScroll={measure} aria-label="주요 공식 발표">
-      {items.map(item => <li key={item.id}>
-        <button type="button" className={`hero-card hero-${item.company}`} onClick={event => onSelect(item, event.detail === 0)}>
-          <span className="hero-visual" aria-hidden="true"><span>{INITIAL[item.company]}</span></span>
-          <span className="hero-body">
-            <span className="hero-chips">
-              <span>{COMPANY_NAME[item.company]}</span>
-              <span>{KIND_NAME[item.kind]}</span>
-            </span>
-            <span className="hero-text">{label(item)}</span>
-            <time className="hero-date" dateTime={item.date}>{relativeDay(item.date, today)}</time>
-          </span>
-        </button>
-      </li>)}
+    <ul className="hero-strip" ref={strip} onScroll={onScroll} aria-label="주요 공식 발표"
+      onTouchStart={() => setHeld(true)} onTouchEnd={() => setHeld(false)} onTouchCancel={() => setHeld(false)}>
+      {items.map(item => card(item, false))}
+      {many && items.map(item => card(item, true))}
     </ul>
   </section>;
 }
 
+function PauseIcon() {
+  return <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" fill="currentColor"><rect x="5" y="4" width="3.5" height="12" rx="1"/><rect x="11.5" y="4" width="3.5" height="12" rx="1"/></svg>;
+}
+function PlayIcon() {
+  return <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M6.5 4.2v11.6a.7.7 0 0 0 1.1.6l9-5.8a.7.7 0 0 0 0-1.2l-9-5.8a.7.7 0 0 0-1.1.6z"/></svg>;
+}
 function ArrowIcon({back = false}: {back?: boolean}) {
   return <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
     <path d={back ? 'M16 10H4M9 5l-5 5 5 5' : 'M4 10h12M11 5l5 5-5 5'}/>
