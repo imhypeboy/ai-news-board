@@ -16,11 +16,12 @@ type Props = {
   onOverChange?: (state: HeroHeader) => void;
 };
 
-/** 자동으로 한 장씩 넘기는 간격 */
-const INTERVAL = 4000;
+/** 카드가 왼쪽으로 흐르는 속도 (px/초) */
+const SPEED = 36;
 
 /* 첫 화면 히어로: 노을 오로라 무대(헤더 뒤까지, 화면 끝까지) 아래쪽 어두운 곳에 흰 두 줄 제목 + 설명 + 멈춤·이전·다음, 아래에 주요 소식 카드 줄.
-   - 카드는 4초마다 왼쪽으로 한 장씩 계속 넘어감. 끝에 닿으면 같은 카드 묶음(복제본)으로 이어져 되감기 없이 돎.
+   - 카드는 일정한 속도로 끊김 없이 계속 왼쪽으로 흐름. 끝에 닿으면 같은 카드 묶음(복제본)으로 이어져 되감기 없이 돎.
+     자동 흐름이 켜져 있으면 scroll-snap을 끔(data-running, 잠시 멈출 때 카드가 튀지 않게). 이전·다음 버튼을 누르면 잠깐 흐름을 쉬고 한 장 넘긴 뒤 이어서 흐름.
    - 마우스를 올리거나, 안에 초점이 있거나, 손가락이 닿아 있거나, 탭이 숨으면 잠시 멈춤.
    - 멈춤 버튼으로 끌 수 있고(WCAG 2.2.2), 기기에서 동작 줄이기를 켜면 처음부터 꺼져 있음.
    - 복제본은 화면 읽기·Tab에서 빠짐 (inert).
@@ -31,6 +32,8 @@ export default function NewsTicker({items, today, label, onSelect, onOverChange}
   const [playing, setPlaying] = useState(false);
   const [held, setHeld] = useState(false);
   const [hidden, setHidden] = useState(false);
+  /** 이전·다음 버튼으로 넘기는 동안 흐름을 쉬는 시각 */
+  const pausedUntil = useRef(0);
   const many = items.length > 1;
   const running = many && playing && !held && !hidden;
 
@@ -61,11 +64,27 @@ export default function NewsTicker({items, today, label, onSelect, onOverChange}
     return () => { cancelAnimationFrame(frame); window.removeEventListener('scroll', schedule); window.removeEventListener('resize', schedule); };
   }, [onOverChange]);
 
+  // 일정한 속도로 계속 흐름. 소수점 위치를 따로 들고 있어야 느린 속도에서도 멈칫하지 않음
   useEffect(() => {
-    if (!running) return;
-    const timer = window.setInterval(() => step(1), INTERVAL);
-    return () => window.clearInterval(timer);
-  });
+    const el = strip.current;
+    if (!running || !el) return;
+    let frame = 0;
+    let last = 0;
+    let pos = el.scrollLeft;
+    const tick = (now: number) => {
+      frame = requestAnimationFrame(tick);
+      const dt = last ? Math.min(now - last, 64) : 0;
+      last = now;
+      if (now < pausedUntil.current) { pos = el.scrollLeft; return; }
+      if (Math.abs(el.scrollLeft - pos) > 2) pos = el.scrollLeft; // 손으로 밀었거나 버튼으로 넘긴 뒤
+      pos += SPEED * dt / 1000;
+      const width = loopWidth(el);
+      if (width > 0 && pos >= width) pos -= width;
+      el.scrollLeft = pos;
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [running]);
 
   if (!items.length) return null;
 
@@ -85,6 +104,7 @@ export default function NewsTicker({items, today, label, onSelect, onOverChange}
     // 처음에서 뒤로 가면 복제 묶음의 같은 자리로 먼저 옮겨 두고 넘김
     if (direction < 0 && el.scrollLeft < size / 2) el.scrollLeft += loopWidth(el);
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    pausedUntil.current = performance.now() + 700;
     el.scrollBy({left: direction * size, behavior: reduce ? 'auto' : 'smooth'});
   }
   /** 복제 묶음에 들어서면 원본의 같은 자리로 조용히 옮김 (눈에 보이는 내용은 같음) */
@@ -132,7 +152,7 @@ export default function NewsTicker({items, today, label, onSelect, onOverChange}
       </div>}
     </div>
     </div>
-    <ul className="hero-strip" ref={strip} onScroll={onScroll} aria-label="주요 공식 발표"
+    <ul className="hero-strip" ref={strip} onScroll={onScroll} aria-label="주요 공식 발표" data-running={(many && playing) || undefined}
       onTouchStart={() => setHeld(true)} onTouchEnd={() => setHeld(false)} onTouchCancel={() => setHeld(false)}>
       {items.map(item => card(item, false))}
       {many && items.map(item => card(item, true))}
