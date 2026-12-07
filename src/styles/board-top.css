@@ -1,0 +1,89 @@
+/* 첫 화면 위쪽(주요 소식 · 제목과 건수 · 조작부)과 상세 시트 뒤 배경 (2026-12-07).
+   이 요소들은 앞 파일 여러 곳에 규칙이 나뉘어 서로 덮어썼어요. 최종 모양은 이 파일에서 정해요.
+   규칙: 내용 칸(주요 소식) 모서리 16px, 조작부 모서리 10px · 높이 44px, 칸과 조작부에 테두리 없음.
+   간격: 헤더→주요 소식 24, 주요 소식→제목 48, 제목→조작부 16, 조작부→내용 24.
+   이 파일 import 한 줄을 빼면 이전 모습으로 돌아가요(board.tsx의 제목 위치·초기화 표시 조건은 남음). */
+
+.site { --seg-thumb: #2c2e35; }
+
+/* 주요 소식: 내용 칸 */
+.site .news-ticker {
+  margin-top: 24px; min-height: 52px; padding: 4px 6px 4px 20px; gap: 16px;
+  border: 0; border-radius: 16px; background: var(--b-surface);
+}
+.site .ticker-label { color: var(--muted); font-size: .8125rem; font-weight: 600; }
+.site .ticker-controls button {
+  min-width: 44px; min-height: 44px; padding: 0 12px; border: 0; border-radius: 10px;
+  background: transparent; color: var(--muted); font-size: .8125rem;
+}
+
+/* 제목과 건수 한 줄 */
+.site .updates.section { padding-top: 48px; }
+.site .updates .board-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-bottom: 16px; }
+.site .updates .board-head .sig-title-short { font-size: 1.25rem; font-weight: 700; letter-spacing: -.2px; }
+.site .updates .board-head .result-count { display: block; min-height: 0; margin: 0; font-size: .875rem; color: var(--muted); }
+
+/* 조작부 한 줄 */
+.site .updates .board-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin-bottom: 24px; }
+.site .updates .reading-toolbar { margin: 0; }
+.site .updates .updates-layout { margin-top: 0; }
+
+/* 읽기 탭: 회색 틀 하나 안에서 고른 것만 떠오름. 누름 영역은 44px, 보이는 칸은 테두리 안쪽 */
+.site .updates .reading-tabs { gap: 0; border-radius: 12px; background: var(--b-surface); }
+.site .updates .reading-tabs button {
+  min-height: 44px; padding: 0 16px; border: 3px solid transparent; border-radius: 12px;
+  background: transparent padding-box; box-shadow: none; color: var(--muted);
+}
+.site .updates .reading-tabs button[aria-pressed=true] {
+  background: var(--seg-thumb) padding-box; color: var(--text); box-shadow: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .site .updates .reading-tabs button:not([aria-pressed=true]):hover { background: transparent; color: var(--text); }
+}
+
+/* 기간 · 주제 · 검색 · 초기화 */
+.site .updates .filters { gap: 8px; }
+.site .updates .filters :is(select, input) {
+  min-height: 44px; padding: 0 14px; border: 0; border-radius: 10px;
+  background-color: var(--b-surface); font-size: .875rem;
+}
+.site .updates .reset { min-height: 44px; padding: 0 12px; border-radius: 10px; }
+
+/* 기업 선택 버튼도 같은 모서리 */
+.site .company-tabs button, .site .sig-scopes button { border-radius: 10px; }
+
+@media (min-width: 960px) {
+  /* 넓은 화면: 읽기 탭과 필터를 한 줄에, 업데이트 보기의 기업 버튼은 그 아래 줄 */
+  .site .updates .mobile-filter-panel { display: contents; }
+  .site .updates .filters { flex: 1; justify-content: flex-end; }
+  .site .updates .company-tabs { order: 5; flex-basis: 100%; margin: 0; }
+}
+@media (max-width: 959px) {
+  .site .updates .board-tools { display: block; }
+  /* 필터 열기도 테두리 없는 조작부 모양 */
+  .site .mobile-filter-toggle { border: 0; border-radius: 10px; background: var(--b-surface); }
+  .site .mobile-filter-toggle[aria-expanded=true] { background: var(--tab-pressed); }
+  .site .updates .mobile-filter-panel { margin-top: 12px; }
+  .site .updates .company-tabs { margin-bottom: 8px; }
+}
+@media (max-width: 700px) {
+  .site .updates.section { padding-top: 32px; }
+  .site .news-ticker { margin-top: 16px; padding-left: 16px; }
+  /* 초기화가 없을 때는 검색이 줄 끝까지 */
+  .site .updates .filters > .search:last-child { grid-column: 1 / -1; width: auto; }
+}
+
+/* 상세 시트 뒤: 흐리게 + 옅게 어둡게 */
+.mobile-update-sheet::backdrop {
+  background: rgba(0, 0, 0, .5);
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+}
+@media (prefers-color-scheme: light) {
+  .mobile-update-sheet::backdrop { background: rgba(29, 29, 31, .18); }
+}
+@media (max-width: 700px) {
+  .mobile-update-sheet::backdrop { -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .mobile-update-sheet::backdrop { background: rgba(0, 0, 0, .55); -webkit-backdrop-filter: none; backdrop-filter: none; }
+}

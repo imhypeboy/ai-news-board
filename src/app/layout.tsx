@@ -8,6 +8,7 @@ import '../styles/mvp.css';
 import '../styles/mobile-board.css';
 import '../styles/signal.css';
 import '../styles/polish.css';
+import '../styles/board-top.css';
 import '../styles/theme.css';
 
 export const metadata: Metadata = {
