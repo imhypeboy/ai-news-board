@@ -121,7 +121,7 @@ export default function NewsTicker({items, today, label, onSelect, onOverChange}
     <div className="hero-head">
       <div className="hero-copy">
         <p className="hero-eyebrow"><strong>AI INDEX</strong><span>OFFICIAL AI UPDATES</span></p>
-        <h2 id="hero-title" className="hero-title">AI 회사들은 지금,<br/>무엇을 바꾸고 있습니까?</h2>
+        <h2 id="hero-title" className="hero-title">날마다 바뀌는 AI 소식을<br/>한눈에 보기 쉽게</h2>
         <p className="hero-sub">최근 2주 공식 발표 가운데 먼저 볼 소식을 골랐습니다</p>
       </div>
       {many && <div className="hero-arrows">

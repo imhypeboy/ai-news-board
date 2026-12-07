@@ -3,7 +3,7 @@
 import { Fragment, useEffect, useRef, useState } from 'react';
 import { AVAILABILITY_NAME, changes, productTracks } from '../lib/changes.ts';
 import { collectionAlerts } from '../lib/collection-health.ts';
-import { selectCarouselNews } from '../lib/major-news.ts';
+import { sameAnnouncement, selectCarouselNews } from '../lib/major-news.ts';
 import { headline, searchableText } from '../lib/presentation.ts';
 import { COMPANIES, COMPANY_NAME, KINDS, KIND_NAME, type Company, type Item, type SourceStatus } from '../lib/types.ts';
 import NewsTicker, { type HeroHeader } from './news-ticker';
@@ -87,7 +87,9 @@ export default function Board({items, statuses, sourceNames, today, now, initial
   );
   const isNew = (item: Item) => reading.newIds.has(item.id) && !reading.readIds.has(item.id);
   const newCount = scoped.filter(isNew).length;
-  const filtered = scoped.filter(item => mode === 'new' ? isNew(item) : item.date >= cutoff && (mode === 'all' || !reading.readIds.has(item.id)));
+  const filtered = scoped.filter(item => mode === 'new' ? isNew(item) : item.date >= cutoff && (mode === 'all' || !reading.readIds.has(item.id)))
+    // 업데이트 목록에서는 두 회사가 함께 낸 같은 발표(공동 성명 등)를 한 줄만
+    .filter((item, i, all) => view !== 'updates' || !all.slice(0, i).some(prev => sameAnnouncement(prev, item)));
   const visible = filtered.slice(0, limit);
   const dateCounts: Record<string, number> = {};
   for (const item of filtered) dateCounts[item.date] = (dateCounts[item.date] ?? 0) + 1;
@@ -217,7 +219,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
           </button>)}
         </div>
         <button className="mobile-filter-toggle" aria-expanded={filtersOpen} aria-controls="board-filters"
-          onClick={() => setFiltersOpen(open => !open)}>필터{filtersChanged && <span aria-label="적용 중"> ·</span>}</button>
+          onClick={() => setFiltersOpen(open => !open)}>필터{filtersChanged && <><span className="filter-dot" aria-hidden="true"/><span className="sr-only"> 적용 중</span></>}</button>
       </div>
       <div className="mobile-filter-panel" id="board-filters" data-open={filtersOpen}>
         {view === 'updates' && <div className="company-tabs" role="group" aria-label="기업 필터">

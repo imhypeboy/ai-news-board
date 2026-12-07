@@ -34,3 +34,7 @@ describe('classify', () => {
     expect(classify('Custom moderation controls', 'api')).toBe('feature');
   });
 });
+
+it('공동 성명·암호 발표는 정책', () => {
+  expect(classify('Joint statement from Anthropic and OpenAI on recent advances in cryptography', 'Announcements')).toBe('policy');
+});

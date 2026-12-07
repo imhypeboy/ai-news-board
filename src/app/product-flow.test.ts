@@ -52,7 +52,7 @@ describe('product changes', () => {
 
   it('shows all four official fields, usage and the source link in the detail', () => {
     const html = renderToStaticMarkup(createElement(UpdateDetail, {item: carbon, today: '2026-11-04', panel: true, read: false, ready: true, onRead: () => {}}));
-    for (const label of ['Carbon 제한 공개', '무엇이 달라졌을까?', '달라진 점', '이용 대상', '사용 위치', '이용 조건', '읽음으로 표시', '어제']) {
+    for (const label of ['Carbon 제한 공개', '변경 내용', '달라진 점', '이용 대상', '사용 위치', '이용 조건', '읽음으로 표시', '어제']) {
       expect(html).toContain(label);
     }
     expect(html).toContain('href="' + changes[carbon.id]?.sourceUrl + '"');
