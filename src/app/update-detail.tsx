@@ -25,7 +25,7 @@ export default function UpdateDetail({item, today, sourceName, panel = false, re
     {guide && !detail && <p className="detail-summary">{guide.capability}</p>}
 
     {detail && <>
-      <div className="detail-why"><h4>무엇이 달라졌을까?</h4><span>공식 발표 확인</span></div>
+      <div className="detail-why"><h4>변경 내용</h4><span>공식 발표 확인</span></div>
       <ul className="detail-points change-facts">
         <li><strong>달라진 점</strong>{detail.changed}</li>
         <li><strong>이용 대상</strong>{detail.audience}</li>

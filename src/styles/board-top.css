@@ -25,6 +25,8 @@
   margin: calc(-1 * var(--header-h)) calc(50% - 50vw) 0;
   padding: calc(var(--header-h) + 96px) var(--hero-inset) 208px;
   background:
+    /* 맨 위 헤더 글자 뒤를 살짝 어둡게 (하늘색 위 흰 메뉴 대비 4.5:1 이상) */
+    linear-gradient(180deg, rgba(8, 20, 32, .4), transparent 140px),
     /* 글자 뒤를 조금 더 어둡게 (흰 글자 대비) */
     radial-gradient(60% 34% at 22% 54%, rgba(70, 30, 34, .55), transparent 72%),
     radial-gradient(55% 22% at 74% 27%, rgba(244, 240, 224, .85), transparent 70%),
@@ -276,3 +278,18 @@
 
 /* 히어로 카드 줄이 화면 끝까지 이어져도 페이지가 옆으로 밀리지 않게 (clip은 sticky 헤더를 깨지 않음) */
 body { overflow-x: clip; }
+
+/* 디자인 리뷰 빠른 수정 (2026-12-08, docs/ios-design-review-2026-12-08.md) */
+/* 로고도 터치 영역 44px */
+.site .header .logo { display: inline-flex; align-items: center; min-height: 44px; }
+/* 필터 적용 표시: 글자 점 대신 강조색 점 */
+.site .filter-dot { display: inline-block; width: 6px; height: 6px; margin-left: 6px; border-radius: 50%; background: var(--accent); vertical-align: middle; }
+@media (max-width: 959px) {
+  /* iPhone Safari는 16px 미만 입력 칸에 초점이 가면 화면을 확대함 */
+  .site .updates .filters :is(select, input) { font-size: 1rem; }
+}
+@media (max-width: 700px) {
+  /* 초기화가 44px 칸에서 한 글자씩 줄바꿈되던 문제: 셋째 칸을 내용 폭으로 */
+  .site .updates .filters { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; }
+  .site .updates .reset { white-space: nowrap; }
+}

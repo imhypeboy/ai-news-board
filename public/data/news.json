@@ -25,7 +25,7 @@
   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
   "date": "2026-12-05",
-  "kind": "feature",
+  "kind": "policy",
   "source": "anthropic-news",
   "summary": null
  },
@@ -1777,56 +1777,6 @@
   "date": "2026-10-09",
   "kind": "pricing",
   "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-disrupting-ai-enabled-false-front-operations",
-  "company": "openai",
-  "title": "Disrupting AI-enabled “false front” operations",
-  "url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
-  "date": "2026-10-08",
-  "kind": "policy",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-legalon-halves-codex-costs",
-  "company": "openai",
-  "title": "LegalOn halves Codex costs while maintaining development speed",
-  "url": "https://openai.com/index/legalon-halves-codex-costs",
-  "date": "2026-10-08",
-  "kind": "pricing",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "anthropic-2026-usage-policy-update",
-  "company": "anthropic",
-  "title": "2026 Usage Policy update",
-  "url": "https://www.anthropic.com/news/2026-usage-policy-update",
-  "date": "2026-10-08",
-  "kind": "policy",
-  "source": "anthropic-news",
-  "summary": null
- },
- {
-  "id": "anthropic-genesis-mission-commitment",
-  "company": "anthropic",
-  "title": "Building on our commitment to American scientific discovery",
-  "url": "https://www.anthropic.com/news/genesis-mission-commitment",
-  "date": "2026-10-08",
-  "kind": "research",
-  "source": "anthropic-news",
-  "summary": null
- },
- {
-  "id": "anthropic-anthropic-cyber-mission",
-  "company": "anthropic",
-  "title": "Introducing the Anthropic Cyber Mission",
-  "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
-  "date": "2026-10-08",
-  "kind": "policy",
-  "source": "anthropic-news",
   "summary": null
  }
 ]
