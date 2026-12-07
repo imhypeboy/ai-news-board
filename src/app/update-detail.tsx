@@ -36,7 +36,7 @@ export default function UpdateDetail({item, today, sourceName, panel = false, re
     </>}
     <ul className="detail-chips" aria-label="분류">{chips.map(chip => <li key={chip}>{chip}</li>)}</ul>
 
-    {guide && <div className="usage"><h4>어떻게 쓰나요?</h4><ol>{guide.steps.map(step => <li key={step}>{step}</li>)}</ol><p>{guide.note}</p></div>}
+    {guide && <div className="usage"><h4>사용 방법</h4><ol>{guide.steps.map(step => <li key={step}>{step}</li>)}</ol><p>{guide.note}</p></div>}
     {previous && onPrevious && <button className="previous-change" onClick={() => onPrevious(previous.item)}>이전 변화 · {previous.detail.label}<time>{previous.item.date}</time></button>}
 
     <div className="detail-source">
