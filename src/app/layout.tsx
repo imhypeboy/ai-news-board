@@ -10,6 +10,7 @@ import '../styles/signal.css';
 import '../styles/polish.css';
 import '../styles/board-top.css';
 import '../styles/theme.css';
+import { THEME_SCRIPT } from './theme-script';
 
 export const metadata: Metadata = {
   title: 'AI 소식 한눈에',
@@ -29,9 +30,11 @@ export const viewport: Viewport = {
 export default async function RootLayout({ children }: { children: ReactNode }) {
   // proxy.ts가 요청마다 만든 nonce를 읽어 페이지를 요청마다 그려요.
   // 그래야 Next.js가 자기 스크립트에 nonce를 붙이고, CSP가 그 스크립트만 허용해요.
-  await headers();
+  const nonce = (await headers()).get('x-nonce') ?? undefined;
+  // 화면 모드(data-theme)는 첫 스크립트가 그리기 전에 정함 → 서버 HTML과 달라도 경고하지 않게
   return (
-    <html lang="ko">
+    <html lang="ko" suppressHydrationWarning>
+      <head><script nonce={nonce} dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }}/></head>
       <body>{children}</body>
     </html>
   );

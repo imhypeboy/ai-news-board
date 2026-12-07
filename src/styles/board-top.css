@@ -7,16 +7,18 @@
 .site { --seg-thumb: #2c2e35; }
 
 /* 첫 화면 히어로 (2026-12-08, Apple Design 재질·위계 원칙 적용)
-   - 노을 오로라 무대: 하늘(짙은 청록→하늘색) → 밝은 지평선 → 복숭아·적갈색 → 거의 검정. 헤더 뒤까지 이어지고 화면 끝까지.
-   - 제목은 무대 아래쪽 어두운 곳(흰 글자 대비 4.5:1 이상)에. 두 모드 모두 같은 무대라 제목은 흰색(--hero-ink).
+   - 오로라 무대(2026-12-08 사용자 참고 이미지): 차분한 청회색 하늘 → 오른쪽 위 라일락·먼지 장밋빛 빛무리 → 아래로 짙은 남색.
+     채도를 낮춘 저녁 하늘 톤. 헤더 뒤까지 이어지고 화면 끝까지.
+   - 제목은 무대 아래쪽 짙은 남색 위(흰 글자 대비 4.5:1 이상). 밝은 라일락은 제목이 없는 오른쪽 위에만.
+     두 모드 모두 같은 무대라 제목은 흰색(--hero-ink).
    - 무대는 움직이지 않음 (화면 전체가 움직이는 배경은 어지러움을 줄 수 있음).
    - 카드는 무대 아래 끝에 걸쳐 놓이고, 무대는 카드 사이에서 바탕색으로 부드럽게 사라짐(mask). */
 .site .hero {
   --hero-ink: #ffffff; --hero-ink-2: rgba(255, 255, 255, .82);
   --hero-inset: max(40px, calc((100vw - 1240px) / 2 + 40px));
   --header-h: 80px;
-  --sky-1: #1b4f6e; --sky-2: #4a9cc4; --sky-3: #9fd0da; --horizon: #e6e2cc;
-  --peach: #d39a74; --rust: #9c5233; --maroon: #5a2a2e; --night: #0e080c;
+  --slate-1: #2a4268; --slate-2: #4d6890; --slate-3: #7d8eae;
+  --lilac: #b3a3b8; --rose: #a3899c; --dusk: #4a4a72; --indigo: #222b4c; --night: #0e1222;
   position: relative;
 }
 .site .hero-stage {
@@ -25,16 +27,17 @@
   margin: calc(-1 * var(--header-h)) calc(50% - 50vw) 0;
   padding: calc(var(--header-h) + 96px) var(--hero-inset) 208px;
   background:
-    /* 맨 위 헤더 글자 뒤를 살짝 어둡게 (하늘색 위 흰 메뉴 대비 4.5:1 이상) */
-    linear-gradient(180deg, rgba(8, 20, 32, .4), transparent 140px),
-    /* 글자 뒤를 조금 더 어둡게 (흰 글자 대비) */
-    radial-gradient(60% 34% at 22% 54%, rgba(70, 30, 34, .55), transparent 72%),
-    radial-gradient(55% 22% at 74% 27%, rgba(244, 240, 224, .85), transparent 70%),
-    radial-gradient(60% 40% at 18% 84%, rgba(90, 42, 46, .85), transparent 70%),
-    radial-gradient(45% 30% at 62% 50%, rgba(156, 82, 51, .7), transparent 70%),
+    /* 맨 위 헤더 글자 뒤를 살짝 어둡게 (흰 메뉴 대비 4.5:1 이상) */
+    linear-gradient(180deg, rgba(14, 22, 44, .35), transparent 140px),
+    /* 제목 뒤를 짙은 남색으로 (흰 글자 대비) */
+    radial-gradient(62% 36% at 22% 62%, rgba(26, 32, 62, .6), transparent 72%),
+    /* 오른쪽 위 라일락·장밋빛 빛무리 */
+    radial-gradient(50% 30% at 78% 30%, rgba(196, 178, 196, .75), transparent 70%),
+    radial-gradient(40% 26% at 56% 40%, rgba(163, 137, 156, .55), transparent 70%),
+    radial-gradient(60% 40% at 14% 20%, rgba(42, 66, 104, .7), transparent 70%),
     radial-gradient(55% 45% at 100% 100%, var(--night), transparent 75%),
-    linear-gradient(174deg, var(--sky-1) 0%, var(--sky-2) 11%, var(--sky-3) 21%, var(--horizon) 28%,
-      var(--peach) 34%, var(--rust) 42%, var(--maroon) 54%, var(--night) 76%);
+    linear-gradient(180deg, var(--slate-1) 0%, var(--slate-2) 14%, var(--slate-3) 26%, var(--lilac) 34%,
+      var(--rose) 42%, var(--dusk) 54%, var(--indigo) 68%, var(--night) 88%);
   /* 카드가 걸치는 아래 끝은 바탕색으로 녹아듦 */
   -webkit-mask-image: linear-gradient(180deg, #000 calc(100% - 120px), transparent);
   mask-image: linear-gradient(180deg, #000 calc(100% - 120px), transparent);
@@ -70,6 +73,8 @@
   scrollbar-width: none; overscroll-behavior-x: contain;
 }
 .site .hero-strip::-webkit-scrollbar { display: none; }
+/* 계속 흐르는 동안에는 자석처럼 붙는 스크롤을 끔 (흐름이 카드마다 멈칫하지 않게) */
+.site .hero-strip[data-running] { scroll-snap-type: none; }
 .site .hero-strip > li { flex: 0 0 auto; scroll-snap-align: start; padding-top: 8px; }
 /* 높낮이를 엇갈려 둠 (고정 값, 움직이지 않음) */
 .site .hero-strip > li:nth-child(4n+1) { margin-top: 32px; }
@@ -129,7 +134,7 @@
 }
 .site .header[data-hero=top]::before { opacity: 0; }
 /* 오로라 위로 내용이 지나갈 때: 무대 색이 비치는 어두운 유리 (흰 글자 유지) */
-.site .header[data-hero=glass]::before { background: rgba(14, 8, 12, .32); box-shadow: inset 0 -1px 0 rgba(255, 255, 255, .12); }
+.site .header[data-hero=glass]::before { background: rgba(14, 20, 40, .36); box-shadow: inset 0 -1px 0 rgba(255, 255, 255, .12); }
 .site .header[data-hero] .logo,
 .site .header[data-hero] .logo span,
 .site .header[data-hero] nav a[aria-current=page] { color: var(--hero-ink, #ffffff); }
@@ -266,9 +271,7 @@
   background: rgba(0, 0, 0, .5);
   -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
 }
-@media (prefers-color-scheme: light) {
-  .mobile-update-sheet::backdrop { background: rgba(29, 29, 31, .18); }
-}
+[data-theme=light] .mobile-update-sheet::backdrop { background: rgba(29, 29, 31, .18); }
 @media (max-width: 700px) {
   .mobile-update-sheet::backdrop { -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
 }
@@ -292,4 +295,32 @@ body { overflow-x: clip; }
   /* 초기화가 44px 칸에서 한 글자씩 줄바꿈되던 문제: 셋째 칸을 내용 폭으로 */
   .site .updates .filters { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; }
   .site .updates .reset { white-space: nowrap; }
+}
+
+/* 헤더 정리 (2026-12-08 사용자 요청)
+   - 메뉴를 오른쪽 끝에서 로고 옆으로: 로고와 메뉴를 한 묶음(왼쪽)으로, 오른쪽 끝은 화면 모드 버튼 하나.
+     눈이 왼쪽 위에서 출발해 로고 → 메뉴로 바로 이어지고, 넓은 화면에서도 마우스를 멀리 옮기지 않음.
+   - 화면 모드 버튼: 44×44 아이콘 버튼, 메뉴 글자와 같은 색 체계(평소 --muted, 히어로 위 흰색). */
+.site .header-start { display: flex; align-items: center; gap: 32px; min-width: 0; }
+.site .theme-toggle {
+  display: inline-grid; place-items: center; flex-shrink: 0;
+  width: 44px; height: 44px; margin-right: -10px; border: 0; border-radius: 50%;
+  background: transparent; color: var(--muted); cursor: pointer;
+  transition: color 200ms ease, background-color 200ms ease;
+}
+.site .theme-toggle:active { transform: scale(.94); }
+.site .theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.site .theme-toggle .theme-moon { display: none; }
+[data-theme=light] .site .theme-toggle .theme-sun { display: none; }
+[data-theme=light] .site .theme-toggle .theme-moon { display: block; }
+.site .header[data-hero] .theme-toggle { color: rgba(255, 255, 255, .88); }
+.site .header[data-hero] .theme-toggle:focus-visible { outline-color: #ffffff; }
+@media (hover: hover) {
+  .site .theme-toggle:hover { color: var(--text); background: var(--press, rgba(255, 255, 255, .08)); }
+  .site .header[data-hero] .theme-toggle:hover { color: #ffffff; background: rgba(255, 255, 255, .14); }
+}
+@media (prefers-reduced-motion: reduce) { .site .theme-toggle { transition: none; } }
+@media (max-width: 700px) {
+  .site .header-start { gap: 12px; }
+  .site .header { flex-wrap: nowrap; }
 }

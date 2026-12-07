@@ -6,6 +6,7 @@ import { collectionAlerts } from '../lib/collection-health.ts';
 import { sameAnnouncement, selectCarouselNews } from '../lib/major-news.ts';
 import { headline, searchableText } from '../lib/presentation.ts';
 import { COMPANIES, COMPANY_NAME, KINDS, KIND_NAME, type Company, type Item, type SourceStatus } from '../lib/types.ts';
+import ThemeToggle from './theme-toggle';
 import NewsTicker, { type HeroHeader } from './news-ticker';
 import SignalFlow from './signal-flow';
 import UpdateDetail from './update-detail';
@@ -190,6 +191,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
 
   return <main className="site" id="top">
     <header className="header" data-hero={heroHeader === 'off' ? undefined : heroHeader}>
+      <div className="header-start">
       <a className="logo" href="#top">AI <span>●</span> INDEX</a>
       <nav aria-label="주요 메뉴">{(['flow', 'updates'] as const).map(next =>
         <a key={next} href={next === 'flow' ? './#flow' : '?view=updates#updates'} aria-current={view === next ? 'page' : undefined} onClick={event => {
@@ -199,6 +201,8 @@ export default function Board({items, statuses, sourceNames, today, now, initial
           document.getElementById('updates')?.scrollIntoView();
         }}>{next === 'flow' ? '변화 흐름' : '업데이트'}</a>
       )}</nav>
+      </div>
+      <ThemeToggle/>
     </header>
     <NewsTicker items={heroItems} today={today} label={headline} onSelect={openItem} onOverChange={setHeroHeader}/>
     <section className="updates section" id="updates" data-view={view}>
