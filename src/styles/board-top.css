@@ -83,17 +83,18 @@
 
 /* 카드: 사진 자리는 노을 팔레트에서 뽑은 회사별 색면. 아래는 본문 칸(모드별 바탕) */
 .site .hero-card {
-  --v1: #2a2a30; --v2: #5a5a66; --v3: #b4b4be;
+  --v1: #2a3046; --v2: #5d6684; --v3: #b9bfd2;
   position: relative; display: flex; flex-direction: column; width: 300px; height: 400px; padding: 0; overflow: hidden;
   border: 0; border-radius: 24px; text-align: left; color: var(--text);
   background: var(--b-surface);
   box-shadow: 0 1px 2px rgba(14, 8, 12, .08), 0 16px 40px rgba(14, 8, 12, .22);
   transition: transform 160ms var(--ease-out, ease);
 }
-.site .hero-openai { --v1: #1b4f6e; --v2: #4a9cc4; --v3: #cfe6e4; }
-.site .hero-anthropic { --v1: #5a2a2e; --v2: #c27a52; --v3: #ecd5b8; }
-.site .hero-google { --v1: #23488f; --v2: #6e9fdc; --v3: #dfe8f4; }
-.site .hero-deepseek { --v1: #2b2f7a; --v2: #747cd8; --v3: #d6d8f5; }
+/* 회사별 색면: 오로라와 같은 저녁 하늘 톤(채도 낮음)에서 색상만 달리 — 청록 강철색·먼지 장밋빛·청회색·라일락 남색, 기본(xAI)은 흑연 남색 */
+.site .hero-openai { --v1: #24465e; --v2: #5f8aa6; --v3: #c9d8e2; }
+.site .hero-anthropic { --v1: #4e3448; --v2: #a3899c; --v3: #e6d6de; }
+.site .hero-google { --v1: #2a4268; --v2: #6f88b4; --v3: #d6deec; }
+.site .hero-deepseek { --v1: #34366e; --v2: #8584b8; --v3: #ddd9ec; }
 .site .hero-card:active { transform: scale(.98); }
 .site .hero-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .site .hero-visual {
