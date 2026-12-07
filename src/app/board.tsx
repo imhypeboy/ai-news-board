@@ -3,7 +3,7 @@
 import { Fragment, useEffect, useRef, useState } from 'react';
 import { AVAILABILITY_NAME, changes, productTracks } from '../lib/changes.ts';
 import { collectionAlerts } from '../lib/collection-health.ts';
-import { selectMajorNews } from '../lib/major-news.ts';
+import { selectCarouselNews } from '../lib/major-news.ts';
 import { headline, searchableText } from '../lib/presentation.ts';
 import { COMPANIES, COMPANY_NAME, KINDS, KIND_NAME, type Company, type Item, type SourceStatus } from '../lib/types.ts';
 import NewsTicker from './news-ticker';
@@ -195,7 +195,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
         }}>{next === 'flow' ? '변화 흐름' : '업데이트'}</a>
       )}</nav>
     </header>
-    <NewsTicker items={selectMajorNews(items, today)} label={headline} onSelect={openItem}/>
+    <NewsTicker items={selectCarouselNews(items, today)} today={today} label={headline} onSelect={openItem}/>
     <section className="updates section" id="updates" data-view={view}>
       <span id="flow" className="view-anchor" aria-hidden="true"/>
       {/* 보기 전환은 헤더 메뉴 하나만 써요. 제목은 화면 읽기용으로만 두고 메뉴 이름을 크게 반복하지 않아요. */}

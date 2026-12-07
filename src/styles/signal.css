@@ -233,7 +233,6 @@
 .site .sig-card-cell.has-earlier::before { top: 79px; }
 
 /* 주요 소식·읽기 필터 */
-.site .news-ticker { margin-top: 12px; padding: 0 16px; border: 1px solid var(--b-edge); border-radius: 16px; background: var(--b-surface); min-height: 52px; }
 .site .reading-tabs button[aria-pressed=true] { background: var(--b-surface-2); box-shadow: inset 0 0 0 1px var(--b-edge); }
 
 /* 업데이트: 날짜 묶음 하나를 낮은 대비의 표면으로. 첫 행은 위 모서리, 마지막 행은 아래 모서리 */
