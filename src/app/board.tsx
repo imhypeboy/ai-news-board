@@ -201,7 +201,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
       {/* 보기 전환은 헤더 메뉴 하나만 써요. 제목은 화면 읽기용으로만 두고 메뉴 이름을 크게 반복하지 않아요. */}
       <h1 className="sr-only">{view === 'flow' ? '제품 변화 흐름' : '최신 업데이트'}</h1>
       <div className="board-head">
-        {view === 'flow' && <h2 className="sig-title-short">제품별 변화</h2>}
+        <h2 className="sig-title-short">{view === 'flow' ? '제품별 변화' : '업데이트'}</h2>
         <div className="result-count" aria-live="polite">{mode === 'new' ? '새 소식' : PERIOD_NAME[period] ?? '전체 기간'} · {view === 'flow' ? '변화 ' : ''}{filtered.length}건</div>
       </div>
       <div className="board-tools">
@@ -218,7 +218,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
       </div>
       <div className="mobile-filter-panel" id="board-filters" data-open={filtersOpen}>
         {view === 'updates' && <div className="company-tabs" role="group" aria-label="기업 필터">
-          <button aria-pressed={company === 'all'} onClick={() => {clearSelection(); setCompany('all');}}>전체 기업</button>
+          <button aria-pressed={company === 'all'} onClick={() => {clearSelection(); setCompany('all');}}>전체</button>
           {COMPANIES.map(c => <button key={c} aria-pressed={company === c} onClick={() => {clearSelection(); setCompany(c);}}>{COMPANY_NAME[c]}</button>)}
         </div>}
         <div className="filters">

@@ -36,7 +36,6 @@
 }
 .site .carousel-slide.is-active { opacity: 1; visibility: visible; transition: opacity 300ms ease, visibility 0s; }
 .site .carousel-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; color: var(--muted); font-size: .8125rem; }
-.site .carousel-meta .badge { width: 20px; height: 20px; font-size: .6875rem; }
 .site .carousel-company { color: var(--text); font-weight: 600; }
 .site .carousel-text {
   margin-top: 12px; max-width: 46em; color: var(--text);
@@ -93,14 +92,30 @@
 }
 .site .updates .reset { min-height: 44px; padding: 0 12px; border-radius: 10px; }
 
-/* 기업 선택 버튼도 같은 모서리 */
-.site .company-tabs button, .site .sig-scopes button { border-radius: 10px; }
+/* 기업 선택도 읽기 탭과 같은 모양: 회색 틀 하나 안에서 고른 것만 떠오름 */
+.site .sig-scopes, .site .updates .company-tabs {
+  display: flex; gap: 0; width: fit-content; max-width: 100%; margin: 0 0 8px; padding: 0;
+  border-radius: 12px; background: var(--b-surface); overflow-x: auto; scrollbar-width: none;
+}
+.site .sig-scopes button, .site .updates .company-tabs button {
+  flex-shrink: 0; min-height: 44px; padding: 0 16px; border: 3px solid transparent; border-radius: 12px;
+  background: transparent padding-box; box-shadow: none; color: var(--muted); font-size: .875rem;
+}
+.site .sig-scopes button[aria-pressed=true], .site .updates .company-tabs button[aria-pressed=true] {
+  background: var(--seg-thumb) padding-box; color: var(--text); box-shadow: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .site .sig-scopes button:not([aria-pressed=true]):hover,
+  .site .updates .company-tabs button:not([aria-pressed=true]):hover { background: transparent; color: var(--text); }
+}
 
 @media (min-width: 960px) {
   /* 넓은 화면: 읽기 탭과 필터를 한 줄에, 업데이트 보기의 기업 버튼은 그 아래 줄 */
   .site .updates .mobile-filter-panel { display: contents; }
   .site .updates .filters { flex: 1; justify-content: flex-end; }
-  .site .updates .company-tabs { order: 5; flex-basis: 100%; margin: 0; }
+  /* 기업 틀은 내용 폭만큼, 줄은 그 위에서 끊음 */
+  .site .updates .board-tools::after { content: ''; order: 4; flex-basis: 100%; height: 0; }
+  .site .updates .company-tabs { order: 5; margin: -12px 0 0; }
 }
 @media (max-width: 959px) {
   .site .updates .board-tools { display: block; }
@@ -119,6 +134,34 @@
   .site .carousel-actions { padding-top: 16px; }
   /* 초기화가 없을 때는 검색이 줄 끝까지 */
   .site .updates .filters > .search:last-child { grid-column: 1 / -1; width: auto; }
+}
+
+/* 통일성 정리 (2026-12-07)
+   모서리: 내용 칸 16 · 조작부와 행 10 · 탭 틀 12(안쪽 3px 띄움) · 칩 6
+   회사 배지: 작은 것 24px 원형, 큰 것 36px 모서리 10
+   글자: 12 · 13 · 14 · 15 · 17 · 20 · 30px, 굵기 400 · 600 (배지와 로고만 700)
+   작은 회색 제목(주요 소식 · 열 이름 · 업데이트 상세 · 이전 발표 같은 묶음 이름): 13px 600 회색 */
+.site .header nav a { font-weight: 400; }
+.site .updates .reading-tabs button { font-weight: 400; }
+.site .sig-scopes button, .site .updates .company-tabs button { font-weight: 400; }
+
+.site .sig-chips li, .site .detail-chips li { border-radius: 6px; }
+.site .sig-related li > button, .site .sig-related .sig-more { border-radius: 10px; }
+.site .detail .detail-source a { border-radius: 10px; }
+.site .update-preview { border: 0; border-radius: 16px; }
+
+.site .badge-xs, .site .carousel-meta .badge { width: 24px; height: 24px; border-radius: 50%; font-size: .75rem; }
+.site .badge-sm, .site .sig-card .badge, .site .detail-source .badge { width: 36px; height: 36px; border-radius: 10px; font-size: .875rem; }
+
+.site .sig-name { font-size: 1.0625rem; }
+.site .sig-line { font-size: .9375rem; }
+.site .sig-product { font-weight: 400; }
+.site .sig-meta .sig-status { font-weight: 400; }
+.site .sig-related strong { font-weight: 600; }
+.site footer, .site footer small { font-size: .75rem; }
+
+.site .carousel-label, .site .sig-col-label, .site .preview-label, .site .sig-relation {
+  color: var(--muted); font-size: .8125rem; font-weight: 600; letter-spacing: 0;
 }
 
 /* 상세 시트 뒤: 흐리게 + 옅게 어둡게 */
