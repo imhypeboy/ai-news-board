@@ -144,7 +144,7 @@ button,select,input{min-height:44px}
 
 
 /* Emil review: feedback stays local; reading surfaces do not move. */
-:root{--ease-out:cubic-bezier(.23,1,.32,1);--press:rgba(197,184,250,.1);--glass-edge:rgba(255,255,255,.14)}
+:root{--ease-out:cubic-bezier(.23,1,.32,1);--press:rgba(197,184,250,.1);--glass-edge:rgba(255,255,255,.14);--tab-pressed:#1c2530;--tab-pressed-edge:#3a4656;--nav-current:#a6cfff}
 
 body{line-height:1.5;font-optical-sizing:auto}
 
@@ -289,5 +289,5 @@ html{scroll-behavior:auto}
 /* 주요 내비게이션: 헤더 한 곳. 현재 화면은 밑줄과 aria-current로 표시 */
 .header nav{gap:4px}
 .header nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;font-size:.9375rem;font-weight:500;color:var(--muted);border-bottom:2px solid transparent}
-.header nav a[aria-current=page]{color:var(--text);border-bottom-color:#a6cfff}
+.header nav a[aria-current=page]{color:var(--text);border-bottom-color:var(--nav-current)}
 @media(max-width:700px){.header nav a{font-size:.875rem;padding:0 8px}}

@@ -41,7 +41,7 @@ html:has(.mobile-update-sheet[open]) { overflow: hidden; }
     display: block; min-height: 44px; margin-left: auto; padding: 0 14px; border: 1px solid var(--line);
     border-radius: 10px; color: var(--text); font-size: .875rem; font-weight: 500;
   }
-  .mobile-filter-toggle[aria-expanded=true] { background: #1c2530; border-color: #3a4656; }
+  .mobile-filter-toggle[aria-expanded=true] { background: var(--tab-pressed); border-color: var(--tab-pressed-edge); }
   .mobile-filter-panel[data-open=false] { display: none; }
   /* 업데이트는 1열 정보 목록: 카드 외곽선 대신 행 구분선, 회사·분류는 보조 행 */
   .site .index-list { display: block; border-top: 0; }
@@ -58,7 +58,7 @@ html:has(.mobile-update-sheet[open]) { overflow: hidden; }
   }
   .site .index-list .row-kind, .site .index-list .row-toggle { display: none; }
   .site .index-list .row-meta-kind { display: inline; }
-  .mobile-availability { display: inline-block; color: #f0c879; font-size: .8125rem; }
+  .mobile-availability { display: inline-block; color: var(--sig-amber); font-size: .8125rem; }
 }
 @media (max-width: 700px) {
   .site .ticker-controls { flex-direction: row; }

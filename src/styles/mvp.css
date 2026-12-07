@@ -4,7 +4,7 @@
   min-height: 44px; padding: 0 12px; border: 0;
   border-radius: 10px; color: var(--muted); font-size: .875rem; font-weight: 500;
 }
-.reading-tabs button[aria-pressed=true] { color: var(--text); background: #1c2530; }
+.reading-tabs button[aria-pressed=true] { color: var(--text); background: var(--tab-pressed); }
 .reading-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 10px; margin: 8px 0 12px; }
 .reading-toolbar .result-count { margin: 0; flex-basis: 100%; min-height: 0; font-size: .8125rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 .reading-tabs button span { margin-inline-start: 6px; color: var(--accent); }
