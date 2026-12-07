@@ -6,58 +6,104 @@
 
 .site { --seg-thumb: #2c2e35; }
 
-/* 주요 소식 캐러셀: 내용 칸. 조작부(재생·이전·위치·다음)는 오른쪽 위, 소식은 아래 */
-.site .news-carousel {
-  margin-top: 24px; padding: 12px 16px 24px 24px;
-  border-radius: 16px; background: var(--b-surface);
+/* 첫 화면 히어로 (2026-12-08)
+   큰 두 줄 제목(그라데이션은 둘째 줄만) · 설명 · 오른쪽 원형 이전·다음 → 엇갈린 세로 카드 줄.
+   제목 40px(좁은 화면 30px)은 히어로 전용 크기. 간격: 제목↔설명 16, 머리↔카드 40, 카드 사이 24.
+   카드 모서리 24, 안쪽 여백 24 → 안쪽 칩 모서리 6(작은 칩 공통값). 회사 색은 --badge-* 를 섞어 씀. */
+.site .hero { padding-top: 48px; }
+.site .hero-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
+.site .hero-title {
+  color: var(--text); font-size: 2.5rem; font-weight: 700; line-height: 1.3; letter-spacing: -.8px; text-wrap: balance;
 }
-.site .carousel-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; }
-.site .carousel-label { color: var(--muted); font-size: .8125rem; font-weight: 600; letter-spacing: 0; line-height: 1.4; white-space: nowrap; }
-.site .carousel-controls { display: flex; align-items: center; }
-.site .carousel-controls button {
-  display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; padding: 0;
-  border: 0; border-radius: 10px; background: transparent; color: var(--muted);
-  transition: background-color 120ms ease, color 120ms ease;
+/* 글자색 → 강조색 → 호박색. 세 색 모두 바탕 대비 4.5:1 이상 (라이트·다크) */
+.site .hero-title-accent {
+  background: linear-gradient(90deg, var(--text) 0%, var(--accent) 55%, var(--tone-10) 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
 }
-.site .carousel-dots { display: flex; }
-/* 좁은 화면에서는 위치 점 대신 '1 / 5' (조작부가 한 줄에 들어가도록) */
-.site .carousel-count { display: none; min-width: 44px; color: var(--muted); font-size: .8125rem; text-align: center; font-variant-numeric: tabular-nums; }
-.site .carousel-dots button span { width: 6px; height: 6px; border-radius: 3px; background: var(--muted); opacity: .45; }
-.site .carousel-dots button[aria-current=true] span { width: 18px; background: var(--text); opacity: 1; }
-@media (hover: hover) and (pointer: fine) {
-  .site .carousel-controls button:hover { background: var(--b-chip); color: var(--text); }
+.site .hero-sub { margin-top: 16px; color: var(--muted); font-size: 1.0625rem; line-height: 1.5; }
+.site .hero-arrows { display: flex; flex-shrink: 0; gap: 12px; }
+.site .hero-arrows button {
+  display: inline-grid; place-items: center; width: 56px; height: 56px; padding: 0;
+  border: 1px solid var(--line); border-radius: 50%; background: var(--bg); color: var(--text);
+  transition: background-color 120ms ease, border-color 120ms ease, transform 120ms ease;
+}
+.site .hero-arrows button:active:not(:disabled) { transform: scale(.96); }
+.site .hero-arrows button:disabled { color: var(--muted); opacity: .45; cursor: default; }
+
+/* 카드 줄: 화면 끝까지 이어지고, 첫 카드는 본문 왼쪽 선에 맞춤 */
+.site .hero-strip {
+  --hero-inset: max(40px, calc((100vw - 1240px) / 2 + 40px));
+  display: flex; align-items: flex-start; gap: 24px;
+  margin: 40px calc(50% - 50vw) 0; padding: 0 var(--hero-inset) 24px;
+  list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--hero-inset);
+  scrollbar-width: none; overscroll-behavior-x: contain;
+}
+.site .hero-strip::-webkit-scrollbar { display: none; }
+.site .hero-strip > li { flex: 0 0 auto; scroll-snap-align: start; }
+/* 높낮이를 엇갈려 둠 (고정 값, 움직이지 않음) */
+.site .hero-strip > li:nth-child(4n+1) { margin-top: 32px; }
+.site .hero-strip > li:nth-child(4n+3) { margin-top: 48px; }
+.site .hero-strip > li:nth-child(4n) { margin-top: 16px; }
+
+.site .hero-card {
+  --tint: var(--badge-xai);
+  position: relative; display: flex; flex-direction: column; width: 300px; height: 400px; padding: 0; overflow: hidden;
+  border: 0; border-radius: 24px; text-align: left; color: var(--text);
+  background: var(--b-surface);
+  transition: transform 160ms var(--ease-out, ease);
+}
+.site .hero-openai { --tint: var(--badge-openai); }
+.site .hero-anthropic { --tint: var(--badge-anthropic); }
+.site .hero-google { --tint: var(--badge-google); }
+.site .hero-deepseek { --tint: var(--badge-deepseek); }
+.site .hero-card:active { transform: scale(.98); }
+.site .hero-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+/* 위: 회사 색 그라데이션 + 큰 첫 글자 (사진 자리) */
+.site .hero-visual {
+  position: relative; flex: 1; min-height: 0; overflow: hidden;
+  background:
+    radial-gradient(120% 90% at 20% 10%, color-mix(in srgb, var(--tint) 42%, transparent), transparent 70%),
+    linear-gradient(180deg, color-mix(in srgb, var(--tint) 18%, var(--b-surface)), var(--b-surface));
+}
+.site .hero-visual span {
+  position: absolute; right: -8px; bottom: -48px;
+  color: color-mix(in srgb, var(--tint) 30%, transparent);
+  font-size: 12rem; font-weight: 700; line-height: 1; letter-spacing: -4px;
+  transition: transform 240ms var(--ease-out, ease);
 }
 
-/* 슬라이드: 한 칸에 겹쳐 두고 투명도만 바꿈 (가장 긴 소식 높이로 고정) */
-.site .carousel-slides { display: grid; margin-top: 4px; padding-right: 8px; touch-action: pan-y; }
-.site .carousel-slide {
-  grid-area: 1 / 1; display: flex; flex-direction: column; min-width: 0;
-  opacity: 0; visibility: hidden; transition: opacity 300ms ease, visibility 0s linear 300ms;
+/* 아래: 칩 · 제목 · 날짜 (본문 칸 바탕 위라 대비는 본문과 같음) */
+.site .hero-body { display: flex; flex-direction: column; gap: 12px; padding: 0 24px 24px; }
+.site .hero-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.site .hero-chips span {
+  padding: 2px 8px; border-radius: 6px; background: var(--b-chip, var(--sig-chip)); color: var(--muted);
+  font-size: .75rem; line-height: 1.5;
 }
-.site .carousel-slide.is-active { opacity: 1; visibility: visible; transition: opacity 300ms ease, visibility 0s; }
-.site .carousel-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; color: var(--muted); font-size: .8125rem; }
-.site .carousel-company { color: var(--text); font-weight: 600; }
-.site .carousel-text {
-  margin-top: 12px; max-width: 46em; color: var(--text);
-  font-size: 1.25rem; font-weight: 600; line-height: 1.45; letter-spacing: -.2px;
-  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
+.site .hero-chips span:first-child { color: var(--text); font-weight: 600; }
+.site .hero-text {
+  font-size: 1.0625rem; font-weight: 600; line-height: 1.45; letter-spacing: -.2px;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden;
+  min-height: calc(1.0625rem * 1.45 * 3);
 }
-.site .carousel-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: auto; padding-top: 20px; }
-.site .carousel-primary {
-  min-height: 44px; padding: 0 18px; border: 0; border-radius: 10px;
-  background: var(--accent); color: var(--action-ink); font-size: .875rem; font-weight: 600;
-  transition: background-color 120ms ease;
-}
-.site .carousel-source {
-  display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); font-size: .875rem;
-  text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--line);
-}
+.site .hero-date { align-self: flex-end; color: var(--muted); font-size: .75rem; }
+
 @media (hover: hover) and (pointer: fine) {
-  .site .carousel-primary:hover { background: var(--action-hover); }
-  .site .carousel-source:hover { color: var(--text); }
+  .site .hero-arrows button:hover:not(:disabled) { background: var(--b-surface); border-color: var(--b-surface); }
+  .site .hero-card:hover .hero-visual span { transform: translateY(-8px); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .site .carousel-slide, .site .carousel-slide.is-active, .site .carousel-controls button { transition: none; }
+  .site .hero-card, .site .hero-visual span, .site .hero-arrows button { transition: none; }
+}
+@media (max-width: 700px) {
+  .site .hero { padding-top: 32px; }
+  .site .hero-title { font-size: 1.875rem; letter-spacing: -.5px; }
+  .site .hero-sub { margin-top: 8px; font-size: .9375rem; }
+  /* 좁은 화면은 밀어서 넘김. 화살표는 숨김 (카드는 Tab으로도 차례로 보임) */
+  .site .hero-arrows { display: none; }
+  .site .hero-strip { --hero-inset: 20px; gap: 16px; margin-top: 24px; }
+  .site .hero-card { width: min(76vw, 280px); height: 360px; }
+  .site .hero-visual span { font-size: 10rem; }
 }
 
 /* 제목과 건수 한 줄 */
@@ -127,11 +173,6 @@
 }
 @media (max-width: 700px) {
   .site .updates.section { padding-top: 32px; }
-  .site .news-carousel { margin-top: 16px; padding: 8px 8px 20px 16px; }
-  .site .carousel-text { font-size: 1.0625rem; -webkit-line-clamp: 3; line-clamp: 3; }
-  .site .carousel-dots { display: none; }
-  .site .carousel-count { display: block; }
-  .site .carousel-actions { padding-top: 16px; }
   /* 초기화가 없을 때는 검색이 줄 끝까지 */
   .site .updates .filters > .search:last-child { grid-column: 1 / -1; width: auto; }
 }
@@ -150,7 +191,7 @@
 .site .detail .detail-source a { border-radius: 10px; }
 .site .update-preview { border: 0; border-radius: 16px; }
 
-.site .badge-xs, .site .carousel-meta .badge { width: 24px; height: 24px; border-radius: 50%; font-size: .75rem; }
+.site .badge-xs { width: 24px; height: 24px; border-radius: 50%; font-size: .75rem; }
 .site .badge-sm, .site .sig-card .badge, .site .detail-source .badge { width: 36px; height: 36px; border-radius: 10px; font-size: .875rem; }
 
 .site .sig-name { font-size: 1.0625rem; }
@@ -160,7 +201,7 @@
 .site .sig-related strong { font-weight: 600; }
 .site footer, .site footer small { font-size: .75rem; }
 
-.site .carousel-label, .site .sig-col-label, .site .preview-label, .site .sig-relation {
+.site .sig-col-label, .site .preview-label, .site .sig-relation {
   color: var(--muted); font-size: .8125rem; font-weight: 600; letter-spacing: 0;
 }
 
@@ -178,3 +219,6 @@
 @media (prefers-reduced-transparency: reduce) {
   .mobile-update-sheet::backdrop { background: rgba(0, 0, 0, .55); -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
+
+/* 히어로 카드 줄이 화면 끝까지 이어져도 페이지가 옆으로 밀리지 않게 (clip은 sticky 헤더를 깨지 않음) */
+body { overflow-x: clip; }
