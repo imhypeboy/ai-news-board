@@ -181,6 +181,8 @@ export default function Board({items, statuses, sourceNames, today, now, initial
     return wide && active?.id === item.id && <a className="detail-jump" href="#update-preview">상세로 이동</a>;
   }
 
+  const filtersChanged = Boolean(company !== 'all' || kind !== 'all' || period !== defaultPeriod(view) || query.trim());
+
   return <main className="site" id="top">
     <header className="header">
       <a className="logo" href="#top">AI <span>●</span> INDEX</a>
@@ -198,8 +200,12 @@ export default function Board({items, statuses, sourceNames, today, now, initial
       <span id="flow" className="view-anchor" aria-hidden="true"/>
       {/* 보기 전환은 헤더 메뉴 하나만 써요. 제목은 화면 읽기용으로만 두고 메뉴 이름을 크게 반복하지 않아요. */}
       <h1 className="sr-only">{view === 'flow' ? '제품 변화 흐름' : '최신 업데이트'}</h1>
-      <div className="reading-toolbar">
+      <div className="board-head">
+        {view === 'flow' && <h2 className="sig-title-short">제품별 변화</h2>}
         <div className="result-count" aria-live="polite">{mode === 'new' ? '새 소식' : PERIOD_NAME[period] ?? '전체 기간'} · {view === 'flow' ? '변화 ' : ''}{filtered.length}건</div>
+      </div>
+      <div className="board-tools">
+      <div className="reading-toolbar">
         <div className="reading-tabs" role="group" aria-label="읽기 필터">
           {(['all', 'new', 'unread'] as const).map(next => <button key={next} id={'reading-' + next} disabled={next !== 'all' && !reading.ready}
             aria-pressed={mode === next} onClick={() => {clearSelection(); setMode(next);}}>
@@ -208,7 +214,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
           </button>)}
         </div>
         <button className="mobile-filter-toggle" aria-expanded={filtersOpen} aria-controls="board-filters"
-          onClick={() => setFiltersOpen(open => !open)}>필터{(company !== 'all' || kind !== 'all' || period !== defaultPeriod(view) || query.trim()) && <span aria-label="적용 중"> ·</span>}</button>
+          onClick={() => setFiltersOpen(open => !open)}>필터{filtersChanged && <span aria-label="적용 중"> ·</span>}</button>
       </div>
       <div className="mobile-filter-panel" id="board-filters" data-open={filtersOpen}>
         {view === 'updates' && <div className="company-tabs" role="group" aria-label="기업 필터">
@@ -223,8 +229,9 @@ export default function Board({items, statuses, sourceNames, today, now, initial
             <option value="all">모든 주제</option>{KINDS.map(k => <option key={k} value={k}>{KIND_NAME[k]}</option>)}
           </select></label>
           <label className="search"><span className="sr-only">업데이트 검색</span><input type="search" value={query} onChange={e => {clearSelection(); setQuery(e.target.value);}} placeholder={view === 'updates' ? '검색' : '업데이트 검색'}/></label>
-          <button className="reset" onClick={() => reset()}>초기화</button>
+          {filtersChanged && <button className="reset" onClick={() => reset()}>초기화</button>}
         </div>
+      </div>
       </div>
       {reading.ready && !reading.persistent && <p className="reading-notice" role="status">읽음 상태를 이 기기에 저장할 수 없습니다.</p>}
       <div className="updates-layout">

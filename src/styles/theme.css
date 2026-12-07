@@ -66,6 +66,7 @@
     --badge-google: #2456b8;
     --badge-xai: #3a3a3c;
     --badge-deepseek: #4646b8;
+    --seg-thumb: #ffffff;
   }
   /* 칸 안에서 고른 행은 한 단계 진한 칸으로 */
   .site .update-wrap.is-selected,

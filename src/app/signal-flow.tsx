@@ -125,9 +125,6 @@ export default function SignalFlow({tracks, today, company, companies, onCompany
   }, []);
 
   return <div className="signal-flow">
-    <div className="sig-head">
-      <h2 className="sig-title-short">제품별 변화</h2>
-    </div>
     <div className="sig-scopes" role="group" aria-label="기업 선택">
       <button aria-pressed={company === 'all'} onClick={() => onCompany('all')}>전체</button>
       {companies.map(c => <button key={c} aria-pressed={company === c} onClick={() => onCompany(c)}>{COMPANY_NAME[c]}</button>)}
