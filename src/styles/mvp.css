@@ -43,11 +43,6 @@
   .flow-event:hover, .reading-tabs button:hover, .read-action:hover, .event-relation:hover, .previous-change:hover { background: var(--selected-surface); border-radius: 12px; }
 }
 
-.ticker-current { flex: 1; min-width: 0; }
-.ticker-current button {
-  display: block; max-width: 100%; min-height: 44px; padding: 4px 0;
-  text-align: left; white-space: nowrap; text-overflow: ellipsis; overflow: hidden;
-}
 .product-disclosure .product-track-head {
   display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center;
   min-height: 44px; row-gap: 6px; margin: 0; list-style: none;

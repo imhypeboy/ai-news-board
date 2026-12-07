@@ -6,15 +6,59 @@
 
 .site { --seg-thumb: #2c2e35; }
 
-/* 주요 소식: 내용 칸 */
-.site .news-ticker {
-  margin-top: 24px; min-height: 52px; padding: 4px 6px 4px 20px; gap: 16px;
-  border: 0; border-radius: 16px; background: var(--b-surface);
+/* 주요 소식 캐러셀: 내용 칸. 조작부(재생·이전·위치·다음)는 오른쪽 위, 소식은 아래 */
+.site .news-carousel {
+  margin-top: 24px; padding: 12px 16px 24px 24px;
+  border-radius: 16px; background: var(--b-surface);
 }
-.site .ticker-label { color: var(--muted); font-size: .8125rem; font-weight: 600; }
-.site .ticker-controls button {
-  min-width: 44px; min-height: 44px; padding: 0 12px; border: 0; border-radius: 10px;
-  background: transparent; color: var(--muted); font-size: .8125rem;
+.site .carousel-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; }
+.site .carousel-label { color: var(--muted); font-size: .8125rem; font-weight: 600; letter-spacing: 0; line-height: 1.4; white-space: nowrap; }
+.site .carousel-controls { display: flex; align-items: center; }
+.site .carousel-controls button {
+  display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; padding: 0;
+  border: 0; border-radius: 10px; background: transparent; color: var(--muted);
+  transition: background-color 120ms ease, color 120ms ease;
+}
+.site .carousel-dots { display: flex; }
+/* 좁은 화면에서는 위치 점 대신 '1 / 5' (조작부가 한 줄에 들어가도록) */
+.site .carousel-count { display: none; min-width: 44px; color: var(--muted); font-size: .8125rem; text-align: center; font-variant-numeric: tabular-nums; }
+.site .carousel-dots button span { width: 6px; height: 6px; border-radius: 3px; background: var(--muted); opacity: .45; }
+.site .carousel-dots button[aria-current=true] span { width: 18px; background: var(--text); opacity: 1; }
+@media (hover: hover) and (pointer: fine) {
+  .site .carousel-controls button:hover { background: var(--b-chip); color: var(--text); }
+}
+
+/* 슬라이드: 한 칸에 겹쳐 두고 투명도만 바꿈 (가장 긴 소식 높이로 고정) */
+.site .carousel-slides { display: grid; margin-top: 4px; padding-right: 8px; touch-action: pan-y; }
+.site .carousel-slide {
+  grid-area: 1 / 1; display: flex; flex-direction: column; min-width: 0;
+  opacity: 0; visibility: hidden; transition: opacity 300ms ease, visibility 0s linear 300ms;
+}
+.site .carousel-slide.is-active { opacity: 1; visibility: visible; transition: opacity 300ms ease, visibility 0s; }
+.site .carousel-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; color: var(--muted); font-size: .8125rem; }
+.site .carousel-meta .badge { width: 20px; height: 20px; font-size: .6875rem; }
+.site .carousel-company { color: var(--text); font-weight: 600; }
+.site .carousel-text {
+  margin-top: 12px; max-width: 46em; color: var(--text);
+  font-size: 1.25rem; font-weight: 600; line-height: 1.45; letter-spacing: -.2px;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
+}
+.site .carousel-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: auto; padding-top: 20px; }
+.site .carousel-primary {
+  min-height: 44px; padding: 0 18px; border: 0; border-radius: 10px;
+  background: var(--accent); color: var(--action-ink); font-size: .875rem; font-weight: 600;
+  transition: background-color 120ms ease;
+}
+.site .carousel-source {
+  display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); font-size: .875rem;
+  text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--line);
+}
+@media (hover: hover) and (pointer: fine) {
+  .site .carousel-primary:hover { background: var(--action-hover); }
+  .site .carousel-source:hover { color: var(--text); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site .carousel-slide, .site .carousel-slide.is-active, .site .carousel-controls button { transition: none; }
 }
 
 /* 제목과 건수 한 줄 */
@@ -68,7 +112,11 @@
 }
 @media (max-width: 700px) {
   .site .updates.section { padding-top: 32px; }
-  .site .news-ticker { margin-top: 16px; padding-left: 16px; }
+  .site .news-carousel { margin-top: 16px; padding: 8px 8px 20px 16px; }
+  .site .carousel-text { font-size: 1.0625rem; -webkit-line-clamp: 3; line-clamp: 3; }
+  .site .carousel-dots { display: none; }
+  .site .carousel-count { display: block; }
+  .site .carousel-actions { padding-top: 16px; }
   /* 초기화가 없을 때는 검색이 줄 끝까지 */
   .site .updates .filters > .search:last-child { grid-column: 1 / -1; width: auto; }
 }

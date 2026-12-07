@@ -60,9 +60,6 @@ html:has(.mobile-update-sheet[open]) { overflow: hidden; }
   .site .index-list .row-meta-kind { display: inline; }
   .mobile-availability { display: inline-block; color: var(--sig-amber); font-size: .8125rem; }
 }
-@media (max-width: 700px) {
-  .site .ticker-controls { flex-direction: row; }
-}
 
 /* 업데이트·변화 흐름이 같은 조작부 규칙(검색 폭 15rem 상한 등)을 써요. */
 .site .updates .reading-toolbar { margin: 0 0 10px; }
