@@ -1,15 +1,22 @@
-# AI 소식 한눈에 (가칭)
+# AI INDEX
 
-OpenAI · Anthropic · Google · xAI · DeepSeek의 **공식 발표**를 매일 아침(06:37 예약)에 모아, "오늘 무슨 일이 있었고 이번 주 누가 무엇을 냈는지"를 화면 하나로 보여 주는 서비스예요.
+OpenAI · Anthropic · Google · xAI · DeepSeek의 **공식 발표만** 매일 모아, 최근 누가 무엇을 냈는지 한 화면에서 보여 주는 서비스입니다.
 
-> 지금은 1단계(수집기)예요. 회사별 레인 타임라인 화면은 2단계에서 만들어요.
+**[서비스 보기](https://ai-news-board-azure.vercel.app/)** · [개발 사례](https://developer-portfolio-seven-blue.vercel.app/#project-ainews)
+
+## 화면
+
+- **첫 화면**: 최근 2주 공식 발표 가운데 모델 출시·가격·서비스 종료를 먼저 고른 주요 소식 카드(최대 5건). 회사마다 한 건씩 먼저 고르고, 두 회사의 공동 발표는 한 장으로 묶습니다. 카드는 계속 흐르지만 마우스·키보드 초점·터치에서 멈추고, 멈춤 버튼과 움직임 줄이기 설정을 따릅니다.
+- **제품별 변화**: 최근 30일 변화를 변화 주제 → 핵심 변화 → 연관 변화 순으로 묶어 보여 줍니다.
+- **업데이트**: 최근 7일 목록. 960px 이상은 오른쪽 상세 패널, 좁은 화면은 하단 상세 시트.
+- **화면 모드**: 기기 설정을 따르고, 헤더 버튼으로 고른 라이트·다크는 기기에 저장합니다.
 
 ## 원칙
 
-- **공식 출처만** 써요. 기사·커뮤니티 소문·SNS(Threads 등)는 넣지 않아요.
-- **원문을 옮기지 않아요.** 제목·날짜·링크만 저장하고, 요약은 직접 만든 한국어 한 줄로 따로 둬요.
-- **막아 둔 곳은 우회하지 않아요.** x.ai/news는 봇을 막아서 개발 문서 릴리스 노트만 써요. 모든 출처는 robots.txt가 허용하는 경로예요.
-- **수집은 코드로** 해요. 출처마다 하루 한 번 요청하고, 한 출처가 실패해도 나머지는 그대로 보여 줘요.
+- **공식 출처만** 씁니다. 기사·커뮤니티 추측·SNS는 넣지 않습니다.
+- **원문을 저장하지 않습니다.** 제목·날짜·링크·분류와 직접 쓴 한국어 한 줄 설명만 둡니다.
+- **막아 둔 곳은 우회하지 않습니다.** 모든 출처는 robots.txt가 허용하는 경로이고, 봇을 막은 x.ai/news 대신 개발 문서 릴리스 노트를 씁니다.
+- **한 출처가 실패해도 나머지는 그대로** 보여 줍니다. 응답은 왔는데 0건이면 페이지 구조가 바뀐 것으로 보고 실패로 처리합니다.
 
 ## 출처
 
@@ -18,31 +25,35 @@ OpenAI · Anthropic · Google · xAI · DeepSeek의 **공식 발표**를 매일 
 | OpenAI | openai.com/news/rss.xml | RSS (고객 사례 제외) |
 | Anthropic | anthropic.com/news | 페이지 카드 (RSS 없음) |
 | Google | Gemini · DeepMind 블로그 | RSS (월간 정리 글 제외) |
-| xAI | docs.x.ai/docs/release-notes | 페이지 (연도는 수집 시각 기준) |
+| xAI | docs.x.ai/docs/release-notes | 페이지 |
 | DeepSeek | api-docs.deepseek.com/updates | 페이지 |
 
 ## 구조
 
 ```
-scripts/collect.ts          출처 6곳을 읽어 public/data/*.json 갱신
-src/lib/sources/*.ts        출처별 파서 (순수 함수, 예시 마크업으로 테스트)
-src/lib/kind.ts             발표 종류 분류 (모델 출시 · 기능·API · 가격 · 정책·안전 · 연구 · 회사 소식)
-src/lib/merge.ts            기존 목록과 합치기, 60일·400건 보관, 출처별 상태
-src/lib/data.test.ts        저장된 데이터 파일 자체를 매번 검사
-.github/workflows/collect.yml  매일 06:37 KST 수집 → 검사 → 데이터만 커밋
+scripts/collect.ts             출처 6곳을 읽어 public/data/*.json 갱신
+src/lib/sources/*.ts           출처별 파서 (순수 함수, 예시 마크업으로 테스트)
+src/lib/kind.ts                발표 종류 분류 (모델 출시 · 기능·API · 가격 · 정책·안전 · 연구 · 회사 소식)
+src/lib/merge.ts               기존 목록과 합치기, 60일·400건 보관, 출처별 상태
+src/lib/major-news.ts          첫 화면 주요 소식 선정, 공동 발표 묶기
+src/lib/data.test.ts           저장된 데이터 파일 자체를 매번 검사
+src/app/                       화면 (Next.js App Router)
+.github/workflows/collect.yml  매일 아침 수집 → 검사 → 데이터만 커밋
 ```
+
+## 보안
+
+- 요청마다 CSP nonce를 발급합니다 (`src/proxy.ts`).
+- 2026년 10월 Next.js 취약점과 관련된 이미지 최적화·`use cache`·Server Actions는 쓰지 않습니다.
+- 의존성은 정확한 버전으로 고정하고, 배포 7일이 지난 버전만 CI에서 허용합니다.
 
 ## 실행
 
 ```bash
 npm ci
 npm run collect    # 출처를 읽어 데이터 갱신
-npm test           # 파서·분류·합치기·데이터 검사
+npm test           # 파서·분류·합치기·화면 규칙·데이터 검사
 npm run dev        # http://localhost:3000
 ```
 
-## 단계
-
-1. **수집기** (지금): 공식 출처 6곳, 종류 분류, 데이터 검사, 매일 자동 반영
-2. **화면**: 한 문장 요약 + 회사별 레인 타임라인(최근 14일) + 카드 목록
-3. **3D 주간 리캡** (조건부): 중급 휴대폰에서 초당 50프레임을 못 넘으면 하지 않아요
+Next.js 16 · React 19 · TypeScript · Vitest · GitHub Actions · Vercel
