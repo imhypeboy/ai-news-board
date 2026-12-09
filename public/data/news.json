@@ -1,5 +1,55 @@
 [
  {
+  "id": "openai-vulnerability-response-with-ai",
+  "company": "openai",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "date": "2026-12-09",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-google-flow-nano-banana-3",
+  "company": "google",
+  "title": "Bringing Nano Banana 3 to Google Flow",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+  "date": "2026-12-09",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-nano-banana-3-gemini-app",
+  "company": "google",
+  "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+  "date": "2026-12-09",
+  "kind": "model",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "google-nano-banana-3",
+  "company": "google",
+  "title": "Nano Banana 3 brings precise creative control to your images",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "date": "2026-12-09",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "openai-millennium-expands-openai-access",
+  "company": "openai",
+  "title": "Millennium expands access to OpenAI models and expertise",
+  "url": "https://openai.com/index/millennium-expands-openai-access",
+  "date": "2026-12-08",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "google-kaggle-ai-evaluation-intensive-course-january-2027",
   "company": "google",
   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
@@ -1777,16 +1827,6 @@
   "date": "2026-10-12",
   "kind": "policy",
   "source": "anthropic-news",
-  "summary": null
- },
- {
-  "id": "openai-asana-browser-agent",
-  "company": "openai",
-  "title": "Asana cuts model costs 76x in browser tests with GPT-6.1 Sol",
-  "url": "https://openai.com/index/asana-browser-agent",
-  "date": "2026-10-09",
-  "kind": "pricing",
-  "source": "openai-news",
   "summary": null
  }
 ]
