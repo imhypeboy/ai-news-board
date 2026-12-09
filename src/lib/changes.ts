@@ -395,6 +395,27 @@ export const changes:Record<string,ChangeDetail> = {
     condition:'미국 영어로 먼저 시작하며 더 많은 시장과 언어는 추후 제공 예정입니다.',
     status:'limited',sourceUrl:'https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/',reviewedAt:'2026-12-07'
   },
+  'google-nano-banana-3': {
+    product:'Nano Banana',productId:'nano-banana',label:'Nano Banana 3 공개',
+    changed:'개체 선택 편집, 레이어 분리, 투명 배경, 여러 차례 수정에도 일관된 표현을 지원하는 이미지 모델 Nano Banana 3를 공개했습니다.',
+    audience:'일반 이용자·창작자·개발자·기업',where:'Gemini 앱·Google Search·Google Flow·Gemini API·Google AI Studio 등',
+    condition:'전 세계에 순차 제공하며 18세 이상 이용자 대상입니다. 제품과 구독(Google AI Pro·Ultra 등)에 따라 기능과 한도가 다르고, API는 유료 등급에서 쓸 수 있습니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/',reviewedAt:'2026-12-10',order:0
+  },
+  'google-nano-banana-3-gemini-app': {
+    product:'Gemini 앱',productId:'gemini-app',label:'새 이미지 경험',
+    changed:'Nano Banana 3와 함께 템플릿·스타일 갤러리, 사용자 지정 스타일, 개체 단위 편집, 투명 배경 생성을 담은 새 이미지 경험을 선보였습니다.',
+    audience:'Gemini 이용자',where:'Gemini 앱',
+    condition:'18세 이상 모든 Gemini 이용자가 쓸 수 있으며 구독에 따라 한도가 다릅니다. 한 번에 만드는 이미지는 최대 4장이고 Google AI Pro·Ultra는 최대 10장입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/',reviewedAt:'2026-12-10'
+  },
+  'google-google-flow-nano-banana-3': {
+    product:'Google Flow',productId:'google-flow',label:'Nano Banana 3 적용',
+    changed:'Flow에 Nano Banana 3와 새 이미지 편집기, 이미지 편집용 Flow Tools 8종을 추가했습니다.',
+    audience:'창작자·시각 디자이너',where:'Google Flow(flow.google.com)',
+    condition:'Nano Banana 3는 Flow를 쓸 수 있는 웹·모바일에서 제공합니다. 이미지 편집기와 Flow Tools는 웹 전용이며 고급 기능은 Google AI Pro·Ultra 구독자에게 제공합니다. 언어와 시장별 제공 여부는 확인이 필요합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/',reviewedAt:'2026-12-10'
+  },
 };
 
 export const AVAILABILITY_NAME = {available:'제공 중',preview:'프리뷰',limited:'제한 공개',deprecated:'이전 필요'} as const;
