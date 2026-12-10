@@ -1,5 +1,65 @@
 [
  {
+  "id": "openai-violence-interventions-in-chatgpt",
+  "company": "openai",
+  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+  "date": "2026-12-10",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-wedding-planning-gemini",
+  "company": "google",
+  "title": "7 ways to take the stress out of wedding planning with Gemini",
+  "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
+  "date": "2026-12-10",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-cancer-research-uk-fellowship",
+  "company": "google",
+  "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
+  "date": "2026-12-10",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "google-ai-planet-accelerator-demo-day-2026",
+  "company": "google",
+  "title": "These organizations are applying AI to climate and nature solutions",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+  "date": "2026-12-10",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "google-google-ai-ultra-eligible-coding-agents",
+  "company": "google",
+  "title": "Try your Google AI Ultra plan in eligible coding agents",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "date": "2026-12-10",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "openai-how-much-water-and-electricity-does-ai-use",
+  "company": "openai",
+  "title": "How much water and electricity does AI use?",
+  "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "date": "2026-12-09",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "openai-vulnerability-response-with-ai",
   "company": "openai",
   "title": "Scaling a coordinated response to critical vulnerabilities",
