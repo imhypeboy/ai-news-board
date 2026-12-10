@@ -1308,5 +1308,65 @@
     "text": "Anthropic과 OpenAI가 미공개 모델을 시험하다 인터넷 암호 일부의 수학적 약점을 각자 발견했고, 미국 정부에 알렸다고 공동 성명을 냈습니다.",
     "basis": "article",
     "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  "openai-violence-interventions-in-chatgpt": {
+    "text": "OpenAI가 Moonshot과 함께 ChatGPT에서 폭력 관련 위험이 커질 때 쓰는 개입 장치를 공개했습니다. 대화 중 경고, 대화 종료, 경우에 따라 계정 일시 정지가 포함됩니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt"
+  },
+  "google-wedding-planning-gemini": {
+    "text": "Google이 Gemini로 결혼 준비를 돕는 일곱 가지 방법을 소개했습니다. 무드보드, 예산 정리, 장소 탐색, 업체 계약서 분석, 좌석 배치 등에 쓰는 프롬프트 예시입니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/"
+  },
+  "google-cancer-research-uk-fellowship": {
+    "text": "Google DeepMind가 Cancer Research UK Scotland Institute에서 진행할 3년 과정의 데이터 과학 박사후 연구원 자리를 후원한다고 발표했습니다. 흩어진 연구 데이터를 모으는 에이전트 도구를 만듭니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/"
+  },
+  "google-ai-planet-accelerator-demo-day-2026": {
+    "text": "Google DeepMind가 아시아·태평양 지역 첫 'AI for the Planet' 액셀러레이터의 데모데이를 싱가포르에서 열었습니다. 기후·농업·보전 분야 16개 팀이 AlphaFold, Gemini 등으로 만든 결과를 발표했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/"
+  },
+  "google-google-ai-ultra-eligible-coding-agents": {
+    "text": "Google이 Google AI Ultra 구독자가 Amp, OpenCode, Pi 등 외부 코딩 에이전트에서 Gemini 4 모델을 쓸 수 있는 시범 운영을 시작했습니다. 별도 월 사용량이 주어지며 2027년 1월 9일까지입니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+  },
+  "openai-how-much-water-and-electricity-does-ai-use": {
+    "text": "OpenAI가 2026년 7월 ChatGPT와 Codex 요청 기준으로 질의 한 건에 드는 물과 전력 추정치를 공개했습니다. 중앙값 전력은 0.33Wh이며, 데이터센터와 발전에 쓰인 물을 함께 집계했다고 설명했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  "openai-vulnerability-response-with-ai": {
+    "text": "OpenAI가 Codex와 자사 모델로 심각한 소프트웨어 취약점의 영향 범위를 추적하고 대응을 조율한 사례를 소개했습니다. NemesIIS 취약점 대응과 Daybreak 접근 확대, Patch the Planet 지원을 설명했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai"
+  },
+  "google-google-flow-nano-banana-3": {
+    "text": "Google이 Google Flow에 Nano Banana 3와 새 이미지 편집기, 이미지 편집용 Flow 도구 8종을 추가했습니다. 참조 이미지 최대 14장, 투명 배경 PNG, 레이어 추출 등을 지원합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+  },
+  "google-nano-banana-3-gemini-app": {
+    "text": "Google이 새 이미지 모델 Nano Banana 3와 개편한 Gemini 앱 이미지 환경을 공개했습니다. 템플릿 갤러리, 사용자 지정 스타일, 개별 객체 편집을 지원하며 18세 이상 Gemini 이용자가 쓸 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+  },
+  "google-nano-banana-3": {
+    "text": "Google이 정밀한 편집에 중점을 둔 이미지 모델 Nano Banana 3를 공개했습니다. 객체 선택 편집, 레이어 분리, 투명 배경, 여러 차례 편집 시 일관성, 최대 8K 업스케일을 지원합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+  },
+  "openai-millennium-expands-openai-access": {
+    "text": "글로벌 대체투자 회사 Millennium이 OpenAI와 다년 계약을 맺고 ChatGPT, Codex와 OpenAI 전문 인력 지원을 확대한다고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/millennium-expands-openai-access"
+  },
+  "google-kaggle-ai-evaluation-intensive-course-january-2027": {
+    "text": "Google이 Kaggle과 함께 2027년 1월 25~29일 5일간 무료 'AI Evaluation Intensive' 과정을 연다고 밝혔습니다. AI 에이전트를 반복 가능하게 평가하는 방법을 가르치며 등록을 받고 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
   }
 }
