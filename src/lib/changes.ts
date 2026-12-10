@@ -395,6 +395,27 @@ export const changes:Record<string,ChangeDetail> = {
     condition:'미국 영어로 먼저 시작하며 더 많은 시장과 언어는 추후 제공 예정입니다.',
     status:'limited',sourceUrl:'https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/',reviewedAt:'2026-12-07'
   },
+  'google-nano-banana-3': {
+    product:'Nano Banana',productId:'nano-banana',label:'Nano Banana 3',
+    changed:'객체 선택 편집, 레이어 분리, 투명 배경, 최대 8K 업스케일을 지원하는 새 이미지 모델이 나왔습니다.',
+    audience:'이미지 생성·편집 이용자, 개발자, 기업',where:'Gemini 앱, Google Search, Google Flow, Google AI Studio·Gemini API 등',
+    condition:'제품별로 제공 범위가 다르며, Google Pics·Docs 등과 Flow 추가 도구는 Google AI Pro·Ultra 구독자, Gemini API는 유료 등급이 필요합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/',reviewedAt:'2026-12-11'
+  },
+  'google-nano-banana-3-gemini-app': {
+    product:'Gemini 앱',productId:'gemini-app',label:'Nano Banana 3 이미지 환경',
+    changed:'Nano Banana 3를 적용해 템플릿 갤러리, 사용자 지정 스타일, 객체 단위 편집을 넣은 새 이미지 환경이 나왔습니다.',
+    audience:'Gemini 이용자(18세 이상)',where:'Gemini 앱',
+    condition:'모든 Gemini 이용자가 쓸 수 있으며 한도는 구독에 따라 다릅니다. 한 번에 만드는 이미지는 4장, Google AI Pro·Ultra는 10장입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/',reviewedAt:'2026-12-11'
+  },
+  'google-google-flow-nano-banana-3': {
+    product:'Google Flow',productId:'google-flow',label:'Flow의 Nano Banana 3',
+    changed:'Flow에 Nano Banana 3, 새 이미지 편집기, 이미지 편집용 Flow 도구 8종이 추가됐습니다.',
+    audience:'크리에이터·시각 디자이너',where:'Google Flow(flow.google.com)',
+    condition:'Nano Banana 3는 Flow 제공 지역의 웹·모바일, 새 편집기와 도구는 웹 전용이며 고급 기능은 Google AI Pro·Ultra 구독자용입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/',reviewedAt:'2026-12-11'
+  },
 };
 
 export const AVAILABILITY_NAME = {available:'제공 중',preview:'프리뷰',limited:'제한 공개',deprecated:'이전 필요'} as const;
