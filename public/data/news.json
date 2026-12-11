@@ -1,5 +1,55 @@
 [
  {
+  "id": "openai-investing-in-san-francisco-housing",
+  "company": "openai",
+  "title": "Investing in San Francisco",
+  "url": "https://openai.com/index/investing-in-san-francisco-housing",
+  "date": "2026-12-11",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-transcribe-1",
+  "company": "google",
+  "title": "Accurate, robust transcription for real-world audio",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+  "date": "2026-12-11",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-chrome-skills-update",
+  "company": "google",
+  "title": "Get more done in Chrome with 3 updates to skills",
+  "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+  "date": "2026-12-11",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-connected-apps",
+  "company": "google",
+  "title": "Hand off more to-dos with new connected apps in Gemini.",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+  "date": "2026-12-11",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "openai-honoring-human-rights-defenders",
+  "company": "openai",
+  "title": "Honoring human rights defenders",
+  "url": "https://openai.com/index/honoring-human-rights-defenders",
+  "date": "2026-12-10",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "openai-violence-interventions-in-chatgpt",
   "company": "openai",
   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
@@ -7,6 +57,26 @@
   "date": "2026-12-10",
   "kind": "company",
   "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-reconstructing-molecular-structures-with-ai",
+  "company": "openai",
+  "title": "Reconstructing molecular structures with AI",
+  "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "date": "2026-12-10",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-risk-report-updates",
+  "company": "anthropic",
+  "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+  "url": "https://www.anthropic.com/news/risk-report-updates",
+  "date": "2026-12-10",
+  "kind": "feature",
+  "source": "anthropic-news",
   "summary": null
  },
  {
