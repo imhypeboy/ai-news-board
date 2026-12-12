@@ -1,5 +1,25 @@
 [
  {
+  "id": "openai-introducing-gpt-6-3-astra",
+  "company": "openai",
+  "title": "Introducing GPT‑6.3 Astra",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "date": "2026-12-12",
+  "kind": "model",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-nano-banana-trends-2026",
+  "company": "google",
+  "title": "14 of the top Nano Banana trends of 2026",
+  "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+  "date": "2026-12-12",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
   "id": "openai-investing-in-san-francisco-housing",
   "company": "openai",
   "title": "Investing in San Francisco",
@@ -692,7 +712,7 @@
  {
   "id": "openai-the-silent-consensus",
   "company": "openai",
-  "title": "The Silent Consensus",
+  "title": "The silent consensus",
   "url": "https://openai.com/index/the-silent-consensus",
   "date": "2026-11-18",
   "kind": "company",
@@ -1947,16 +1967,6 @@
   "date": "2026-10-13",
   "kind": "research",
   "source": "google-deepmind",
-  "summary": null
- },
- {
-  "id": "anthropic-distillation-defenses",
-  "company": "anthropic",
-  "title": "Strengthening our defenses against distillation attacks",
-  "url": "https://www.anthropic.com/news/distillation-defenses",
-  "date": "2026-10-12",
-  "kind": "policy",
-  "source": "anthropic-news",
   "summary": null
  }
 ]
