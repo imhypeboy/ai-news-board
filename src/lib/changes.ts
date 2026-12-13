@@ -434,27 +434,6 @@ export const changes:Record<string,ChangeDetail> = {
     condition:'한 번에 이미지를 최대 4장 만들 수 있고, Google AI Pro·Ultra 구독자는 최대 10장까지 만들 수 있습니다.',
     status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/',reviewedAt:'2026-12-14',previousId:'google-nano-banana-3',order:1
   },
-  'google-gemini-transcribe-1': {
-    product:'Gemini 오디오 모델',productId:'gemini-transcribe',label:'Transcribe 1 공개',
-    changed:'실시간용 Gemini Transcribe Live 1과 긴 녹음용 Gemini Transcribe 1을 공개했고, 맞춤 용어를 최대 1,000개 추가할 수 있습니다.',
-    audience:'개발자·기업',where:'Google AI Studio·Gemini API',
-    condition:'Live 1은 88개 언어의 실시간 스트리밍, Transcribe 1은 93개 언어와 최대 8시간 길이 녹음을 지원합니다.',
-    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/',reviewedAt:'2026-12-14'
-  },
-  'google-gemini-chrome-skills-update': {
-    product:'Chrome의 Gemini',productId:'gemini-in-chrome',label:'스킬 3종 업데이트',
-    changed:'스킬에 참고 파일을 붙이고, Gemini와 대화하며 스킬을 만들며, 상황에 맞는 스킬이 자동으로 적용됩니다.',
-    audience:'Chrome의 Gemini 이용자',where:'Chrome 데스크톱',
-    condition:'Chrome의 Gemini를 지원하는 모든 지역과 언어에서 순차 제공됩니다. 메일 전송 같은 민감한 작업은 확인을 거칩니다.',
-    status:'available',sourceUrl:'https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/',reviewedAt:'2026-12-14'
-  },
-  'google-connected-apps': {
-    product:'Connected Apps',productId:'google-connected-apps',label:'Gemini 연동 앱 추가',
-    changed:'Any.do, ReadAI, GoDaddy, Realtor.com, Calm, Cost Plus Drugs 등 새 연동 앱을 Gemini에 연결할 수 있습니다.',
-    audience:'Gemini 이용자',where:'Gemini 설정 또는 대화 중 @ 멘션',
-    condition:'오늘부터 제공을 시작했고, Apple Health 등 건강 앱 연동은 Gemini 앱과 검색에서 곧 제공될 예정입니다.',
-    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/',reviewedAt:'2026-12-14'
-  },
 };
 
 export const AVAILABILITY_NAME = {available:'제공 중',preview:'프리뷰',limited:'제한 공개',deprecated:'이전 필요'} as const;
