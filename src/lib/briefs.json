@@ -1,4 +1,49 @@
 {
+  "openai-introducing-gpt-6-3-astra": {
+    "text": "OpenAI가 코딩과 시각 디자인, 전문 업무를 위한 새 주력 모델 GPT‑6.3 Astra를 공개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+  "google-nano-banana-trends-2026": {
+    "text": "Google이 사진 색감 보정, 미니어처 세계 만들기, 풍선 글자 디자인 등 2026년 인기를 끈 Nano Banana 활용법 14가지를 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/"
+  },
+  "openai-investing-in-san-francisco-housing": {
+    "text": "OpenAI가 샌프란시스코의 주택 건설을 지원하기 위해 최대 1억 달러를 대출 형태로 제공하기로 했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/investing-in-san-francisco-housing"
+  },
+  "google-gemini-transcribe-1": {
+    "text": "Google이 실시간 음성용 Gemini Transcribe Live 1과 최대 8시간 분량의 녹음을 텍스트로 변환하는 Gemini Transcribe 1을 공개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  },
+  "google-gemini-chrome-skills-update": {
+    "text": "데스크톱 Chrome에서 Gemini와 대화하며 스킬을 만들고 필요한 맥락을 추가할 수 있습니다. Gemini가 작업에 맞는 스킬을 자동으로 적용합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+  },
+  "google-connected-apps": {
+    "text": "Gemini에 Any.do와 ReadAI 등을 연결해 일정을 관리하고 회의 요약을 확인할 수 있습니다. 지금까지 지원하는 연결 앱은 70개가 넘습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+  },
+  "openai-honoring-human-rights-defenders": {
+    "text": "OpenAI가 세계 인권의 날을 맞아 임금 체불을 겪은 이주 노동자를 돕는 활동 등 인권 옹호자들의 사례를 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders"
+  },
+  "openai-reconstructing-molecular-structures-with-ai": {
+    "text": "OpenAI는 GPT‑6.2 Astra가 극저온 전자현미경 실험 데이터로 분자 구조를 재구성하는 평가에서 전문가와 비슷한 결과를 냈다고 보고했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+  },
+  "anthropic-risk-report-updates": {
+    "text": "Anthropic이 8월 위험 보고서의 AI 정렬과 연구개발 자동화 평가를 갱신했습니다. 정렬 실패로 인한 재앙적 위험은 여전히 낮지만 8월보다 높아졌다고 평가했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/news/risk-report-updates"
+  },
   "openai-grid-protectors-program": {
     "text": "전력망에 부담이 커질 때 AI 데이터센터의 전력 사용을 줄이는 Grid Protectors Program을 시작합니다. 지역 가정과 기업의 안정적인 전력 공급을 지원하려는 계획입니다.",
     "basis": "article",
