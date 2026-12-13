@@ -3,6 +3,7 @@ import { classify } from './kind.ts';
 
 describe('classify', () => {
   it.each([
+    ['Updating AI R&D risk assessments from our August Risk Report', null, 'research'],
     ['Introducing Claude Opus 5.5', null, 'model'],
     ['Gemini 4 Carbon: our next frontier model', null, 'model'],
     ['DeepSeek-V4.1-Flash-1017 Update', 'api', 'model'],

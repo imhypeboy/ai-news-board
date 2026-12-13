@@ -23,14 +23,14 @@
 }
 .site .hero-stage {
   position: relative; display: flex; flex-direction: column; justify-content: flex-end;
-  min-height: min(82vh, 760px);
+  min-height: min(60vh, 580px);
   margin: calc(-1 * var(--header-h)) calc(50% - 50vw) 0;
-  padding: calc(var(--header-h) + 96px) var(--hero-inset) 208px;
+  padding: calc(var(--header-h) + 64px) var(--hero-inset) 208px;
   background:
     /* 맨 위 헤더 글자 뒤를 살짝 어둡게 (흰 메뉴 대비 4.5:1 이상) */
     linear-gradient(180deg, rgba(14, 22, 44, .35), transparent 140px),
     /* 제목 뒤를 짙은 남색으로 (흰 글자 대비) */
-    radial-gradient(62% 36% at 22% 62%, rgba(26, 32, 62, .6), transparent 72%),
+    linear-gradient(90deg, rgba(18,26,56,.72), rgba(18,26,56,.35)),
     /* 오른쪽 위 라일락·장밋빛 빛무리 */
     radial-gradient(50% 30% at 78% 30%, rgba(196, 178, 196, .75), transparent 70%),
     radial-gradient(40% 26% at 56% 40%, rgba(163, 137, 156, .55), transparent 70%),
@@ -44,7 +44,6 @@
 }
 .site .hero-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
 .site .hero-eyebrow { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; white-space: nowrap; margin-bottom: 16px; color: var(--hero-ink-2); font-size: .8125rem; }
-.site .hero-eyebrow strong { color: var(--hero-ink); font-size: .9375rem; font-weight: 700; letter-spacing: .02em; }
 .site .hero-eyebrow span { letter-spacing: .24em; }
 .site .hero-title {
   color: var(--hero-ink); font-size: clamp(2.25rem, 4.6vw, 4rem); font-weight: 700;
@@ -54,7 +53,7 @@
 .site .hero-sub { word-break: keep-all; margin-top: 16px; color: var(--hero-ink-2); font-size: 1.0625rem; line-height: 1.5; font-weight: 500; }
 
 /* 조작부: 어두운 무대 위 유리 버튼 (밝은 테두리 = 빛을 받는 재질의 윗면) */
-.site .hero-arrows { display: flex; flex-shrink: 0; gap: 12px; }
+.site .hero-arrows { display: flex; align-items: center; color: white; font-variant-numeric: tabular-nums; flex-shrink: 0; gap: 12px; }
 .site .hero-arrows button {
   display: inline-grid; place-items: center; width: 56px; height: 56px; padding: 0;
   border: 1px solid rgba(255, 255, 255, .32); border-radius: 50%;
@@ -67,24 +66,16 @@
 
 /* 카드 줄: 무대 아래 끝에 걸쳐 놓임. 첫 카드는 본문 왼쪽 선에 맞춤 */
 .site .hero-strip {
-  position: relative; display: flex; align-items: flex-start; gap: 24px;
+  position: relative; display: flex; align-items: stretch; gap: 24px;
   margin: -160px calc(50% - 50vw) 0; padding: 0 var(--hero-inset) 24px;
   list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--hero-inset);
   scrollbar-width: none; overscroll-behavior-x: contain;
 }
 .site .hero-strip::-webkit-scrollbar { display: none; }
-/* 계속 흐르는 동안에는 자석처럼 붙는 스크롤을 끔 (흐름이 카드마다 멈칫하지 않게) */
-.site .hero-strip[data-running] { scroll-snap-type: none; }
-.site .hero-strip > li { flex: 0 0 auto; scroll-snap-align: start; padding-top: 8px; }
-/* 높낮이를 엇갈려 둠 (고정 값, 움직이지 않음) */
-.site .hero-strip > li:nth-child(4n+1) { margin-top: 32px; }
-.site .hero-strip > li:nth-child(4n+3) { margin-top: 48px; }
-.site .hero-strip > li:nth-child(4n) { margin-top: 16px; }
-
-/* 카드: 사진 자리는 노을 팔레트에서 뽑은 회사별 색면. 아래는 본문 칸(모드별 바탕) */
+.site .hero-strip > li { display: flex; flex: 0 0 auto; scroll-snap-align: start; padding: 8px 0 16px; }
 .site .hero-card {
   --v1: #2a3046; --v2: #5d6684; --v3: #b9bfd2;
-  position: relative; display: flex; flex-direction: column; width: 300px; height: 400px; padding: 0; overflow: hidden;
+  position: relative; display: flex; flex-direction: column; width: 314px; min-height: 364px; padding: 0; overflow: hidden;
   border: 0; border-radius: 24px; text-align: left; color: var(--text);
   background: var(--b-surface);
   box-shadow: 0 1px 2px rgba(14, 8, 12, .08), 0 16px 40px rgba(14, 8, 12, .22);
@@ -98,31 +89,26 @@
 .site .hero-card:active { transform: scale(.98); }
 .site .hero-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .site .hero-visual {
-  position: relative; flex: 1; min-height: 0;
+  position: relative; flex: 1; width: 100%; display: flex; flex-direction: column;
+  align-items: flex-start; justify-content: space-between; gap: 84px; padding: 20px; color: white;
+  isolation: isolate;
   background:
+    linear-gradient(0deg, rgba(9,16,35,.94), rgba(9,16,35,.7) 42%, transparent 70%),
     radial-gradient(70% 60% at 85% 15%, color-mix(in srgb, var(--v3) 85%, transparent), transparent 70%),
     linear-gradient(160deg, var(--v1) 0%, var(--v2) 60%, var(--v3) 100%);
 }
-/* 회사 첫 글자: 색면 왼쪽 위의 작은 유리 배지 */
-.site .hero-mark {
-  position: absolute; top: 20px; left: 20px; display: grid; place-items: center; width: 40px; height: 40px;
-  border: 1px solid rgba(255, 255, 255, .4); border-radius: 50%;
-  background: rgba(255, 255, 255, .2); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
-  color: #ffffff; font-size: .9375rem; font-weight: 700;
+.site .hero-art { position: absolute; top: 9px; right: 6px; width: 51%; z-index: -1; filter: drop-shadow(0 9px 12px #09102344); }
+.site .hero-mark { padding: 6px 12px; border-radius: 18px; background: #101831a8; font-size: .875rem; font-weight: 600; }
+.site .hero-text { font-size: 1.5rem; font-weight: 700; line-height: 1.28; letter-spacing: -.025em; word-break: keep-all; overflow-wrap: anywhere; text-wrap: balance; }
+.site .hero-body { display: grid; width: 100%; gap: 10px; padding: 16px 20px 20px; }
+.site .hero-meta { display: flex; align-items: center; justify-content: space-between; color: var(--muted); font-size: .8125rem; }
+.site .hero-meta span { padding: 4px 8px; background: var(--tone-1); border-radius: 6px; color: var(--text); font-weight: 600; }
+.site .hero-caption { font-size: .9375rem; line-height: 1.45; height: 4.35em; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; overflow-wrap: anywhere; }
+.site .board-context { color: var(--muted); font-size: .875rem; line-height: 1.6; margin: 4px 0 16px; word-break: keep-all; }
+@media (min-width: 960px) {
+  .site .mobile-update-sheet[open] { inset: 0; margin: auto; border-radius: 24px; }
 }
-.site .hero-body { display: flex; flex-direction: column; gap: 12px; padding: 20px 24px 24px; }
-.site .hero-chips { display: flex; flex-wrap: wrap; gap: 4px; }
-.site .hero-chips span {
-  padding: 2px 8px; border-radius: 6px; background: var(--b-chip, var(--sig-chip)); color: var(--muted);
-  font-size: .75rem; line-height: 1.5;
-}
-.site .hero-chips span:first-child { color: var(--text); font-weight: 600; }
-.site .hero-text {
-  font-size: 1.0625rem; font-weight: 600; line-height: 1.45; letter-spacing: -.01em;
-  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden;
-  min-height: calc(1.0625rem * 1.45 * 3);
-}
-.site .hero-date { align-self: flex-end; color: var(--muted); font-size: .75rem; }
+
 
 /* 헤더: 화면 끝까지 이어지는 반투명 재질. 오로라 위에서는 재질을 걷어 무대와 한 장으로 보이게 */
 .site .header { background: transparent; border-bottom: 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
@@ -155,17 +141,17 @@
   .site .header::before { background: var(--bg); }
 }
 @media (max-width: 700px) {
-  .site .hero { --header-h: 68px; }
-  .site .hero-stage { min-height: 560px; padding-top: calc(var(--header-h) + 64px); padding-bottom: 168px; }
-  .site .hero-eyebrow { margin-bottom: 12px; }
-  .site .hero-eyebrow span { letter-spacing: .16em; }
+  .site .hero { --hero-inset: 20px; --header-h: 68px; }
+  .site .hero-stage { min-height: 410px; padding-top: calc(var(--header-h) + 32px); padding-bottom: 144px; }
+  .site .hero-eyebrow { display: none; }
   .site .hero-sub { margin-top: 12px; font-size: .9375rem; }
-  /* 좁은 화면은 밀어서 넘김. 이전·다음은 숨기고 멈춤 버튼만 */
-  .site .hero-head { align-items: flex-end; }
-  .site .hero-step { display: none !important; }
+  .site .hero-head { align-items: flex-start; flex-direction: column; gap: 16px; }
+  .site .hero-title { font-size: clamp(1.875rem, 8.6vw, 2.5rem); }
+  .site .hero-arrows { gap: 8px; width: 100%; }
+  .site .hero-arrows span { margin-right: auto; }
   .site .hero-arrows button { width: 44px; height: 44px; }
   .site .hero-strip { gap: 16px; margin-top: -128px; }
-  .site .hero-card { width: min(76vw, 280px); height: 360px; }
+  .site .hero-card { width: min(76vw, 280px); min-height: 350px; }
 }
 
 /* 제목과 건수 한 줄 */

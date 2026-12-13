@@ -18,7 +18,7 @@ const STRONG_RELEASE = /\b(introduc\w*|launch\w*|releas\w*|now available|is avai
 const WEAK_RELEASE = /\b(update[sd]?|upgrade[sd]?|announc\w*|new)\b/i;
 const PRICING = /\b(pric\w*|cost\w*|cheaper|discount\w*|rate limits?|free tier|billing)\b/i;
 const POLICY = /\b(safety|safe|polic(y|ies)|government|regulat\w*|elections?|midterms?|privacy|responsib\w*|governance|security|defen[cs]\w*|attacks?|teens?|child\w*|model spec|fair use|cyber\w*|misuse|cryptograph\w*|joint statement)\b/i;
-const RESEARCH = /\b(research\w*|paper|study|studies|benchmark\w*|science|scientific|interpretab\w*|evaluat\w*|evals?)\b/i;
+const RESEARCH = /\b(research\w*|paper|study|studies|benchmark\w*|science|scientific|interpretab\w*|evaluat\w*|evals?|risk (reports?|assessments?))\b/i;
 const COMPANY = /\b(partner\w*|acqui\w*|fund\w*|office|expan\w*|appoint\w*|joins|hire\w*|ceo|board|ipo|s-1|program|grant\w*|foundation|invest\w*)\b/i;
 
 const NARROW_HINTS: Array<[RegExp, Kind]> = [

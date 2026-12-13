@@ -76,6 +76,8 @@ export default function Board({items, statuses, sourceNames, today, now, initial
   }, []);
 
 
+  const latestChange = items.filter(item => changes[item.id] && item.date <= today).map(item => item.date).sort().at(-1);
+  const collected = Object.values(statuses).map(source => source.lastSuccess).filter(Boolean).sort().at(-1);
   const alerts = collectionAlerts(statuses, sourceNames, now);
   const cutoff = period === 'all' ? '' : shift(today, 1 - Number(period));
   const term = query.trim().toLocaleLowerCase();
@@ -112,7 +114,8 @@ export default function Board({items, statuses, sourceNames, today, now, initial
     setJump(null);
   }, [jump]);
 
-  const mobileItem = wide && view === 'updates' ? undefined : filtered.find(item => item.id === selected);
+  const [heroDetail, setHeroDetail] = useState<Item | null>(null);
+  const mobileItem = heroDetail ?? (wide && view === 'updates' ? undefined : filtered.find(item => item.id === selected));
   useEffect(() => {
     const dialog = sheet.current;
     if (!dialog) return;
@@ -167,17 +170,18 @@ export default function Board({items, statuses, sourceNames, today, now, initial
   }
   function closeSheet() {
     sheet.current?.close();
-    setSelected(null);
+    if (heroDetail) setHeroDetail(null);
+    else setSelected(null);
     const back = opener.current?.isConnected ? opener.current : mobileItem && trigger(mobileItem.id);
     back?.focus({preventScroll: true});
   }
   function detail(item: Item, panel = false) {
     const previous = productTracks([item], changes, items)[0]?.events[0]?.previous;
     return <UpdateDetail item={item} today={today} panel={panel} sourceName={sourceNames[item.source]} previous={previous}
-      onPrevious={entry => openItem(entry, true, 'flow')} ready={reading.ready} read={reading.readIds.has(item.id)}
+      onPrevious={entry => heroDetail ? setHeroDetail(entry) : openItem(entry, true, 'flow')} ready={reading.ready} read={reading.readIds.has(item.id)}
       onRead={() => {
         reading.toggle(item.id);
-        if (mode !== 'all') {
+        if (!heroDetail && mode !== 'all') {
           if (!wide) closeSheet();
           document.getElementById('reading-' + mode)?.focus();
         }
@@ -204,7 +208,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
       </div>
       <ThemeToggle/>
     </header>
-    <NewsTicker items={heroItems} today={today} label={headline} onSelect={openItem} onOverChange={setHeroHeader}/>
+    <NewsTicker items={heroItems} today={today} label={headline} onSelect={(item, origin) => {opener.current = origin; setHeroDetail(item);}} onOverChange={setHeroHeader}/>
     <section className="updates section" id="updates" data-view={view}>
       <span id="flow" className="view-anchor" aria-hidden="true"/>
       {/* 보기 전환은 헤더 메뉴 하나만 써요. 제목은 화면 읽기용으로만 두고 메뉴 이름을 크게 반복하지 않아요. */}
@@ -213,6 +217,9 @@ export default function Board({items, statuses, sourceNames, today, now, initial
         <h2 className="sig-title-short">{view === 'flow' ? '제품별 변화' : '업데이트'}</h2>
         <div className="result-count" aria-live="polite">{mode === 'new' ? '새 소식' : PERIOD_NAME[period] ?? '전체 기간'} · {view === 'flow' ? '변화 ' : ''}{filtered.length}건</div>
       </div>
+      <p className="board-context">{view === 'flow'
+        ? `제품별로 정리한 주요 발표입니다.${latestChange ? ' 수록된 최신 발표일 ' + latestChange.replace(/-/g, '.') : ''}`
+        : `공식 발표를 최신순으로 보여줍니다.${collected ? ' 최근 수집 ' + new Date(Date.parse(collected) + 9 * 3600000).toISOString().slice(0,16).replace('T',' ').replace(/-/g, '.') + ' (KST)' : ''}`}</p>
       <div className="board-tools">
       <div className="reading-toolbar">
         <div className="reading-tabs" role="group" aria-label="읽기 필터">
