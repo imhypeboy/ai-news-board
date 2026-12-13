@@ -17,6 +17,24 @@ export interface ChangeDetail {
 
 /** Editorial facts checked against the linked official announcement. No inferred benchmark scores. */
 export const changes:Record<string,ChangeDetail> = {
+  'google-gemini-transcribe-1': {
+    product:'Gemini 모델',productId:'gemini-models',label:'음성 전사 모델 2종',
+    changed:'실시간 음성과 장시간 녹음을 각각 텍스트로 변환합니다.',
+    audience:'음성 인식 기능을 개발하는 개발자',where:'Gemini API 및 Google AI Studio',condition:'실시간 음성에는 Live 1을 사용하고 녹음 파일은 최대 8시간까지 지원합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/',reviewedAt:'2026-12-14'
+  },
+  'google-gemini-chrome-skills-update': {
+    product:'Gemini in Chrome',productId:'gemini-in-chrome',label:'스킬 생성과 자동 적용',
+    changed:'대화로 스킬을 만들고 맥락을 추가하면 Gemini가 적합한 스킬을 자동 적용합니다.',
+    audience:'데스크톱 Chrome 사용자',where:'Chrome의 Gemini',condition:'Gemini in Chrome이 지원하는 지역과 언어에 순차 배포합니다.',
+    status:'available',sourceUrl:'https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/',reviewedAt:'2026-12-14'
+  },
+  'google-connected-apps': {
+    product:'Gemini 앱',productId:'gemini-app',label:'연결 앱 확대',
+    changed:'Any.do로 일정을 관리하고 ReadAI로 회의 요약을 확인할 수 있습니다.',
+    audience:'지원 앱을 사용하는 Gemini 사용자',where:'Gemini 설정 또는 채팅',condition:'설정에서 앱을 연결하거나 채팅에서 앱 이름을 지정합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/',reviewedAt:'2026-12-14'
+  },
   'google-edit-files-directly': {
     product:'Gemini 앱',productId:'gemini-app',label:'파일 직접 편집',
     changed:'대화에서 만든 문서·PDF 등을 미리 보고 직접 수정할 수 있습니다.',
