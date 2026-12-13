@@ -1958,15 +1958,5 @@
   "kind": "model",
   "source": "xai-release-notes",
   "summary": null
- },
- {
-  "id": "google-ai-health-research",
-  "company": "google",
-  "title": "Applying technology to understand and treat disease",
-  "url": "https://blog.google/innovation-and-ai/technology/health/ai-health-research/",
-  "date": "2026-10-13",
-  "kind": "research",
-  "source": "google-deepmind",
-  "summary": null
  }
 ]
