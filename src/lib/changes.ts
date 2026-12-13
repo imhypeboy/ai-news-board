@@ -395,6 +395,48 @@ export const changes:Record<string,ChangeDetail> = {
     condition:'미국 영어로 먼저 시작하며 더 많은 시장과 언어는 추후 제공 예정입니다.',
     status:'limited',sourceUrl:'https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/',reviewedAt:'2026-12-07'
   },
+  'openai-introducing-gpt-6-3-astra': {
+    product:'GPT-6.2',productId:'gpt-6-2',label:'GPT-6.3 Astra 출시',
+    changed:'새 주력 모델 GPT-6.3 Astra를 출시했고, 소리와 영상의 움직임을 직접 처리하며 Codex와 Responses API에 지속 모드를 추가했습니다.',
+    audience:'ChatGPT·Codex 유료 이용자와 API 개발자',where:'ChatGPT·Codex(Plus·Pro·Business·Edu·Enterprise)·OpenAI API(gpt-6.3-astra)',
+    condition:'API 가격은 GPT-6.2 Astra와 같습니다(입력 100만 토큰당 $8, 캐시 입력 $0.40, 출력 $40).',
+    status:'available',sourceUrl:'https://openai.com/index/introducing-gpt-6-3-astra',reviewedAt:'2026-12-14',previousId:'openai-introducing-gpt-6-2-astra-sol'
+  },
+  'google-nano-banana-3': {
+    product:'Nano Banana',productId:'nano-banana',label:'Nano Banana 3 공개',
+    changed:'객체 선택 편집, 레이어 분리, 투명 배경, 캐릭터 일관성, 최대 8K 업스케일을 지원하는 이미지 모델 Nano Banana 3를 공개했습니다.',
+    audience:'Gemini 이용자·개발자·기업',where:'Gemini 앱·Google AI Studio·Gemini API·Google Flow·Adobe·Figma',
+    condition:'제품마다 제공 기능과 조건이 다릅니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/',reviewedAt:'2026-12-14',order:0
+  },
+  'google-nano-banana-3-gemini-app': {
+    product:'Nano Banana',productId:'nano-banana',label:'Gemini 앱 이미지 편집',
+    changed:'Gemini 앱에 템플릿 갤러리, 맞춤 스타일, 객체 단위 편집, 투명 배경 생성이 추가됐습니다.',
+    audience:'Gemini 앱 이용자',where:'Gemini 앱',
+    condition:'한 번에 이미지를 최대 4장 만들 수 있고, Google AI Pro·Ultra 구독자는 최대 10장까지 만들 수 있습니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/',reviewedAt:'2026-12-14',previousId:'google-nano-banana-3',order:1
+  },
+  'google-gemini-transcribe-1': {
+    product:'Gemini 오디오 모델',productId:'gemini-transcribe',label:'Transcribe 1 공개',
+    changed:'실시간용 Gemini Transcribe Live 1과 긴 녹음용 Gemini Transcribe 1을 공개했고, 맞춤 용어를 최대 1,000개 추가할 수 있습니다.',
+    audience:'개발자·기업',where:'Google AI Studio·Gemini API',
+    condition:'Live 1은 88개 언어의 실시간 스트리밍, Transcribe 1은 93개 언어와 최대 8시간 길이 녹음을 지원합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/',reviewedAt:'2026-12-14'
+  },
+  'google-gemini-chrome-skills-update': {
+    product:'Chrome의 Gemini',productId:'gemini-in-chrome',label:'스킬 3종 업데이트',
+    changed:'스킬에 참고 파일을 붙이고, Gemini와 대화하며 스킬을 만들며, 상황에 맞는 스킬이 자동으로 적용됩니다.',
+    audience:'Chrome의 Gemini 이용자',where:'Chrome 데스크톱',
+    condition:'Chrome의 Gemini를 지원하는 모든 지역과 언어에서 순차 제공됩니다. 메일 전송 같은 민감한 작업은 확인을 거칩니다.',
+    status:'available',sourceUrl:'https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/',reviewedAt:'2026-12-14'
+  },
+  'google-connected-apps': {
+    product:'Connected Apps',productId:'google-connected-apps',label:'Gemini 연동 앱 추가',
+    changed:'Any.do, ReadAI, GoDaddy, Realtor.com, Calm, Cost Plus Drugs 등 새 연동 앱을 Gemini에 연결할 수 있습니다.',
+    audience:'Gemini 이용자',where:'Gemini 설정 또는 대화 중 @ 멘션',
+    condition:'오늘부터 제공을 시작했고, Apple Health 등 건강 앱 연동은 Gemini 앱과 검색에서 곧 제공될 예정입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/',reviewedAt:'2026-12-14'
+  },
 };
 
 export const AVAILABILITY_NAME = {available:'제공 중',preview:'프리뷰',limited:'제한 공개',deprecated:'이전 필요'} as const;
