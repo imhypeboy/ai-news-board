@@ -55,7 +55,7 @@
 /* 조작부: 어두운 무대 위 유리 버튼 (밝은 테두리 = 빛을 받는 재질의 윗면) */
 .site .hero-arrows { display: flex; align-items: center; color: white; font-variant-numeric: tabular-nums; flex-shrink: 0; gap: 12px; }
 .site .hero-arrows button {
-  display: inline-grid; place-items: center; width: 56px; height: 56px; padding: 0;
+  display: inline-grid; place-items: center; width: 48px; height: 48px; padding: 0;
   border: 1px solid rgba(255, 255, 255, .32); border-radius: 50%;
   background: rgba(255, 255, 255, .12); -webkit-backdrop-filter: blur(16px) saturate(160%); backdrop-filter: blur(16px) saturate(160%);
   color: var(--hero-ink);
@@ -65,14 +65,17 @@
 .site .hero-arrows button:focus-visible { outline: 2px solid var(--hero-ink); outline-offset: 3px; }
 
 /* 카드 줄: 무대 아래 끝에 걸쳐 놓임. 첫 카드는 본문 왼쪽 선에 맞춤 */
+.site .hero-window {
+  position: relative; margin: -160px calc(50% - 50vw) 0;
+  overflow: clip; touch-action: pan-y pinch-zoom;
+}
 .site .hero-strip {
   position: relative; display: flex; align-items: stretch; gap: 24px;
-  margin: -160px calc(50% - 50vw) 0; padding: 0 var(--hero-inset) 24px;
-  list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--hero-inset);
-  scrollbar-width: none; overscroll-behavior-x: contain;
+  width: max-content; margin: 0; padding: 0 min(300px, var(--hero-inset)) 32px;
+  list-style: none;
 }
-.site .hero-strip::-webkit-scrollbar { display: none; }
-.site .hero-strip > li { display: flex; flex: 0 0 auto; scroll-snap-align: start; padding: 8px 0 16px; }
+
+.site .hero-strip > li { display: flex; flex: 0 0 auto; padding: 8px 0 16px; }
 .site .hero-card {
   --v1: #2a3046; --v2: #5d6684; --v3: #b9bfd2;
   position: relative; display: flex; flex-direction: column; width: 314px; min-height: 364px; padding: 0; overflow: hidden;
@@ -150,12 +153,13 @@
   .site .hero-arrows { gap: 8px; width: 100%; }
   .site .hero-arrows span { margin-right: auto; }
   .site .hero-arrows button { width: 44px; height: 44px; }
-  .site .hero-strip { gap: 16px; margin-top: -128px; }
+  .site .hero-window { margin-top: -128px; }
+  .site .hero-strip { gap: 20px; }
   .site .hero-card { width: min(76vw, 280px); min-height: 350px; }
 }
 
 /* 제목과 건수 한 줄 */
-.site .updates.section { padding-top: 48px; }
+.site .updates.section { padding-top: 12px; scroll-margin-top: -12px; }
 .site .updates .board-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-bottom: 16px; }
 .site .updates .board-head .sig-title-short { font-size: 1.25rem; font-weight: 700; letter-spacing: -.2px; }
 .site .updates .board-head .result-count { display: block; min-height: 0; margin: 0; font-size: .875rem; color: var(--muted); }
@@ -220,7 +224,7 @@
   .site .updates .company-tabs { margin-bottom: 8px; }
 }
 @media (max-width: 700px) {
-  .site .updates.section { padding-top: 32px; }
+  .site .updates.section { padding-top: 8px; scroll-margin-top: -20px; }
   /* 초기화가 없을 때는 검색이 줄 끝까지 */
   .site .updates .filters > .search:last-child { grid-column: 1 / -1; width: auto; }
 }
@@ -310,4 +314,31 @@ body { overflow-x: clip; }
 @media (max-width: 700px) {
   .site .header-start { gap: 12px; }
   .site .header { flex-wrap: nowrap; }
+}
+
+.site .hero-arrows > span { font-size: .875rem; color: var(--hero-ink-2); }
+.site .hero-card { user-select: none; }
+.site .updates .board-head { margin-bottom: 6px; }
+@media (max-width: 540px) {
+  .site .sig-scopes, .site .updates .company-tabs {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%;
+  }
+  .site .sig-scopes button, .site .updates .company-tabs button { padding: 0 2px; font-size: .8125rem; }
+  .site .mobile-filter-toggle { padding-inline: 10px; }
+  .site .updates .filters input { font-size: 1rem; }
+}
+@media (max-width: 959px) {
+  /* 탭으로 선택한 열만 보이게 해 옆 열의 글자가 잘리지 않도록 합니다. */
+  .site .sig-canvas { container-type: inline-size; }
+  .site .sig-grid { --sig-col: 100cqi; --sig-gap: 40px; }
+  .site .sig-card { padding-inline: 16px; }
+  .site .updates .reading-tabs button { padding-inline: 10px; }
+}
+@media (max-width: 374px) {
+  .site .updates .reading-tabs button { min-width: 44px; padding-inline: 6px; font-size: .8125rem; }
+  .site .mobile-filter-toggle { padding-inline: 8px; font-size: .8125rem; }
+}
+@media (max-width: 959px) {
+  .site .sig-cause::before, .site .sig-cause::after,
+  .site .sig-card-cell::before, .site .sig-card-cell::after { display: none; }
 }
