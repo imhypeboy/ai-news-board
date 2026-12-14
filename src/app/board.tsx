@@ -218,8 +218,8 @@ export default function Board({items, statuses, sourceNames, today, now, initial
         <div className="result-count" aria-live="polite">{mode === 'new' ? '새 소식' : PERIOD_NAME[period] ?? '전체 기간'} · {view === 'flow' ? '변화 ' : ''}{filtered.length}건</div>
       </div>
       <p className="board-context">{view === 'flow'
-        ? `제품별로 정리한 주요 발표입니다.${latestChange ? ' 수록된 최신 발표일 ' + latestChange.replace(/-/g, '.') : ''}`
-        : `공식 발표를 최신순으로 보여줍니다.${collected ? ' 최근 수집 ' + new Date(Date.parse(collected) + 9 * 3600000).toISOString().slice(0,16).replace('T',' ').replace(/-/g, '.') + ' (KST)' : ''}`}</p>
+        ? `제품별 주요 발표${latestChange ? ' · 최신 ' + latestChange.replace(/-/g, '.') : ''}`
+        : `최신순${collected ? ' · 수집 ' + new Date(Date.parse(collected) + 9 * 3600000).toISOString().slice(5,16).replace('T',' ').replace(/-/g, '.') + ' (KST)' : ''}`}</p>
       <div className="board-tools">
       <div className="reading-toolbar">
         <div className="reading-tabs" role="group" aria-label="읽기 필터">
@@ -230,7 +230,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
           </button>)}
         </div>
         <button className="mobile-filter-toggle" aria-expanded={filtersOpen} aria-controls="board-filters"
-          onClick={() => setFiltersOpen(open => !open)}>필터{filtersChanged && <><span className="filter-dot" aria-hidden="true"/><span className="sr-only"> 적용 중</span></>}</button>
+          onClick={() => setFiltersOpen(open => !open)}>검색·필터{filtersChanged && <><span className="filter-dot" aria-hidden="true"/><span className="sr-only"> 적용 중</span></>}</button>
       </div>
       <div className="mobile-filter-panel" id="board-filters" data-open={filtersOpen}>
         {view === 'updates' && <div className="company-tabs" role="group" aria-label="기업 필터">
@@ -244,7 +244,7 @@ export default function Board({items, statuses, sourceNames, today, now, initial
           <label><span className="sr-only">주제</span><select value={kind} onChange={e => {clearSelection(); setKind(e.target.value);}}>
             <option value="all">모든 주제</option>{KINDS.map(k => <option key={k} value={k}>{KIND_NAME[k]}</option>)}
           </select></label>
-          <label className="search"><span className="sr-only">업데이트 검색</span><input type="search" value={query} onChange={e => {clearSelection(); setQuery(e.target.value);}} placeholder={view === 'updates' ? '검색' : '업데이트 검색'}/></label>
+          <label className="search"><span className="sr-only">업데이트 검색</span><input type="search" value={query} onChange={e => {clearSelection(); setQuery(e.target.value);}} placeholder="제목·제품 검색"/></label>
           {filtersChanged && <button className="reset" onClick={() => reset()}>초기화</button>}
         </div>
       </div>

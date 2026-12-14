@@ -1,7 +1,8 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef } from 'react';
 import { COMPANY_NAME, KIND_NAME, type Item } from '../lib/types.ts';
+import { useTicker } from './use-ticker';
 import TopicArt from './topic-art';
 import { cardCopy } from '../lib/card-copy.ts';
 import { relativeDay } from './relative-day';
@@ -17,59 +18,11 @@ type Props = {
   onOverChange?: (state: HeroHeader) => void;
 };
 
-function positions(el: HTMLUListElement) {
-  const end = el.scrollWidth - el.clientWidth;
-  const stops = [0];
-  for (const card of Array.from(el.children) as HTMLElement[]) {
-    const left = Math.min(end, card.offsetLeft - (el.children[0] as HTMLElement).offsetLeft);
-    if (left > (stops[stops.length - 1] ?? 0) + 1) stops.push(left);
-  }
-  const current = stops.reduce((best, x, i) =>
-    Math.abs(x - el.scrollLeft) < Math.abs((stops[best] ?? 0) - el.scrollLeft) ? i : best, 0);
-  return {stops, current};
-}
-
-function move(el: HTMLUListElement, direction: number) {
-  const {stops, current} = positions(el);
-  const left = stops[(current + direction + stops.length) % stops.length];
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  el.scrollTo({left, behavior: reduce ? 'instant' : 'smooth'});
-}
-
 export default function NewsTicker({items, today, label, onSelect, onOverChange}: Props) {
-  const strip = useRef<HTMLUListElement>(null);
   const stage = useRef<HTMLDivElement>(null);
-  const [playing, setPlaying] = useState(false);
-  const [held, setHeld] = useState(false);
-  const [hidden, setHidden] = useState(false);
-  const [page, setPage] = useState({index: 1, count: items.length});
-  const many = page.count > 1;
-  const running = many && playing && !held && !hidden;
-
-  useEffect(() => {
-    const el = strip.current;
-    if (!el) return;
-    function sync() {
-      if (!el) return;
-      const {stops, current} = positions(el);
-      setPage(old => old.index === current + 1 && old.count === stops.length ? old : {index: current + 1, count: stops.length});
-    }
-    const observer = new ResizeObserver(sync);
-    observer.observe(el);
-    el.addEventListener('scroll', sync);
-    return () => { observer.disconnect(); el.removeEventListener('scroll', sync); };
-  }, [items.length]);
-
-  useEffect(() => {
-    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const syncMotion = () => setPlaying(!motion.matches);
-    syncMotion();
-    motion.addEventListener('change', syncMotion);
-    const onVisibility = () => setHidden(document.hidden);
-    onVisibility();
-    document.addEventListener('visibilitychange', onVisibility);
-    return () => { motion.removeEventListener('change', syncMotion); document.removeEventListener('visibilitychange', onVisibility); };
-  }, []);
+  const ticker = useTicker(items.length);
+  const {strip, copies, playing, setPlaying, setHeld, step} = ticker;
+  const many = items.length > 1;
 
   // 무대 아래 끝(바탕으로 녹는 부분 제외)이 헤더 아래에 있는 동안은 헤더를 투명하게
   useEffect(() => {
@@ -90,17 +43,31 @@ export default function NewsTicker({items, today, label, onSelect, onOverChange}
     return () => { cancelAnimationFrame(frame); window.removeEventListener('scroll', schedule); window.removeEventListener('resize', schedule); };
   }, [onOverChange]);
 
-  useEffect(() => {
-    const el = strip.current;
-    if (!running || !el) return;
-    const timer = window.setInterval(() => move(el, 1), 6000);
-    return () => window.clearInterval(timer);
-  }, [running]);
-
   if (!items.length) return null;
-  function step(direction: number) {
-    setPlaying(false);
-    if (strip.current) move(strip.current, direction);
+  function card(item: Item, index: number, copy: number) {
+    const {title, caption} = cardCopy(item, label(item));
+    return <li key={copy + item.id} data-original={copy === 0 || undefined} aria-hidden={copy !== 0 || undefined}>
+      <button type="button" className={`hero-card hero-${item.company}`} tabIndex={copy ? -1 : 0}
+        onMouseDown={event => event.preventDefault()}
+        onFocus={event => { if (!copy && event.currentTarget.matches(':focus-visible')) ticker.focus(index); }}
+        onClick={event => {
+          ticker.stop();
+          const original = strip.current?.querySelectorAll<HTMLButtonElement>('[data-original] button')[index];
+          onSelect(item, original ?? event.currentTarget);
+        }}>
+        <span className="hero-visual">
+          <TopicArt item={item}/>
+          <span className="hero-mark">{COMPANY_NAME[item.company]}</span>
+          <span className="hero-text">{title}</span>
+        </span>
+        <span className="hero-body">
+          <span className="hero-meta"><span>{KIND_NAME[item.kind]}</span>
+            <time dateTime={item.date}>{relativeDay(item.date, today)}</time>
+          </span>
+          <span className="hero-caption" lang={/[가-힣]/.test(caption) ? 'ko' : 'en'}>{caption}</span>
+        </span>
+      </button>
+    </li>;
   }
 
   return <section className="hero" aria-labelledby="hero-title">
@@ -112,45 +79,41 @@ export default function NewsTicker({items, today, label, onSelect, onOverChange}
         <p className="hero-sub">최근 2주간 주요 공식 발표를 모았습니다.</p>
       </div>
       {many && <div className="hero-arrows">
-        <span aria-label="현재 위치">{page.index} / {page.count}</span>
+        <span>주요 소식 {items.length}건</span>
         <button type="button" className="hero-play" onClick={() => setPlaying(value => !value)}
-          aria-label={playing ? '자동 넘김 멈추기' : '자동 넘김 시작하기'}>{playing ? <PauseIcon/> : <PlayIcon/>}</button>
+          aria-label={playing ? '자동 이동 멈추기' : '자동 이동 시작하기'}>{playing ? <PauseIcon/> : <PlayIcon/>}</button>
         <button type="button" className="hero-step" onClick={() => step(-1)} aria-label="이전 소식"><ArrowIcon back/></button>
         <button type="button" className="hero-step" onClick={() => step(1)} aria-label="다음 소식"><ArrowIcon/></button>
       </div>}
     </div>
     </div>
-    <ul className="hero-strip" ref={strip} aria-label="주요 공식 발표"
+    <div className="hero-window"
       onPointerEnter={event => { if (event.pointerType === 'mouse') setHeld(true); }}
-      onPointerLeave={() => setHeld(false)} onFocus={() => setPlaying(false)}
-      onTouchStart={() => setPlaying(false)} onWheel={event => { if (event.deltaX) setPlaying(false); }}
-      onKeyDown={event => {
-        if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
-        const button = event.target as HTMLButtonElement;
-        const card = button.closest('li');
-        const next = event.key === 'ArrowLeft' ? card?.previousElementSibling : card?.nextElementSibling;
-        next?.querySelector('button')?.focus();
-        event.preventDefault();
-      }}>
-      {items.map(item => {
-        const {title, caption} = cardCopy(item, label(item));
-        return <li key={item.id}>
-          <button type="button" className={`hero-card hero-${item.company}`} onClick={event => {setPlaying(false); onSelect(item, event.currentTarget);}}>
-            <span className="hero-visual">
-              <TopicArt item={item}/>
-              <span className="hero-mark">{COMPANY_NAME[item.company]}</span>
-              <span className="hero-text">{title}</span>
-            </span>
-            <span className="hero-body">
-              <span className="hero-meta"><span>{KIND_NAME[item.kind]}</span>
-                <time dateTime={item.date}>{relativeDay(item.date, today)}</time>
-              </span>
-              <span className="hero-caption" lang={/[가-힣]/.test(caption) ? 'ko' : 'en'}>{caption}</span>
-            </span>
-          </button>
-        </li>;
-      })}
-    </ul>
+      onPointerLeave={() => setHeld(false)}
+      onTouchStart={event => {
+        const point = event.touches[0];
+        if (point) ticker.start(point.clientX, point.clientY);
+      }}
+      onTouchMove={event => {
+        const point = event.touches[0];
+        if (point && event.touches.length === 1) ticker.drag(point.clientX, point.clientY);
+      }}
+      onTouchEnd={ticker.end} onTouchCancel={ticker.end}
+      onWheel={event => { if (Math.abs(event.deltaX) > Math.abs(event.deltaY)) ticker.wheel(event.deltaX); }}>
+      <ul className="hero-strip" ref={strip} aria-label="주요 공식 발표"
+        onKeyDown={event => {
+          if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+          const buttons = Array.from(event.currentTarget.querySelectorAll<HTMLButtonElement>('[data-original] button'));
+          const index = buttons.indexOf(event.target as HTMLButtonElement);
+          const direction = event.key === 'ArrowLeft' ? -1 : 1;
+          buttons[(index + direction + buttons.length) % buttons.length]?.focus({preventScroll: true});
+          event.preventDefault();
+        }}>
+        {copies > 0 && card(items[items.length - 1]!, items.length - 1, -1)}
+        {items.map((item, i) => card(item, i, 0))}
+        {Array.from({length: copies}, (_, n) => items.map((item, i) => card(item, i, n + 1)))}
+      </ul>
+    </div>
   </section>;
 }
 
