@@ -1308,5 +1308,110 @@
     "text": "Anthropic과 OpenAI가 미공개 모델을 시험하다 인터넷 암호 일부의 수학적 약점을 각자 발견했고, 미국 정부에 알렸다고 공동 성명을 냈습니다.",
     "basis": "article",
     "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  "openai-introducing-gpt-6-3-astra": {
+    "text": "어려운 작업용 새 주력 모델 GPT‑6.3 Astra를 출시했습니다. 코딩·시각 디자인·전문 업무에 강점이 있고, 처음으로 영상과 소리를 직접 인식하며 ChatGPT Plus·Pro·Business 사용량을 GPT‑6.2 Astra의 3배로 늘렸습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+  "google-nano-banana-trends-2026": {
+    "text": "올해 Gemini에서 인기를 끈 Nano Banana 활용 사례 14가지를 소개했습니다. 색 보정, 미니어처 세계, 풍선 글자 타이포그래피 등이 포함됩니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/"
+  },
+  "openai-investing-in-san-francisco-housing": {
+    "text": "샌프란시스코 주택 공급을 위해 SF Housing Catalyst Fund에 최대 1억 달러의 대출을 약속했습니다. 첫 투자로 Treasure Island의 고령자용 저렴한 주택 건설에 3,000만 달러를 지원합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/investing-in-san-francisco-housing"
+  },
+  "google-gemini-transcribe-1": {
+    "text": "음성을 글로 바꾸는 새 모델 Gemini Transcribe Live 1과 Gemini Transcribe 1을 공개했습니다. 실시간 통화·음성 에이전트용과 최대 8시간 녹음용으로 나뉘며 Google AI Studio와 Gemini API에서 쓸 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  },
+  "google-gemini-chrome-skills-update": {
+    "text": "Chrome의 Gemini 스킬에 참고 파일 추가, Gemini와 대화로 스킬 만들기, 알맞은 스킬 자동 적용의 세 가지 개선을 순차적으로 제공합니다. 저장 전에 VirusTotal로 악성 여부를 검사합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+  },
+  "google-connected-apps": {
+    "text": "Gemini에 Any.do, ReadAI, GoDaddy, Realtor.com, Calm 등 새 연동 앱을 추가했습니다. 지금까지 70개 넘는 연동 앱이 나왔고, Apple Health 등 건강 앱 연결은 곧 제공됩니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+  },
+  "openai-honoring-human-rights-defenders": {
+    "text": "세계 인권의 날을 맞아 AI를 쓰기로 한 인권 활동가를 위한 자료를 공개했습니다. 활동가들과 AI가 활동에 주는 영향과 필요한 점을 직접 듣고 있다고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders"
+  },
+  "openai-violence-interventions-in-chatgpt": {
+    "text": "ChatGPT에서 폭력 관련 위험이 커질 때 더 일찍 개입하는 방식을 공개했습니다. 대화 중 경고, 우려되는 대화 종료, 경우에 따라 계정 접근 일시 중지가 포함되며 Moonshot과 협력합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt"
+  },
+  "openai-reconstructing-molecular-structures-with-ai": {
+    "text": "극저온 전자현미경 데이터에서 분자 구조를 복원하는 벤치마크 CryoAnalysisBench를 공개했습니다. GPT‑6.2 Astra가 전문가와 견줄 만한 결과를 보였다고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+  },
+  "anthropic-risk-report-updates": {
+    "text": "8월 위험 보고서의 정렬 및 AI 연구개발 위험 평가를 갱신했습니다. 새 내부 모델을 반영해 정렬 실패에 따른 파국적 위험을 “낮음”으로 보며 8월보다 높아졌다고 평가했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  "google-wedding-planning-gemini": {
+    "text": "Gemini로 결혼 준비의 번거로운 일을 덜어 주는 7가지 방법을 소개했습니다. 분위기 보드, 예식장 탐색, 업체 계약서 분석, 예산 정리, 좌석표 만들기 등이 포함됩니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/"
+  },
+  "google-cancer-research-uk-fellowship": {
+    "text": "Google DeepMind가 Cancer Research UK Scotland Institute에서 진행하는 3년 과정의 독립 박사후 연구 펠로십을 지원합니다. 연구 데이터를 하나로 모으는 에이전트 도구를 만드는 것이 목표입니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/"
+  },
+  "google-ai-planet-accelerator-demo-day-2026": {
+    "text": "아시아·태평양 첫 Google DeepMind Accelerator: AI for the Planet의 16개 팀이 싱가포르 Demo Day에서 성과를 발표했습니다. AlphaFold와 Gemini로 기후·자연 문제를 다룹니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/"
+  },
+  "google-google-ai-ultra-eligible-coding-agents": {
+    "text": "Google AI Ultra 구독자가 Amp, OpenCode, Pi 등 외부 코딩 에이전트에서 Gemini 4 모델을 쓸 수 있는 시범 운영을 시작했습니다. 별도의 월간 사용량이 제공됩니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+  },
+  "openai-how-much-water-and-electricity-does-ai-use": {
+    "text": "AI가 질문 하나에 쓰는 물과 전력이 얼마인지 다룬 보고서를 공개했습니다. 연구마다 측정 범위가 달라 추정치가 크게 차이 난다는 점을 설명합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  "openai-vulnerability-response-with-ai": {
+    "text": "소프트웨어의 심각한 취약점에 대한 공동 대응을 확대하고 있다고 밝혔습니다. 취약점 보고서를 받은 엔지니어도 Codex를 연구자만큼 유용하게 쓰도록 돕겠다는 내용입니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai"
+  },
+  "google-google-flow-nano-banana-3": {
+    "text": "Google Flow에 Nano Banana 3와 새 이미지 편집기, 이미지 편집용 Flow Tools를 추가했습니다. 참고 이미지 최대 14장, 스타일 팩, 투명 배경 PNG, 레이어 분리를 지원합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+  },
+  "google-nano-banana-3-gemini-app": {
+    "text": "Gemini 앱에 새 이미지 모델 Nano Banana 3와 새 갤러리, 맞춤 스타일을 도입했습니다. 특정 물체만 정밀하게 고칠 수 있고, 한 번에 최대 4장(AI Pro·Ultra는 10장)을 만들 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+  },
+  "google-nano-banana-3": {
+    "text": "가장 정밀한 이미지 모델 Nano Banana 3를 공개했습니다. 이미지 속 물체를 골라 고치고, 투명 배경과 레이어 분리, 여러 번 수정해도 유지되는 캐릭터 일관성을 지원합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+  },
+  "openai-millennium-expands-openai-access": {
+    "text": "글로벌 대체투자 회사 Millennium이 ChatGPT, Codex와 OpenAI의 전문 지원을 확대하는 다년 계약을 맺었습니다. OpenAI 엔지니어가 업무 적용을 계속 돕습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/millennium-expands-openai-access"
+  },
+  "google-kaggle-ai-evaluation-intensive-course-january-2027": {
+    "text": "Google과 Kaggle이 2027년 1월 25~29일 무료 5일 과정 AI Evaluation Intensive를 엽니다. 개발자가 AI 에이전트를 평가하는 반복 가능한 테스트를 만드는 방법을 다루며 등록을 받고 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
   }
 }
