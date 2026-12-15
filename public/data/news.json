@@ -1,5 +1,95 @@
 [
  {
+  "id": "google-ai-science-research-december-2026",
+  "company": "google",
+  "title": "How scientists really use AI, according to new data",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+  "date": "2026-12-16",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "openai-enterprise-ai-in-2027",
+  "company": "openai",
+  "title": "AI use is accelerating. So is the gap between companies.",
+  "url": "https://openai.com/index/enterprise-ai-in-2027",
+  "date": "2026-12-15",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-is-insurance-the-answer",
+  "company": "openai",
+  "title": "Is insurance the answer?",
+  "url": "https://openai.com/index/is-insurance-the-answer",
+  "date": "2026-12-15",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-meet-skydive",
+  "company": "openai",
+  "title": "Meet Skydive",
+  "url": "https://openai.com/index/meet-skydive",
+  "date": "2026-12-15",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-new-gemini-agent",
+  "company": "google",
+  "title": "Meet the new Gemini agent, built to stay steps ahead",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+  "date": "2026-12-15",
+  "kind": "model",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-new-gemini-live-agent",
+  "company": "google",
+  "title": "The biggest upgrade to Gemini Live yet",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+  "date": "2026-12-15",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "openai-preserving-human-understanding",
+  "company": "openai",
+  "title": "Preserving human understanding in the age of superintelligence",
+  "url": "https://openai.com/index/preserving-human-understanding",
+  "date": "2026-12-14",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "xai-ramp-limits",
+  "company": "xai",
+  "title": "Ramp limits",
+  "url": "https://docs.x.ai/docs/release-notes#ramp-limits",
+  "date": "2026-12-14",
+  "kind": "feature",
+  "source": "xai-release-notes",
+  "summary": null
+ },
+ {
+  "id": "deepseek-2026-12-14-deepseek-v41-flash-1214-update",
+  "company": "deepseek",
+  "title": "DeepSeek-V4.1-Flash-1214 Update",
+  "url": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update",
+  "date": "2026-12-14",
+  "kind": "model",
+  "source": "deepseek-updates",
+  "summary": null
+ },
+ {
   "id": "openai-introducing-gpt-6-3-astra",
   "company": "openai",
   "title": "Introducing GPT‑6.3 Astra",
@@ -1807,56 +1897,6 @@
   "date": "2026-10-17",
   "kind": "feature",
   "source": "deepseek-updates",
-  "summary": null
- },
- {
-  "id": "openai-introducing-the-rosalind-academic-plan",
-  "company": "openai",
-  "title": "Bringing GPT-Rosalind to academic research labs",
-  "url": "https://openai.com/index/introducing-the-rosalind-academic-plan",
-  "date": "2026-10-16",
-  "kind": "research",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-teaching-students-to-think-and-learn-through-questions",
-  "company": "openai",
-  "title": "Teaching students to think and learn through questions",
-  "url": "https://openai.com/index/teaching-students-to-think-and-learn-through-questions",
-  "date": "2026-10-15",
-  "kind": "company",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "anthropic-an-update-on-independent-evaluators",
-  "company": "anthropic",
-  "title": "An update on independent evaluators",
-  "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
-  "date": "2026-10-15",
-  "kind": "policy",
-  "source": "anthropic-news",
-  "summary": null
- },
- {
-  "id": "google-universal-cart-launch",
-  "company": "google",
-  "title": "An intelligent new shopping cart",
-  "url": "https://blog.google/products-and-platforms/products/shopping/universal-cart-launch/",
-  "date": "2026-10-15",
-  "kind": "feature",
-  "source": "google-gemini",
-  "summary": null
- },
- {
-  "id": "google-synthid-time-best-inventions",
-  "company": "google",
-  "title": "TIME has named Google SynthID one of the Best Inventions of 2026.",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synthid-time-best-inventions/",
-  "date": "2026-10-15",
-  "kind": "research",
-  "source": "google-deepmind",
   "summary": null
  }
 ]
