@@ -17,6 +17,30 @@ export interface ChangeDetail {
 
 /** Editorial facts checked against the linked official announcement. No inferred benchmark scores. */
 export const changes:Record<string,ChangeDetail> = {
+  'openai-meet-skydive': {
+    product:'ChatGPT',productId:'chatgpt',label:'Skydive 공개',
+    changed:'말이나 글로 지시하면 컴퓨터에서 작업을 실행합니다.',
+    audience:'Pro 및 Business Premium 사용자',where:'macOS용 ChatGPT 데스크톱 앱',condition:'Business Premium은 전 세계에, Pro는 유럽경제지역·영국·스위스를 제외한 지역에 순차 제공합니다.',
+    status:'limited',sourceUrl:'https://openai.com/index/meet-skydive',reviewedAt:'2026-12-16'
+  },
+  'google-new-gemini-agent': {
+    product:'Gemini 앱',productId:'gemini-app',label:'새 에이전트 제공',
+    changed:'여러 기기에서 음성과 텍스트로 대화를 이어가며 작업을 맡길 수 있습니다.',
+    audience:'한국·미국·캐나다·호주의 이용 자격을 갖춘 사용자',where:'Android·iOS·웹·macOS·Windows용 Gemini의 Agent 탭',condition:'지원 국가에서 무료로 순차 제공합니다.',
+    status:'limited',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/',reviewedAt:'2026-12-16'
+  },
+  'google-new-gemini-live-agent': {
+    product:'Gemini 앱',productId:'gemini-app',label:'Live 백그라운드 작업',
+    changed:'여러 앱의 작업을 동시에 처리하고 통화 종료 후에도 이어갑니다.',
+    audience:'Gemini Live 사용자',where:'Android 및 iOS용 Gemini 앱의 Live',condition:'Gemini Live 지원 지역에서 70개 이상의 언어로 무료로 순차 제공합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/',reviewedAt:'2026-12-16'
+  },
+  'deepseek-2026-12-14-deepseek-v41-flash-1214-update': {
+    product:'DeepSeek V4.1 Flash',productId:'deepseek-v41-flash',label:'Flash 1214 업데이트',
+    changed:'장시간 이어지는 복잡한 작업에 초점을 맞춰 에이전트 기능을 강화했습니다.',
+    audience:'DeepSeek 사용자와 API 개발자',where:'DeepSeek 웹·앱·API',condition:'API는 기존 요금과 호출 방식을 유지하며 deepseek-flash로 이용합니다.',
+    status:'available',sourceUrl:'https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update',reviewedAt:'2026-12-16'
+  },
   'google-edit-files-directly': {
     product:'Gemini 앱',productId:'gemini-app',label:'파일 직접 편집',
     changed:'대화에서 만든 문서·PDF 등을 미리 보고 직접 수정할 수 있습니다.',
