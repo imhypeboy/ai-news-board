@@ -1,4 +1,49 @@
 {
+  "google-ai-science-research-december-2026": {
+    "text": "Google이 새 데이터를 바탕으로 과학자들이 실제로 AI를 어떻게 활용하는지 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+  },
+  "openai-enterprise-ai-in-2027": {
+    "text": "OpenAI 분석에 따르면 AI 사용량 상위 10% 기업과 중간 수준 기업의 사용량 격차가 2026년 5월 4.9배에서 11월 8.1배로 커졌습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/enterprise-ai-in-2027"
+  },
+  "openai-is-insurance-the-answer": {
+    "text": "OpenAI에 실린 개인 기고문에서 필자는 보험료를 통해 첨단 AI의 위험을 평가하고 안전 투자를 유도하는 방안을 제안합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/is-insurance-the-answer"
+  },
+  "openai-meet-skydive": {
+    "text": "OpenAI가 macOS용 ChatGPT 앱에서 말이나 글로 컴퓨터 작업을 지시하는 Skydive를 선보였습니다. 전 세계 Business Premium 사용자와 일부 지역의 Pro 사용자에게 순차 제공합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/meet-skydive"
+  },
+  "google-new-gemini-agent": {
+    "text": "Google이 한국 등 4개국에서 새 Gemini 에이전트를 무료로 순차 제공합니다. 모바일과 컴퓨터를 오가며 음성과 텍스트로 하나의 대화를 이어갈 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+  },
+  "google-new-gemini-live-agent": {
+    "text": "Gemini Live가 대화 중 여러 앱의 작업을 동시에 처리하고 통화를 종료하거나 화면을 잠근 뒤에도 작업을 이어갑니다. Android와 iOS에서 70개 이상의 언어로 무료 제공됩니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+  },
+  "openai-preserving-human-understanding": {
+    "text": "OpenAI가 AI에 의사결정을 맡길수록 사람이 독립적으로 판단하는 능력이 약해질 위험을 짚고, 인간의 이해력을 유지하고 높이기 위한 연구 방향을 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/preserving-human-understanding"
+  },
+  "xai-ramp-limits": {
+    "text": "xAI가 API 릴리스 노트에서 ‘Ramp limits’ 항목을 안내합니다.",
+    "basis": "title",
+    "sourceUrl": "https://docs.x.ai/docs/release-notes#ramp-limits"
+  },
+  "deepseek-2026-12-14-deepseek-v41-flash-1214-update": {
+    "text": "DeepSeek이 웹과 앱, API에 V4.1-Flash-1214를 적용했습니다. API 호출 방식과 요금은 그대로이며 deepseek-flash로 최신 버전을 사용할 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update"
+  },
   "openai-grid-protectors-program": {
     "text": "전력망에 부담이 커질 때 AI 데이터센터의 전력 사용을 줄이는 Grid Protectors Program을 시작합니다. 지역 가정과 기업의 안정적인 전력 공급을 지원하려는 계획입니다.",
     "basis": "article",
