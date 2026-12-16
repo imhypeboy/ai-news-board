@@ -1,9 +1,79 @@
 [
  {
+  "id": "openai-dynamic-weird-machine-programming",
+  "company": "openai",
+  "title": "Dynamic Weird Machine Programming",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "date": "2026-12-16",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-the-judgement-bubble",
+  "company": "openai",
+  "title": "The judgement bubble",
+  "url": "https://openai.com/index/the-judgement-bubble",
+  "date": "2026-12-16",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-google-flow-agent-preview",
+  "company": "google",
+  "title": "A more helpful creative agent in Google Flow",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "date": "2026-12-16",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-decision-2",
+  "company": "google",
+  "title": "Gemini Decision 2: A frontier decision model",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "date": "2026-12-16",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-4-accelerating-science",
+  "company": "google",
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "date": "2026-12-16",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
   "id": "google-ai-science-research-december-2026",
   "company": "google",
   "title": "How scientists really use AI, according to new data",
   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+  "date": "2026-12-16",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "google-introducing-lyria-4",
+  "company": "google",
+  "title": "Introducing Lyria 4 in Google Flow Music",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+  "date": "2026-12-16",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "google-lyria-4",
+  "company": "google",
+  "title": "Lyria 4: Evolving music generation into co-production",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
   "date": "2026-12-16",
   "kind": "research",
   "source": "google-deepmind",
@@ -37,6 +107,26 @@
   "date": "2026-12-15",
   "kind": "feature",
   "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-disrupting-deceptive-recruitment-russia",
+  "company": "anthropic",
+  "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+  "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "date": "2026-12-15",
+  "kind": "policy",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-policy-principles-embedded-evaluators",
+  "company": "anthropic",
+  "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+  "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+  "date": "2026-12-15",
+  "kind": "policy",
+  "source": "anthropic-news",
   "summary": null
  },
  {
