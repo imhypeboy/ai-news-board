@@ -17,6 +17,18 @@ export interface ChangeDetail {
 
 /** Editorial facts checked against the linked official announcement. No inferred benchmark scores. */
 export const changes:Record<string,ChangeDetail> = {
+  'google-google-flow-agent-preview': {
+    product:'Google Flow',productId:'google-flow',label:'제작 에이전트 사전 공개',
+    changed:'제작 계획을 세우고 시각 자료와 내레이션, 음악을 만드는 작업을 이어서 처리합니다.',
+    audience:'사전 이용 대상인 만 18세 이상 Google AI Ultra 구독자',where:'Google Flow 데스크톱 웹',condition:'대상자는 자동 등록되며 설정에서 기존 Flow로 돌아갈 수 있습니다.',
+    status:'preview',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/',reviewedAt:'2026-12-17'
+  },
+  'google-gemini-decision-2': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Gemini Decision 2 공개',
+    changed:'여러 형식의 입력을 바탕으로 고정된 질문의 선택지별 확률을 한 번에 반환합니다.',
+    audience:'Gemini Decisions API 개발자',where:'Google AI Studio 및 Gemini Decisions API',condition:'모델 코드는 gemini-decision-2입니다. 입력 토큰 100만 개당 0.10달러이며 출력은 무료입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/',reviewedAt:'2026-12-17'
+  },
   'google-edit-files-directly': {
     product:'Gemini 앱',productId:'gemini-app',label:'파일 직접 편집',
     changed:'대화에서 만든 문서·PDF 등을 미리 보고 직접 수정할 수 있습니다.',
