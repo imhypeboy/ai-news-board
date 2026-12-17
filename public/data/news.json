@@ -1,5 +1,25 @@
 [
  {
+  "id": "google-gemini-titanium-frontier-cyber-defense",
+  "company": "google",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "date": "2026-12-17",
+  "kind": "policy",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-live-duplex-1",
+  "company": "google",
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "date": "2026-12-17",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
   "id": "openai-dynamic-weird-machine-programming",
   "company": "openai",
   "title": "Dynamic Weird Machine Programming",
@@ -17,6 +37,16 @@
   "date": "2026-12-16",
   "kind": "company",
   "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-model-hardware-standard-arm",
+  "company": "anthropic",
+  "title": "Advancing the Model Hardware Standard with Arm",
+  "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+  "date": "2026-12-16",
+  "kind": "feature",
+  "source": "anthropic-news",
   "summary": null
  },
  {
@@ -1967,26 +1997,6 @@
   "date": "2026-10-18",
   "kind": "company",
   "source": "anthropic-news",
-  "summary": null
- },
- {
-  "id": "deepseek-2026-10-17-deepseek-v41-flash-1017-update",
-  "company": "deepseek",
-  "title": "DeepSeek-V4.1-Flash-1017 Update",
-  "url": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-1017-update",
-  "date": "2026-10-17",
-  "kind": "model",
-  "source": "deepseek-updates",
-  "summary": null
- },
- {
-  "id": "deepseek-2026-10-17-opening-up-the-in-house-search-api",
-  "company": "deepseek",
-  "title": "Opening up the in-house search API",
-  "url": "https://api-docs.deepseek.com/updates#opening-up-the-in-house-search-api",
-  "date": "2026-10-17",
-  "kind": "feature",
-  "source": "deepseek-updates",
   "summary": null
  }
 ]
