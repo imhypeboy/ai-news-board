@@ -5,7 +5,20 @@ import { readFileSync } from 'node:fs';
 
 const MIN_DAYS = Number(process.argv[2] ?? 7);
 /** 예외: "이름@버전": "이유" */
-const ALLOW = {};
+// Next 16.5.2 보안 릴리스의 공식 패키지만 허용한다. 7일 경과 뒤 이 목록은 제거할 수 있다.
+const NEXT_SECURITY_16_5_2 = '공식 보안 릴리스: https://github.com/vercel/next.js/releases/tag/v16.5.2';
+const ALLOW = {
+  'next@16.5.2': NEXT_SECURITY_16_5_2,
+  '@next/env@16.5.2': NEXT_SECURITY_16_5_2,
+  '@next/swc-darwin-arm64@16.5.2': NEXT_SECURITY_16_5_2,
+  '@next/swc-darwin-x64@16.5.2': NEXT_SECURITY_16_5_2,
+  '@next/swc-linux-arm64-gnu@16.5.2': NEXT_SECURITY_16_5_2,
+  '@next/swc-linux-arm64-musl@16.5.2': NEXT_SECURITY_16_5_2,
+  '@next/swc-linux-x64-gnu@16.5.2': NEXT_SECURITY_16_5_2,
+  '@next/swc-linux-x64-musl@16.5.2': NEXT_SECURITY_16_5_2,
+  '@next/swc-win32-arm64-msvc@16.5.2': NEXT_SECURITY_16_5_2,
+  '@next/swc-win32-x64-msvc@16.5.2': NEXT_SECURITY_16_5_2,
+};
 
 const lock = JSON.parse(readFileSync(new URL('../package-lock.json', import.meta.url), 'utf8'));
 const pkgs = new Map();
