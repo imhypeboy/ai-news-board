@@ -17,6 +17,30 @@ export interface ChangeDetail {
 
 /** Editorial facts checked against the linked official announcement. No inferred benchmark scores. */
 export const changes:Record<string,ChangeDetail> = {
+  'openai-meet-skydive': {
+    product:'ChatGPT',productId:'chatgpt',label:'Skydive 공개',
+    changed:'말이나 글로 지시하면 컴퓨터에서 작업을 실행합니다.',
+    audience:'Pro 및 Business Premium 사용자',where:'macOS용 ChatGPT 데스크톱 앱',condition:'Business Premium은 전 세계에, Pro는 유럽경제지역·영국·스위스를 제외한 지역에 순차 제공합니다.',
+    status:'limited',sourceUrl:'https://openai.com/index/meet-skydive',reviewedAt:'2026-12-16'
+  },
+  'google-new-gemini-agent': {
+    product:'Gemini 앱',productId:'gemini-app',label:'새 에이전트 제공',
+    changed:'여러 기기에서 음성과 텍스트로 대화를 이어가며 작업을 맡길 수 있습니다.',
+    audience:'한국·미국·캐나다·호주의 이용 자격을 갖춘 사용자',where:'Android·iOS·웹·macOS·Windows용 Gemini의 Agent 탭',condition:'지원 국가에서 무료로 순차 제공합니다.',
+    status:'limited',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/',reviewedAt:'2026-12-16'
+  },
+  'google-new-gemini-live-agent': {
+    product:'Gemini 앱',productId:'gemini-app',label:'Live 백그라운드 작업',
+    changed:'여러 앱의 작업을 동시에 처리하고 통화 종료 후에도 이어갑니다.',
+    audience:'Gemini Live 사용자',where:'Android 및 iOS용 Gemini 앱의 Live',condition:'Gemini Live 지원 지역에서 70개 이상의 언어로 무료로 순차 제공합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/',reviewedAt:'2026-12-16'
+  },
+  'deepseek-2026-12-14-deepseek-v41-flash-1214-update': {
+    product:'DeepSeek V4.1 Flash',productId:'deepseek-v41-flash',label:'Flash 1214 업데이트',
+    changed:'장시간 이어지는 복잡한 작업에 초점을 맞춰 에이전트 기능을 강화했습니다.',
+    audience:'DeepSeek 사용자와 API 개발자',where:'DeepSeek 웹·앱·API',condition:'API는 기존 요금과 호출 방식을 유지하며 deepseek-flash로 이용합니다.',
+    status:'available',sourceUrl:'https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update',reviewedAt:'2026-12-16'
+  },
   'google-edit-files-directly': {
     product:'Gemini 앱',productId:'gemini-app',label:'파일 직접 편집',
     changed:'대화에서 만든 문서·PDF 등을 미리 보고 직접 수정할 수 있습니다.',
@@ -394,6 +418,27 @@ export const changes:Record<string,ChangeDetail> = {
     audience:'Family Link를 쓰는 부모',where:'Family Link 앱',
     condition:'미국 영어로 먼저 시작하며 더 많은 시장과 언어는 추후 제공 예정입니다.',
     status:'limited',sourceUrl:'https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/',reviewedAt:'2026-12-07'
+  },
+  'google-nano-banana-3': {
+    product:'Nano Banana',productId:'nano-banana',label:'Nano Banana 3 공개',
+    changed:'개체 선택 편집, 레이어 분리, 투명 배경을 지원하는 이미지 모델 Nano Banana 3를 공개했습니다.',
+    audience:'Gemini 이용자·개발자·디자이너',where:'Gemini 앱·Google Flow·Gemini API·Google AI Studio·Adobe·Figma',
+    condition:'Google 도구와 Adobe·Figma에 순차 제공되며, 제품별 이용 조건은 각 안내를 확인해야 합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/',reviewedAt:'2026-12-16'
+  },
+  'google-gemini-transcribe-1': {
+    product:'Gemini 오디오 모델',productId:'gemini-transcribe',label:'Transcribe 1 공개',
+    changed:'실시간 스트리밍용 Gemini Transcribe Live 1과 최대 8시간 녹음용 Gemini Transcribe 1을 공개했습니다.',
+    audience:'개발자·기업',where:'Google AI Studio·Gemini API',
+    condition:'용어 최대 1,000개를 추가할 수 있습니다. Gemini 앱과 YouTube에도 순차 적용됩니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/',reviewedAt:'2026-12-16'
+  },
+  'google-connected-apps': {
+    product:'Gemini 앱',productId:'gemini-app',label:'연결 앱 추가',
+    changed:'Any.do, ReadAI, GoDaddy, Realtor.com, Calm 등 새 연결 앱을 Gemini에서 쓸 수 있게 됐습니다.',
+    audience:'Gemini 앱 이용자',where:'Gemini 설정 또는 대화에서 @ 멘션',
+    condition:'새 앱은 발표일부터 제공하며 Apple Health 등 건강 앱 연동은 예정입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/',reviewedAt:'2026-12-16'
   },
 };
 
