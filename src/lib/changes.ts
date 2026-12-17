@@ -332,6 +332,18 @@ export const changes:Record<string,ChangeDetail> = {
     condition:'API에서는 gpt-6.1-terra를 사용하며 API 요금이 별도로 적용됩니다.',
     status:'available',sourceUrl:'https://openai.com/index/introducing-gpt-6-1-terra/',reviewedAt:'2026-11-04'
   },
+  'google-gemini-live-duplex-1': {
+    product:'Gemini Live',productId:'gemini-live',label:'Live 1과 Duplex 1 공개',
+    changed:'Duplex 1은 말하면서도 상대의 음성과 영상 변화를 동시에 파악합니다.',
+    audience:'실시간 음성·영상 대화 기능을 개발하는 개발자',where:'Google AI Studio 및 Live Interactions API',condition:'카메라나 화면을 공유하려면 사용자가 접근을 허용해야 합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/',reviewedAt:'2026-12-18'
+  },
+  'anthropic-model-hardware-standard-arm': {
+    product:'Model Hardware Standard',productId:'model-hardware-standard',label:'Arm과 네트워크 기능 공동 개발',
+    changed:'Arm과 함께 네트워크 기능을 개발해 AI 에이전트가 다양한 장비를 공통 인터페이스로 제어하도록 지원합니다.',
+    audience:'연구용 프리뷰에 참여하는 장비 제조사와 연구기관',where:'MHS를 연결한 센서와 로봇 등 물리 장비',condition:'참여 파트너와 시험 중이며 장비별 안전 한도를 적용합니다.',
+    status:'preview',sourceUrl:'https://www.anthropic.com/news/model-hardware-standard-arm',reviewedAt:'2026-12-18'
+  },
   'openai-decisions-api': {
     product:'Decisions API',productId:'decisions-api',label:'판단 API 정식 제공',
     changed:'분류·요청 분기처럼 답의 범위가 정해진 판단을 위한 API가 정식 제공됩니다.',
