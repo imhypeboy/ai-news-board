@@ -1,5 +1,45 @@
 [
  {
+  "id": "openai-global-post-election-report",
+  "company": "openai",
+  "title": "Global post-election report",
+  "url": "https://openai.com/index/global-post-election-report",
+  "date": "2026-12-18",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-research-activation-fund",
+  "company": "google",
+  "title": "A new fund to help scientists validate AI-generated ideas",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+  "date": "2026-12-18",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "google-embeddinggemma-biomed",
+  "company": "google",
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "date": "2026-12-18",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "anthropic-conjectures",
+  "company": "anthropic",
+  "title": "Introducing Claude Conjectures",
+  "url": "https://www.anthropic.com/conjectures",
+  "date": "2026-12-17",
+  "kind": "model",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
   "id": "google-gemini-titanium-frontier-cyber-defense",
   "company": "google",
   "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -17,6 +57,16 @@
   "date": "2026-12-17",
   "kind": "feature",
   "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-ai-creativity-artists-lessons-2026",
+  "company": "google",
+  "title": "What artists taught us about creative tools in 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+  "date": "2026-12-17",
+  "kind": "research",
+  "source": "google-deepmind",
   "summary": null
  },
  {
@@ -1987,16 +2037,6 @@
   "date": "2026-10-19",
   "kind": "research",
   "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "anthropic-public-benefit-fund",
-  "company": "anthropic",
-  "title": "Investing in the public benefit",
-  "url": "https://www.anthropic.com/news/public-benefit-fund",
-  "date": "2026-10-18",
-  "kind": "company",
-  "source": "anthropic-news",
   "summary": null
  }
 ]
