@@ -70,6 +70,16 @@
   "summary": null
  },
  {
+  "id": "anthropic-expanding-safeguards-ai-research",
+  "company": "anthropic",
+  "title": "Expanding our safeguards on AI research",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "date": "2026-12-18",
+  "kind": "research",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
   "id": "google-research-activation-fund",
   "company": "google",
   "title": "A new fund to help scientists validate AI-generated ideas",
@@ -2065,26 +2075,6 @@
   "title": "New Gemini tools for small business owners",
   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners/",
   "date": "2026-10-21",
-  "kind": "feature",
-  "source": "google-gemini",
-  "summary": null
- },
- {
-  "id": "openai-openai-to-acquire-orchestra-bio",
-  "company": "openai",
-  "title": "OpenAI acquires Orchestra Bio",
-  "url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
-  "date": "2026-10-20",
-  "kind": "company",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "google-stylist-outfit-tips-gemini",
-  "company": "google",
-  "title": "4 tips for styling outfits with Gemini",
-  "url": "https://blog.google/products-and-platforms/products/gemini/stylist-outfit-tips-gemini/",
-  "date": "2026-10-20",
   "kind": "feature",
   "source": "google-gemini",
   "summary": null
