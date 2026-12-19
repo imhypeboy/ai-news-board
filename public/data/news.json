@@ -1,11 +1,71 @@
 [
  {
+  "id": "google-2026-google-year-in-review",
+  "company": "google",
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "date": "2026-12-19",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "google-introducing-gemini-helium",
+  "company": "google",
+  "title": "Introducing Gemini Helium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "date": "2026-12-19",
+  "kind": "model",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
   "id": "openai-global-post-election-report",
   "company": "openai",
   "title": "Global post-election report",
   "url": "https://openai.com/index/global-post-election-report",
   "date": "2026-12-18",
   "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-how-we-built-intelligent-ui",
+  "company": "openai",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "date": "2026-12-18",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-introducing-gpt-live-1-2",
+  "company": "openai",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "date": "2026-12-18",
+  "kind": "model",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-market-beyond-your-means",
+  "company": "openai",
+  "title": "Market beyond your means",
+  "url": "https://openai.com/index/market-beyond-your-means",
+  "date": "2026-12-18",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-human-oversight-of-ai-research",
+  "company": "openai",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "url": "https://openai.com/index/human-oversight-of-ai-research",
+  "date": "2026-12-18",
+  "kind": "research",
   "source": "openai-news",
   "summary": null
  },
@@ -2027,16 +2087,6 @@
   "date": "2026-10-20",
   "kind": "feature",
   "source": "google-gemini",
-  "summary": null
- },
- {
-  "id": "openai-low-resource-programming-languages",
-  "company": "openai",
-  "title": "Advancing coding in low‑resource programming languages",
-  "url": "https://openai.com/index/low-resource-programming-languages",
-  "date": "2026-10-19",
-  "kind": "research",
-  "source": "openai-news",
   "summary": null
  }
 ]
