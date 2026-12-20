@@ -157,6 +157,30 @@ export const changes:Record<string,ChangeDetail> = {
     condition:'발표문은 전 세계 적용을 밝혔으며, 구체적 지역·언어 조건은 명시하지 않았습니다.',
     status:'available',sourceUrl:'https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/',reviewedAt:'2026-11-24'
   },
+  'google-introducing-gemini-helium': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Gemini Helium 공개',
+    changed:'다단계 작업을 빠르게 처리하며 API에서 최소 추론 단계를 선택할 수 있습니다.',
+    audience:'개발자와 기업 사용자',where:'Gemini API, Google AI Studio, Google Antigravity 및 일부 Workspace 기능',condition:'Workspace에서는 지원 대상 기업 구독에 한해 순차 제공합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/',reviewedAt:'2026-12-21'
+  },
+  'openai-introducing-gpt-live-1-2': {
+    product:'ChatGPT 음성',productId:'chatgpt-voice',label:'GPT‑Live‑1.2 기본 적용',
+    changed:'대화 중 상대의 말과 카메라 영상 또는 공유 화면을 동시에 처리합니다.',
+    audience:'ChatGPT Plus·Pro·Business·Enterprise 사용자',where:'ChatGPT 음성 대화',condition:'실시간 영상과 화면 공유는 iOS와 Android에서 지원합니다. Free와 Go의 기본 모델은 Quip입니다.',
+    status:'available',sourceUrl:'https://openai.com/index/introducing-gpt-live-1-2',reviewedAt:'2026-12-21'
+  },
+  'openai-market-beyond-your-means': {
+    product:'ChatGPT for Marketing',productId:'chatgpt-for-marketing',label:'Marketing 플러그인 공개',
+    changed:'브랜드 자료와 기존 캠페인을 활용해 새 캠페인을 기획하고 제작하며 성과를 측정합니다.',
+    audience:'마케팅 담당자와 팀',where:'ChatGPT의 Marketing 플러그인과 마케팅 Space',condition:'요금제와 지역, 워크스페이스 설정에 따라 이용 가능 여부가 달라집니다.',
+    status:'limited',sourceUrl:'https://openai.com/index/market-beyond-your-means',reviewedAt:'2026-12-21'
+  },
+  'anthropic-conjectures': {
+    product:'Anthropic Conjectures',productId:'anthropic-conjectures',label:'과학 가설 목록 공개',
+    changed:'Claude와 연구진이 찾은 가설을 공개하고 검증 연구비 신청을 받습니다.',
+    audience:'관련 분야의 전문성을 갖춘 연구자',where:'Anthropic Conjectures 공개 목록',condition:'각 가설에 연결된 양식으로 신청하며 가설당 한 건을 지원합니다.',
+    status:'available',sourceUrl:'https://www.anthropic.com/conjectures',reviewedAt:'2026-12-21'
+  },
   'deepseek-2026-11-13-releasing-the-full-suite-of-application-apis': {
     product:'DeepSeek 애플리케이션 API',productId:'deepseek-application-apis',label:'앱 기능 API 공개',
     changed:'웹 검색·파일 입력·URL 읽기·모델 안전 점검 같은 DeepSeek 앱 기능을 API 매개변수로 쓸 수 있게 됐습니다.',

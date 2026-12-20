@@ -99,6 +99,66 @@
     "basis": "title",
     "sourceUrl": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
   },
+  "google-2026-google-year-in-review": {
+    "text": "Google이 2026년 Gemini 모델과 자체 하드웨어, 과학 연구 도구의 발전을 돌아봅니다. 의료 연구와 재난 경보에 적용한 사례도 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+  },
+  "google-introducing-gemini-helium": {
+    "text": "Google이 대량의 작업을 빠르게 처리하는 Gemini Helium을 공개했습니다. 개발자는 Gemini API에서 최소 추론 단계를 선택해 응답 지연을 줄일 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  "openai-global-post-election-report": {
+    "text": "OpenAI가 2026년 각국 선거에서 유권자에게 정보를 제공하고 AI 악용에 대응한 경험과 선거 보안 담당자를 지원한 사례를 정리했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/global-post-election-report"
+  },
+  "openai-how-we-built-intelligent-ui": {
+    "text": "OpenAI가 질문에 맞춰 답변 화면과 상호작용 방식을 구성하는 ChatGPT의 Intelligent UI를 소개합니다. 새 응답 형식을 지원하기 위해 서버 컴파일러와 기기별 렌더러를 개발했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui"
+  },
+  "openai-introducing-gpt-live-1-2": {
+    "text": "GPT‑Live‑1.2는 말하면서 사용자의 목소리와 실시간 영상을 함께 처리합니다. ChatGPT Plus·Pro·Business·Enterprise의 기본 음성 모델이며 Free와 Go에는 Quip이 기본 적용됩니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2"
+  },
+  "openai-market-beyond-your-means": {
+    "text": "OpenAI가 고객 조사와 브랜드 지침, 과거 캠페인을 바탕으로 마케팅 기획부터 제작과 성과 측정까지 지원하는 ChatGPT용 Marketing 플러그인을 공개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/market-beyond-your-means"
+  },
+  "openai-human-oversight-of-ai-research": {
+    "text": "OpenAI가 AI 연구 과정에서 에이전트가 어떤 중요한 결정을 내리는지, 연구자가 그 결정을 어떻게 감독하고 사용 중인 시스템을 얼마나 이해하는지 조사했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research"
+  },
+  "anthropic-expanding-safeguards-ai-research": {
+    "text": "Anthropic은 다음 Opus 모델부터 대규모 언어 모델의 사전학습에 관한 연구에 Claude를 사용하는 것을 차단할 예정입니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  "google-research-activation-fund": {
+    "text": "Google.org와 Google DeepMind가 과학 연구팀 9곳에 연구비와 컴퓨팅 자원, 고급 AI 모델 이용 기회를 제공합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
+  },
+  "google-embeddinggemma-biomed": {
+    "text": "Google이 생의학 분야를 위한 EmbeddingGemma를 소개합니다.",
+    "basis": "title",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+  },
+  "anthropic-conjectures": {
+    "text": "Anthropic이 Claude로 공개 과학 데이터를 분석해 찾은 생물학 가설을 목록으로 공개했습니다. 연구자들이 가설을 검증할 수 있도록 총 1억 달러까지 지원합니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/conjectures"
+  },
+  "google-ai-creativity-artists-lessons-2026": {
+    "text": "Google이 영화 제작자와 음악가, 박물관 큐레이터 등과 협업한 경험을 공유합니다. 창작자의 화풍을 유지하며 손그림을 애니메이션으로 만든 사례 등을 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+  },
   "google-gemini-4-argon-in-action": {
     "text": "Gemini 4 Argon을 활용하는 8가지 사례를 소개합니다.",
     "basis": "title",
