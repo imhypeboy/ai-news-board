@@ -149,6 +149,51 @@
     "basis": "title",
     "sourceUrl": "https://openai.com/index/introducing-gpt-6-1-terra"
   },
+  "google-google-ai-tips-2026": {
+    "text": "Google이 여행 계획부터 앱 제작까지 Gemini와 Google 검색 등을 활용하는 요령과 프롬프트 70가지를 정리했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+  },
+  "openai-gpt-ada-physics": {
+    "text": "물리학자들이 GPT-Ada를 활용한 연구 두 편을 사전 공개했습니다. 한 편은 우주의 가속 팽창을 설명하는 모형을, 다른 한 편은 기본 입자의 시간에 따른 변화를 모의실험하는 방법을 다룹니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/gpt-ada-physics"
+  },
+  "openai-introducing-gpt-6-2-cyber": {
+    "text": "OpenAI가 보안 취약점의 수정과 패치 검증을 지원하는 GPT‑6.2 Cyber를 일부 Daybreak Red 고객에게 제공합니다. Amazon Bedrock을 통해서도 이용할 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber"
+  },
+  "openai-voyager": {
+    "text": "OpenAI가 일부 기업과 연구기관에 새로운 AI 모델을 먼저 제공하고 공동 연구를 진행하는 Voyager 프로그램을 시작했습니다. 첫 제공 모델은 GPT-Ada입니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/voyager"
+  },
+  "openai-next-generation-game-development": {
+    "text": "OpenAI가 GPT-Ada로 편집 가능한 3D 환경을 만들고 게임 두 편을 제작한 과정을 소개합니다. 캐릭터의 움직임과 조명을 조정하며 여러 아이디어를 시험했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/next-generation-game-development"
+  },
+  "anthropic-claude-opus-5-6-and-sonnet-5-6": {
+    "text": "Anthropic이 코딩과 분석, 디자인을 위한 Claude Opus 5.6과 Sonnet 5.6을 출시했습니다. Opus 5.6은 이전 버전과 가격이 같고 Sonnet 5.6의 API 토큰당 가격은 Opus 5.6의 절반입니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  "anthropic-piloting-a-speed-limit": {
+    "text": "Anthropic이 새 AI 모델을 14일간 AI 역량 개선 연구에 사용하지 않는 방식으로 자체 개선 속도를 제한해 본 결과를 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/news/piloting-a-speed-limit"
+  },
+  "anthropic-updating-claudes-constitution": {
+    "text": "Anthropic이 Claude의 학습 기준을 담은 행동 원칙 2판을 공개했습니다. 다른 AI 에이전트와 협업할 때의 지침을 구체화했으며 일상적인 동작에는 큰 변화가 없다고 설명합니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/news/updating-claudes-constitution"
+  },
+  "openai-firmware-vulnerability-research-with-codex": {
+    "text": "OpenAI가 펌웨어 소스 코드가 없는 상황에서 보안팀이 Codex를 활용해 의심되는 취약점이 실제 기기에 영향을 미치는지 검토하는 사례를 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex"
+  },
   "openai-building-scientific-understanding-with-academic-communities": {
     "text": "학계와 협력해 과학적 이해를 높이는 활동을 소개합니다.",
     "basis": "title",

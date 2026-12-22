@@ -87,6 +87,24 @@ export const changes:Record<string,ChangeDetail> = {
     condition:'720p 영상 기준 초당 $0.07로, Omni 1.1보다 30% 낮습니다.',
     status:'available',sourceUrl:'https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/',reviewedAt:'2026-11-12'
   },
+  'openai-introducing-gpt-6-2-cyber': {
+    product:'OpenAI Daybreak',productId:'openai-daybreak',label:'GPT‑6.2 Cyber 제한 제공',
+    changed:'보안 취약점을 수정하고 패치가 제대로 작동하는지 검증하도록 지원합니다.',
+    audience:'선정된 Daybreak Red 고객',where:'Daybreak Red 및 Amazon Bedrock',condition:'Daybreak Red 고객 중 별도로 선정된 고객에게만 제공합니다.',
+    status:'limited',sourceUrl:'https://openai.com/index/introducing-gpt-6-2-cyber',reviewedAt:'2026-12-23'
+  },
+  'openai-voyager': {
+    product:'OpenAI Voyager',productId:'openai-voyager',label:'GPT-Ada 우선 제공',
+    changed:'참여 기관이 GPT-Ada를 먼저 사용하고 OpenAI와 연구를 진행할 수 있습니다.',
+    audience:'선정된 기업과 연구기관',where:'OpenAI Voyager 프로그램',condition:'프로젝트에 따라 기관이 직접 모델을 쓰거나 OpenAI 연구진이 실험을 대행합니다.',
+    status:'limited',sourceUrl:'https://openai.com/index/voyager',reviewedAt:'2026-12-23'
+  },
+  'anthropic-claude-opus-5-6-and-sonnet-5-6': {
+    product:'Claude',productId:'claude',label:'Opus 5.6과 Sonnet 5.6 출시',
+    changed:'코딩과 분석, 디자인 역량을 개선하고 Opus 5.6의 시각 및 공간 이해 능력을 강화했습니다.',
+    audience:'Claude API 개발자',where:'Anthropic API',condition:'Opus 5.6은 Opus 5.5와 가격이 같으며 Sonnet 5.6의 토큰당 가격은 Opus 5.6의 절반입니다.',
+    status:'available',sourceUrl:'https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6',reviewedAt:'2026-12-23'
+  },
   'openai-introducing-businesses-chatgpt': {
     product:'ChatGPT 비즈니스',productId:'chatgpt-businesses',label:'비즈니스 등록 베타',
     changed:'기업이 ChatGPT에서 자기 비즈니스를 등록·관리하고 언급·클릭 통계를 볼 수 있습니다.',
