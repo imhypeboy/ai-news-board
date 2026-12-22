@@ -1,5 +1,85 @@
 [
  {
+  "id": "google-google-ai-tips-2026",
+  "company": "google",
+  "title": "70 of our most helpful tips and prompts of 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+  "date": "2026-12-22",
+  "kind": "feature",
+  "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "openai-gpt-ada-physics",
+  "company": "openai",
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "url": "https://openai.com/index/gpt-ada-physics",
+  "date": "2026-12-21",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-introducing-gpt-6-2-cyber",
+  "company": "openai",
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "date": "2026-12-21",
+  "kind": "model",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-voyager",
+  "company": "openai",
+  "title": "Introducing OpenAI Voyager",
+  "url": "https://openai.com/index/voyager",
+  "date": "2026-12-21",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-next-generation-game-development",
+  "company": "openai",
+  "title": "The next generation of game development",
+  "url": "https://openai.com/index/next-generation-game-development",
+  "date": "2026-12-21",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-claude-opus-5-6-and-sonnet-5-6",
+  "company": "anthropic",
+  "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+  "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "date": "2026-12-21",
+  "kind": "model",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-piloting-a-speed-limit",
+  "company": "anthropic",
+  "title": "Piloting a speed limit on AI self-improvement",
+  "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+  "date": "2026-12-21",
+  "kind": "policy",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
+  "id": "anthropic-updating-claudes-constitution",
+  "company": "anthropic",
+  "title": "Updating Claude’s constitution",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+  "date": "2026-12-21",
+  "kind": "policy",
+  "source": "anthropic-news",
+  "summary": null
+ },
+ {
   "id": "google-2026-google-year-in-review",
   "company": "google",
   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -387,6 +467,16 @@
   "date": "2026-12-11",
   "kind": "feature",
   "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "openai-firmware-vulnerability-research-with-codex",
+  "company": "openai",
+  "title": "Firmware Vulnerability Research With Codex",
+  "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+  "date": "2026-12-10",
+  "kind": "research",
+  "source": "openai-news",
   "summary": null
  },
  {
@@ -1957,46 +2047,6 @@
   "date": "2026-10-23",
   "kind": "policy",
   "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-broad-access-through-consistent-standards",
-  "company": "openai",
-  "title": "Broad access through consistent standards",
-  "url": "https://openai.com/index/broad-access-through-consistent-standards",
-  "date": "2026-10-22",
-  "kind": "feature",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-uber-chatgpt-work-rollout",
-  "company": "openai",
-  "title": "Uber brings ChatGPT Work to all employees with OpenAI",
-  "url": "https://openai.com/index/uber-chatgpt-work-rollout",
-  "date": "2026-10-22",
-  "kind": "company",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "anthropic-donating-agent-skills-to-the-agentic-ai-foundation",
-  "company": "anthropic",
-  "title": "Donating Agent Skills to the Agentic AI Foundation",
-  "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-  "date": "2026-10-22",
-  "kind": "company",
-  "source": "anthropic-news",
-  "summary": null
- },
- {
-  "id": "anthropic-open-call-guest-investigators-life-sciences",
-  "company": "anthropic",
-  "title": "Open call for guest investigators in the life sciences",
-  "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-  "date": "2026-10-22",
-  "kind": "company",
-  "source": "anthropic-news",
   "summary": null
  }
 ]
