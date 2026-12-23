@@ -388,6 +388,13 @@ export const changes:Record<string,ChangeDetail> = {
     condition:'Plus, Pro, Business Standard, Business Premium에서 전 세계 이용할 수 있고 ChatGPT Enterprise는 기본으로 켜집니다.',
     status:'available',sourceUrl:'https://openai.com/index/bringing-dots-to-more-people-in-chatgpt',reviewedAt:'2026-12-07'
   },
+  'openai-chatgpt-financial-services-updates': {
+    product:'ChatGPT for Financial Services',productId:'chatgpt-for-financial-services',label:'기업 선별과 금융 검색 개선',
+    changed:'투자 조건에 맞는 기업을 선별하고 LSEG의 시장 전망치와 Grata Intelligence의 비상장기업 데이터를 활용할 수 있습니다.',
+    audience:'은행·자산운용사·투자회사 등 금융기관',where:'ChatGPT for Financial Services 워크스페이스',
+    condition:'기존 ChatGPT Enterprise 고객은 담당 팀에 이용 권한을 요청하고 신규 고객은 영업팀에 문의합니다.',
+    status:'available',sourceUrl:'https://openai.com/index/chatgpt-financial-services-updates',reviewedAt:'2026-12-24'
+  },
   'google-ask-family-link-parental-controls': {
     product:'Family Link',productId:'family-link',label:'Ask Family Link',
     changed:'Family Link 앱에서 대화로 자녀 기기 설정을 바꾸고 화면 사용 습관을 확인할 수 있는 Gemini 기반 도우미를 추가했습니다.',

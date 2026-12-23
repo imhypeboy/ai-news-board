@@ -199,6 +199,31 @@
     "basis": "title",
     "sourceUrl": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation"
   },
+  "openai-chatgpt-financial-services-updates": {
+    "text": "OpenAI가 금융기관용 ChatGPT에 투자 조건에 맞는 기업을 찾는 기능을 추가하고 금융 검색을 개선했습니다. LSEG의 시장 전망치와 Grata Intelligence의 비상장기업 데이터도 추가했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates"
+  },
+  "google-gemini-post-training-qa-melvin-johnson": {
+    "text": "Google DeepMind의 멜빈 존슨 부사장이 Gemini Neon과 Helium의 사후 학습 과정과 에이전트 안전성을 높이는 방법, Google 엔지니어 10만 명과 모델을 테스트하는 방식을 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+  },
+  "openai-openai-safety-cases-update": {
+    "text": "OpenAI는 추론이 포함된 모든 연구 작업에 대해 실행 전에 안전 대책의 타당성을 입증하는 문서의 승인을 요구합니다. 중앙 관리 시스템인 Control Room이 승인 여부를 자동으로 확인합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/openai-safety-cases-update"
+  },
+  "openai-opening-an-openai-office-in-canada": {
+    "text": "OpenAI가 캐나다 토론토에 새 사무소를 연다고 발표했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/opening-an-openai-office-in-canada"
+  },
+  "google-security-oversight-ai-agents": {
+    "text": "Google DeepMind가 AI 에이전트의 행동을 실행 전에 검사하는 보안 기능의 초기 평가 결과를 공개했습니다. Gemini 3.8 Flash를 대상으로 한 Gray Swan AI 평가에서 기존 보호 조치와 함께 적용하자 프롬프트 주입 공격의 성공 건수가 약 3분의 1로 줄었습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"
+  },
   "anthropic-open-call-guest-investigators-life-sciences": {
     "text": "생명과학 분야의 객원 연구자를 공개 모집합니다.",
     "basis": "title",
