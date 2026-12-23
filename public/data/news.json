@@ -1,5 +1,45 @@
 [
  {
+  "id": "openai-chatgpt-financial-services-updates",
+  "company": "openai",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "date": "2026-12-23",
+  "kind": "model",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "google-gemini-post-training-qa-melvin-johnson",
+  "company": "google",
+  "title": "How we got Gemini back to the frontier",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+  "date": "2026-12-23",
+  "kind": "research",
+  "source": "google-deepmind",
+  "summary": null
+ },
+ {
+  "id": "openai-openai-safety-cases-update",
+  "company": "openai",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "date": "2026-12-22",
+  "kind": "policy",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
+  "id": "openai-opening-an-openai-office-in-canada",
+  "company": "openai",
+  "title": "Opening an OpenAI Office in Canada",
+  "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "date": "2026-12-22",
+  "kind": "company",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "google-google-ai-tips-2026",
   "company": "google",
   "title": "70 of our most helpful tips and prompts of 2026",
@@ -7,6 +47,16 @@
   "date": "2026-12-22",
   "kind": "feature",
   "source": "google-gemini",
+  "summary": null
+ },
+ {
+  "id": "google-security-oversight-ai-agents",
+  "company": "google",
+  "title": "Bringing real-time security oversight to AI agents",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+  "date": "2026-12-22",
+  "kind": "research",
+  "source": "google-deepmind",
   "summary": null
  },
  {
@@ -2017,36 +2067,6 @@
   "date": "2026-10-24",
   "kind": "feature",
   "source": "google-gemini",
-  "summary": null
- },
- {
-  "id": "openai-decisions-api",
-  "company": "openai",
-  "title": "Build more responsive apps with the Decisions API",
-  "url": "https://openai.com/index/decisions-api",
-  "date": "2026-10-23",
-  "kind": "feature",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-openai-nask-ai-safety-security-partnership",
-  "company": "openai",
-  "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
-  "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
-  "date": "2026-10-23",
-  "kind": "policy",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-securing-our-frontier-model-training-environment",
-  "company": "openai",
-  "title": "Securing our frontier model training environment",
-  "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
-  "date": "2026-10-23",
-  "kind": "policy",
-  "source": "openai-news",
   "summary": null
  }
 ]
