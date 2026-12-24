@@ -1,5 +1,15 @@
 [
  {
+  "id": "openai-animating-worlds",
+  "company": "openai",
+  "title": "Animating worlds",
+  "url": "https://openai.com/index/animating-worlds",
+  "date": "2026-12-23",
+  "kind": "research",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "openai-chatgpt-financial-services-updates",
   "company": "openai",
   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -2047,26 +2057,6 @@
   "date": "2026-10-26",
   "kind": "company",
   "source": "anthropic-news",
-  "summary": null
- },
- {
-  "id": "openai-scaling-storage-one-billion-users-part-two",
-  "company": "openai",
-  "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
-  "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-  "date": "2026-10-24",
-  "kind": "feature",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "google-gemini-4-argon-builders",
-  "company": "google",
-  "title": "See what 5 builders are making with Gemini 4 Argon",
-  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-4-argon-builders/",
-  "date": "2026-10-24",
-  "kind": "feature",
-  "source": "google-gemini",
   "summary": null
  }
 ]
