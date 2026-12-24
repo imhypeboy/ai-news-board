@@ -249,6 +249,11 @@
     "basis": "title",
     "sourceUrl": "https://openai.com/index/openai-to-acquire-orchestra-bio"
   },
+  "openai-animating-worlds": {
+    "text": "OpenAI가 GPT‑Ada로 애니메이션을 제작하는 사례를 공개했습니다. GPT‑Ada가 코드와 전문 3D 도구로 캐릭터와 배경, 카메라 움직임을 만들면 제작자가 각 요소를 따로 수정할 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/animating-worlds"
+  },
   "google-stylist-outfit-tips-gemini": {
     "text": "Gemini로 옷차림을 구성하는 4가지 팁을 소개합니다.",
     "basis": "title",
