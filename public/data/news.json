@@ -1,5 +1,15 @@
 [
  {
+  "id": "openai-surprising-agent-behavior-in-eim1",
+  "company": "openai",
+  "title": "A Sonnet for Another Machine",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "date": "2026-12-23",
+  "kind": "feature",
+  "source": "openai-news",
+  "summary": null
+ },
+ {
   "id": "openai-animating-worlds",
   "company": "openai",
   "title": "Animating worlds",
