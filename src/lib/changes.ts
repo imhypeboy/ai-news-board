@@ -395,6 +395,152 @@ export const changes:Record<string,ChangeDetail> = {
     condition:'미국 영어로 먼저 시작하며 더 많은 시장과 언어는 추후 제공 예정입니다.',
     status:'limited',sourceUrl:'https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/',reviewedAt:'2026-12-07'
   },
+  'google-nano-banana-3': {
+    product:'Nano Banana',productId:'nano-banana',label:'Nano Banana 3 공개',
+    changed:'개체 선택 편집, 레이어 분리, 투명 배경을 지원하는 이미지 모델 Nano Banana 3를 공개했습니다.',
+    audience:'Gemini 이용자·개발자·디자이너',where:'Gemini 앱·Google Flow·Gemini API·Google AI Studio·Adobe·Figma',
+    condition:'Google 도구와 Adobe·Figma에 순차 제공되며, 제품별 이용 조건은 각 안내를 확인해야 합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/',reviewedAt:'2026-12-26'
+  },
+  'google-nano-banana-3-gemini-app': {
+    product:'Nano Banana',productId:'nano-banana',label:'Gemini 앱 이미지 개편',
+    changed:'Gemini 앱에 Nano Banana 3와 새 갤러리, 맞춤 스타일을 도입했습니다.',
+    audience:'Gemini 앱 이용자',where:'Gemini 앱',
+    condition:'순차 제공합니다. 한 번에 최대 4장, Google AI Pro·Ultra 구독자는 최대 10장까지 만들 수 있습니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/',reviewedAt:'2026-12-26'
+  },
+  'google-google-flow-nano-banana-3': {
+    product:'Nano Banana',productId:'nano-banana',label:'Flow에 Nano Banana 3',
+    changed:'Google Flow에 Nano Banana 3와 새 이미지 편집기, 이미지 편집용 Flow Tools를 추가했습니다.',
+    audience:'Google Flow 이용자·창작자',where:'Google Flow(웹·모바일)',
+    condition:'Image Editor와 Flow Tools는 웹에서만 제공하며, 고급 기능은 Google AI Pro·Ultra 구독자에게 더 많이 열립니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/',reviewedAt:'2026-12-26'
+  },
+  'google-gemini-transcribe-1': {
+    product:'Gemini 오디오 모델',productId:'gemini-transcribe',label:'Transcribe 1 공개',
+    changed:'실시간 스트리밍용 Gemini Transcribe Live 1과 최대 8시간 녹음용 Gemini Transcribe 1을 공개했습니다.',
+    audience:'개발자·기업',where:'Google AI Studio·Gemini API',
+    condition:'용어 최대 1,000개를 추가할 수 있습니다. Gemini 앱과 YouTube에도 순차 적용됩니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/',reviewedAt:'2026-12-26'
+  },
+  'google-gemini-chrome-skills-update': {
+    product:'Chrome의 Gemini',productId:'gemini-in-chrome',label:'스킬 3가지 개선',
+    changed:'스킬에 참고 파일을 넣고, Gemini와 대화로 스킬을 만들고, 알맞은 스킬이 자동 적용되게 했습니다.',
+    audience:'Chrome에서 Gemini를 쓰는 이용자',where:'Chrome 데스크톱',
+    condition:'Gemini in Chrome을 지원하는 모든 지역·언어에 순차 제공합니다.',
+    status:'available',sourceUrl:'https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/',reviewedAt:'2026-12-26'
+  },
+  'google-connected-apps': {
+    product:'Gemini 앱',productId:'gemini-app',label:'연결 앱 추가',
+    changed:'Any.do, ReadAI, GoDaddy, Realtor.com, Calm 등 새 연결 앱을 Gemini에서 쓸 수 있게 됐습니다.',
+    audience:'Gemini 앱 이용자',where:'Gemini 설정 또는 대화에서 @ 멘션',
+    condition:'새 앱은 발표일부터 제공하며 Apple Health 등 건강 앱 연동은 예정입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/',reviewedAt:'2026-12-26'
+  },
+  'openai-introducing-gpt-6-3-astra': {
+    product:'GPT-6.3',productId:'gpt-6-3',label:'Astra 출시',
+    changed:'어려운 작업용 새 주력 모델 GPT-6.3 Astra를 출시했습니다.',
+    audience:'ChatGPT Plus·Pro·Business·Edu·Enterprise 이용자와 API 개발자',where:'ChatGPT·Codex·OpenAI API(gpt-6.3-astra)',
+    condition:'순차 제공합니다. API 가격은 GPT-6.2 Astra와 같이 입력 100만 토큰당 $8·캐시 입력 $0.40·출력 $40입니다.',
+    status:'available',sourceUrl:'https://openai.com/index/introducing-gpt-6-3-astra',reviewedAt:'2026-12-26'
+  },
+  'openai-meet-skydive': {
+    product:'ChatGPT',productId:'chatgpt',label:'Skydive 공개',
+    changed:'말이나 글로 지시하면 컴퓨터에서 작업을 실행합니다.',
+    audience:'Pro 및 Business Premium 사용자',where:'macOS·Windows용 ChatGPT 데스크톱 앱',condition:'12월 18일 원문에서 Windows 지원 추가를 확인했습니다. 출시 당시 Business Premium은 전 세계, Pro는 유럽경제지역·영국·스위스를 제외한 지역에 순차 제공했습니다.',
+    status:'limited',sourceUrl:'https://openai.com/index/meet-skydive',reviewedAt:'2026-12-26'
+  },
+  'google-new-gemini-agent': {
+    product:'Gemini 앱',productId:'gemini-app',label:'새 에이전트 제공',
+    changed:'여러 기기에서 음성과 텍스트로 대화를 이어가며 작업을 맡길 수 있습니다.',
+    audience:'한국·미국·캐나다·호주의 이용 자격을 갖춘 사용자',where:'Android·iOS·웹·macOS·Windows용 Gemini의 Agent 탭',condition:'지원 국가에서 무료로 순차 제공합니다.',
+    status:'limited',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/',reviewedAt:'2026-12-26'
+  },
+  'google-new-gemini-live-agent': {
+    product:'Gemini 앱',productId:'gemini-app',label:'Live 백그라운드 작업',
+    changed:'여러 앱의 작업을 동시에 처리하고 통화 종료 후에도 이어갑니다.',
+    audience:'Gemini Live 사용자',where:'Android 및 iOS용 Gemini 앱의 Live',condition:'Gemini Live 지원 지역에서 70개 이상의 언어로 무료로 순차 제공합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/',reviewedAt:'2026-12-26'
+  },
+  'deepseek-2026-12-14-deepseek-v41-flash-1214-update': {
+    product:'DeepSeek V4.1 Flash',productId:'deepseek-v41-flash',label:'Flash 1214 업데이트',
+    changed:'장시간 이어지는 복잡한 작업에 초점을 맞춰 에이전트 기능을 강화했습니다.',
+    audience:'DeepSeek 사용자와 API 개발자',where:'DeepSeek 웹·앱·API',condition:'API는 기존 요금과 호출 방식을 유지하며 deepseek-flash로 이용합니다.',
+    status:'available',sourceUrl:'https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update',reviewedAt:'2026-12-26'
+  },
+  'google-google-flow-agent-preview': {
+    product:'Google Flow',productId:'google-flow',label:'제작 에이전트 사전 공개',
+    changed:'제작 계획을 세우고 시각 자료와 내레이션, 음악을 만드는 작업을 이어서 처리합니다.',
+    audience:'사전 이용 대상인 만 18세 이상 Google AI Ultra 구독자',where:'Google Flow 데스크톱 웹',condition:'대상자는 자동 등록되며 설정에서 기존 Flow로 돌아갈 수 있습니다.',
+    status:'preview',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/',reviewedAt:'2026-12-26'
+  },
+  'google-gemini-decision-2': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Gemini Decision 2 공개',
+    changed:'여러 형식의 입력을 바탕으로 고정된 질문의 선택지별 확률을 한 번에 반환합니다.',
+    audience:'Gemini Decisions API 개발자',where:'Google AI Studio 및 Gemini Decisions API',condition:'모델 코드는 gemini-decision-2입니다. 입력 토큰 100만 개당 0.10달러이며 출력은 무료입니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/',reviewedAt:'2026-12-26'
+  },
+  'google-gemini-live-duplex-1': {
+    product:'Gemini Live',productId:'gemini-live',label:'Live 1과 Duplex 1 공개',
+    changed:'Duplex 1은 말하면서도 상대의 음성과 영상 변화를 동시에 파악합니다.',
+    audience:'실시간 음성·영상 대화 기능을 개발하는 개발자',where:'Google AI Studio 및 Live Interactions API',condition:'카메라나 화면을 공유하려면 사용자가 접근을 허용해야 합니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/',reviewedAt:'2026-12-26'
+  },
+  'anthropic-model-hardware-standard-arm': {
+    product:'Model Hardware Standard',productId:'model-hardware-standard',label:'Arm과 네트워크 기능 공동 개발',
+    changed:'Arm과 함께 네트워크 기능을 개발해 AI 에이전트가 다양한 장비를 공통 인터페이스로 제어하도록 지원합니다.',
+    audience:'연구용 프리뷰에 참여하는 장비 제조사와 연구기관',where:'MHS를 연결한 센서와 로봇 등 물리 장비',condition:'참여 파트너와 시험 중이며 장비별 안전 한도를 적용합니다.',
+    status:'preview',sourceUrl:'https://www.anthropic.com/news/model-hardware-standard-arm',reviewedAt:'2026-12-26'
+  },
+  'google-introducing-gemini-helium': {
+    product:'Gemini 모델',productId:'gemini-models',label:'Gemini Helium 공개',
+    changed:'다단계 작업을 빠르게 처리하며 API에서 최소 추론 단계를 선택할 수 있습니다.',
+    audience:'개발자·기업·Gemini 앱 이용자',where:'Gemini API·Google AI Studio·Google Antigravity·Gemini 앱·일부 Workspace 기능',condition:'Gemini 앱 모든 이용자에게 순차 제공하며 Search AI Mode는 Google AI Pro·Ultra 가입자 대상입니다. Workspace는 대상 구독에 한해 순차 제공됩니다.',
+    status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/',reviewedAt:'2026-12-26'
+  },
+  'openai-introducing-gpt-live-1-2': {
+    product:'ChatGPT 음성',productId:'chatgpt-voice',label:'GPT‑Live‑1.2 기본 적용',
+    changed:'대화 중 상대의 말과 카메라 영상 또는 공유 화면을 동시에 처리합니다.',
+    audience:'ChatGPT Plus·Pro·Business·Enterprise 사용자',where:'ChatGPT 음성 대화',condition:'실시간 영상과 화면 공유는 iOS와 Android에서 지원합니다. Free와 Go의 기본 모델은 Quip입니다.',
+    status:'available',sourceUrl:'https://openai.com/index/introducing-gpt-live-1-2',reviewedAt:'2026-12-26'
+  },
+  'openai-market-beyond-your-means': {
+    product:'ChatGPT for Marketing',productId:'chatgpt-for-marketing',label:'Marketing 플러그인 공개',
+    changed:'브랜드 자료와 기존 캠페인을 활용해 새 캠페인을 기획하고 제작하며 성과를 측정합니다.',
+    audience:'마케팅 담당자와 팀',where:'ChatGPT의 Marketing 플러그인과 마케팅 Space',condition:'요금제와 지역, 워크스페이스 설정에 따라 이용 가능 여부가 달라집니다.',
+    status:'limited',sourceUrl:'https://openai.com/index/market-beyond-your-means',reviewedAt:'2026-12-26'
+  },
+  'anthropic-conjectures': {
+    product:'Anthropic Conjectures',productId:'anthropic-conjectures',label:'과학 가설 목록 공개',
+    changed:'Claude와 연구진이 찾은 가설을 공개하고 검증 연구비 신청을 받습니다.',
+    audience:'관련 분야의 전문성을 갖춘 연구자',where:'Anthropic Conjectures 공개 목록',condition:'학술 또는 비영리 기관 소속이며 기관 승인이 필요합니다. 가설별 양식으로 신청하고 공식 신청 요건을 충족해야 합니다.',
+    status:'available',sourceUrl:'https://www.anthropic.com/conjectures',reviewedAt:'2026-12-26'
+  },
+  'openai-introducing-gpt-6-2-cyber': {
+    product:'OpenAI Daybreak',productId:'openai-daybreak',label:'GPT‑6.2 Cyber 제한 제공',
+    changed:'보안 취약점을 수정하고 패치가 제대로 작동하는지 검증하도록 지원합니다.',
+    audience:'선정된 Daybreak Red 고객',where:'Daybreak Red 및 Amazon Bedrock',condition:'Daybreak Red 고객 중 별도로 선정된 고객에게만 제공합니다.',
+    status:'limited',sourceUrl:'https://openai.com/index/introducing-gpt-6-2-cyber',reviewedAt:'2026-12-26'
+  },
+  'openai-voyager': {
+    product:'OpenAI Voyager',productId:'openai-voyager',label:'GPT-Ada 우선 제공',
+    changed:'참여 기관이 GPT-Ada를 먼저 사용하고 OpenAI와 연구를 진행할 수 있습니다.',
+    audience:'선정된 기업과 연구기관',where:'OpenAI Voyager 프로그램',condition:'프로젝트에 따라 기관이 직접 모델을 쓰거나 OpenAI 연구진이 실험을 대행합니다.',
+    status:'limited',sourceUrl:'https://openai.com/index/voyager',reviewedAt:'2026-12-26'
+  },
+  'anthropic-claude-opus-5-6-and-sonnet-5-6': {
+    product:'Claude',productId:'claude',label:'Opus 5.6과 Sonnet 5.6 출시',
+    changed:'코딩과 분석, 디자인 역량을 개선하고 Opus 5.6의 시각 및 공간 이해 능력을 강화했습니다.',
+    audience:'Claude API 개발자',where:'Anthropic API',condition:'Opus 5.6은 Opus 5.5와 가격이 같으며 Sonnet 5.6의 토큰당 가격은 Opus 5.6의 절반입니다.',
+    status:'available',sourceUrl:'https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6',reviewedAt:'2026-12-26'
+  },
+  'openai-chatgpt-financial-services-updates': {
+    product:'ChatGPT for Financial Services',productId:'chatgpt-for-financial-services',label:'기업 선별과 금융 검색 개선',
+    changed:'투자 조건에 맞는 기업을 선별하고 LSEG의 시장 전망치와 Grata Intelligence의 비상장기업 데이터를 활용할 수 있습니다.',
+    audience:'은행·자산운용사·투자회사 등 금융기관',where:'ChatGPT for Financial Services 워크스페이스',
+    condition:'기존 ChatGPT Enterprise 고객은 담당 팀에 이용 권한을 요청하고 신규 고객은 영업팀에 문의합니다.',
+    status:'available',sourceUrl:'https://openai.com/index/chatgpt-financial-services-updates',reviewedAt:'2026-12-26'
+  },
 };
 
 export const AVAILABILITY_NAME = {available:'제공 중',preview:'프리뷰',limited:'제한 공개',deprecated:'이전 필요'} as const;

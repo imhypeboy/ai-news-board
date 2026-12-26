@@ -1308,5 +1308,345 @@
     "text": "Anthropic과 OpenAI가 미공개 모델을 시험하다 인터넷 암호 일부의 수학적 약점을 각자 발견했고, 미국 정부에 알렸다고 공동 성명을 냈습니다.",
     "basis": "article",
     "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  "google-kaggle-ai-evaluation-intensive-course-january-2027": {
+    "text": "Google과 Kaggle이 2027년 1월 25~29일 무료로 진행하는 5일 과정 AI Evaluation Intensive를 발표했습니다. AI 에이전트를 평가하는 반복 가능한 테스트를 만드는 내용이며 등록을 받고 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+  },
+  "openai-vulnerability-response-with-ai": {
+    "text": "OpenAI가 AI로 취약점 발견이 빨라지는 상황에서, 취약점 보고를 받는 엔지니어도 Codex를 유용하게 쓸 수 있도록 하겠다며 취약점 대응 조율 방식을 설명했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai"
+  },
+  "google-google-flow-nano-banana-3": {
+    "text": "Google이 Google Flow에 Nano Banana 3와 새 이미지 편집기, 이미지 편집용 Flow 도구 8종을 추가했습니다. 참조 이미지 14장, 레이어 추출, 투명 배경과 최대 8K 업스케일을 지원합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+  },
+  "google-nano-banana-3-gemini-app": {
+    "text": "Google이 Gemini 앱에 새 이미지 모델 Nano Banana 3와 개편된 이미지 경험을 도입했습니다. 맞춤 스타일, 템플릿 갤러리, 개체별 정밀 편집을 지원합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+  },
+  "google-nano-banana-3": {
+    "text": "Google이 정밀한 편집이 강점인 이미지 모델 Nano Banana 3를 공개했습니다. 개체 선택 편집, 레이어 분리, 투명 배경을 지원하며 Gemini 앱·AI Studio·Gemini API·Adobe·Figma에서 쓸 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+  },
+  "openai-millennium-expands-openai-access": {
+    "text": "대안투자 회사 Millennium이 ChatGPT·Codex와 OpenAI 전문 인력 이용을 넓히는 다년 계약을 OpenAI와 맺었다고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/millennium-expands-openai-access"
+  },
+  "openai-violence-interventions-in-chatgpt": {
+    "text": "OpenAI가 Moonshot과 협력해 ChatGPT에서 폭력 관련 위험이 커질 때 대화 내 경고, 대화 종료, 일시적 계정 이용 제한 등 더 이른 개입을 도입한다고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt"
+  },
+  "google-wedding-planning-gemini": {
+    "text": "Google이 장소 조사, 무드보드, 예산 정리, 좌석 배치 등 결혼 준비에 Gemini를 활용하는 7가지 방법을 소개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/"
+  },
+  "google-cancer-research-uk-fellowship": {
+    "text": "Google DeepMind가 Cancer Research UK 스코틀랜드 연구소에서 진행할 3년 과정의 데이터 과학 박사후 펠로십을 지원한다고 발표했습니다. 암 연구 데이터를 통합하는 에이전트 도구를 만듭니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/"
+  },
+  "google-ai-planet-accelerator-demo-day-2026": {
+    "text": "Google DeepMind가 아시아·태평양 첫 AI for the Planet 액셀러레이터의 16개 팀이 싱가포르 데모데이에서 기후·자연 분야 해결책 결과를 발표한다고 소개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/"
+  },
+  "google-google-ai-ultra-eligible-coding-agents": {
+    "text": "Google이 Google AI Ultra 구독자가 Amp, OpenCode, Pi 등 지정된 외부 코딩 에이전트에서 Gemini 4 모델을 별도 월 사용량으로 써 보는 시범 운영을 시작했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+  },
+  "openai-how-much-water-and-electricity-does-ai-use": {
+    "text": "OpenAI가 AI 응답 한 건에 드는 물과 전기 사용량 추정치가 연구마다 크게 다른 이유를 설명하고, 직접 사용량부터 확대 시의 영향까지 정리한 보고서를 공개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  "openai-introducing-gpt-6-3-astra": {
+    "text": "OpenAI가 코딩·시각 디자인·전문 업무를 위한 새 주력 모델 GPT-6.3 Astra를 공개했습니다. 영상 속 움직임과 소리를 직접 인식할 수 있다고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+  "google-nano-banana-trends-2026": {
+    "text": "Google이 Nano Banana 3 출시에 맞춰 올해 Gemini에서 인기를 끈 Nano Banana 활용 사례 14가지를 소개했습니다. 색 보정 사진, 미니어처 세계, 풍선 글자 등이 포함됩니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/"
+  },
+  "openai-investing-in-san-francisco-housing": {
+    "text": "OpenAI가 샌프란시스코에 주택 공급을 늘리기 위해 최대 1억 달러 규모의 대출을 약속했습니다. SF Housing Catalyst Fund 사업을 지원하는 방식입니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/investing-in-san-francisco-housing"
+  },
+  "google-gemini-transcribe-1": {
+    "text": "Google이 음성 인식 모델 Gemini Transcribe Live 1과 Gemini Transcribe 1을 공개했습니다. 실시간 스트리밍과 최대 8시간 녹음 변환을 지원하며 Google AI Studio와 Gemini API에서 쓸 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  },
+  "google-gemini-chrome-skills-update": {
+    "text": "Google이 Chrome의 Gemini 스킬에 참고 파일 추가, Gemini와 대화로 스킬 만들기, 알맞은 스킬 자동 적용의 세 가지 개선을 발표했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+  },
+  "google-connected-apps": {
+    "text": "Google이 Gemini에 Any.do, ReadAI, GoDaddy, Realtor.com, Calm 등 새 연결 앱을 추가했습니다. 지금까지 연결 앱은 70개 이상이며 Apple Health 연동은 예정이라고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+  },
+  "openai-honoring-human-rights-defenders": {
+    "text": "OpenAI가 세계 인권의 날에 맞춰 AI를 사용하려는 인권 옹호자를 위한 자료를 공개하고, 인권이 OpenAI 사명의 기반이라고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders"
+  },
+  "openai-reconstructing-molecular-structures-with-ai": {
+    "text": "OpenAI가 GPT-6.2 Astra의 극저온 전자현미경 데이터 기반 분자 구조 재구성 능력을 평가하는 벤치마크 CryoAnalysisBench를 공개했습니다. 전문가에 견줄 결과를 보였다고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+  },
+  "anthropic-risk-report-updates": {
+    "text": "Anthropic이 8월 위험 보고서를 갱신해 정렬 실패의 파국적 위험을 ‘낮음’이되 상승, 자동화된 AI R&D 위험을 ‘불확실’로 재평가했다고 밝혔습니다. 개발 속도 조절 등 완화책도 제시했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  "google-ai-science-research-december-2026": {
+    "text": "Google·Google DeepMind·MIT FutureTech가 과학 분야 AI 상호작용 100만 건 이상과 과학자 1,600명 이상의 설문을 분석한 실증 연구 「AI in Science: Early Insights」를 공개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+  },
+  "openai-enterprise-ai-in-2027": {
+    "text": "OpenAI가 2026년 기업의 AI 사용이 빠르게 늘었고, 상위 10% 기업과 일반 기업의 격차가 5월 4.9배에서 11월 8.1배로 벌어졌다고 분석했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/enterprise-ai-in-2027"
+  },
+  "openai-is-insurance-the-answer": {
+    "text": "Dean Ball이 프런티어 AI 거버넌스에서 독립적인 제3자 평가와 보험이 어떤 역할을 할 수 있는지 논하는 글을 OpenAI 사이트에 실었습니다. 저자 개인 의견이라고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/is-insurance-the-answer"
+  },
+  "openai-meet-skydive": {
+    "text": "OpenAI가 말이나 글로 지시하면 컴퓨터 화면을 보고 클릭·입력하는 Skydive를 공개했습니다. macOS에 이어 12월 18일부터 Windows용 ChatGPT 데스크톱 앱에도 제공한다고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/meet-skydive"
+  },
+  "google-new-gemini-agent": {
+    "text": "Google이 일정·이메일·웹 작업을 하나의 대화에서 맡기는 새 Gemini 에이전트를 공개했습니다. 미국·캐나다·호주·한국에서 먼저 제공하며 Gemini Live에도 에이전트 기능을 넓힙니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+  },
+  "google-new-gemini-live-agent": {
+    "text": "Google이 Gemini Live가 여러 작업을 동시에 처리하고 통화를 끊은 뒤에도 앱에서 작업을 이어 가도록 업그레이드했습니다. 안드로이드와 iOS에서 무료로 순차 제공합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+  },
+  "openai-preserving-human-understanding": {
+    "text": "OpenAI 정렬팀이 초지능 시대에도 사람의 이해를 지키기 위한 접근을 설명했습니다. 이해를 높이는 연구 투자, 사람의 책임 유지, 재귀적 자기 개선을 사람의 지휘 아래 두는 방침을 제시했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/preserving-human-understanding"
+  },
+  "deepseek-2026-12-14-deepseek-v41-flash-1214-update": {
+    "text": "DeepSeek이 V4.1 Flash를 V4.1-Flash-1214로 갱신했습니다. 장기 에이전트 작업과 컴퓨터 사용 능력을 강화했으며 API 호출 방식과 가격은 그대로라고 밝혔습니다.",
+    "basis": "article",
+    "sourceUrl": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update"
+  },
+  "openai-dynamic-weird-machine-programming": {
+    "text": "OpenAI는 AI의 발전으로 과거에는 악용하기 어렵다고 본 취약점의 위험이 달라질 수 있다고 설명합니다. 보안팀에 위험 평가와 수정 우선순위를 재검토할 것을 권합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming"
+  },
+  "openai-the-judgement-bubble": {
+    "text": "OpenAI에 실린 에세이에서 필자들은 AI의 조언을 전달하고 적용하는 데 드는 비용을 고려하면 사람이 직접 판단하는 편이 효율적인 영역이 남는다고 설명합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/the-judgement-bubble"
+  },
+  "google-google-flow-agent-preview": {
+    "text": "Google Flow 에이전트가 제작 계획부터 시각 자료와 내레이션, 음악 제작까지 여러 단계를 지원합니다. 데스크톱 웹에서 일부 Google AI Ultra 구독자에게 먼저 제공합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+  },
+  "google-gemini-decision-2": {
+    "text": "Gemini Decision 2는 텍스트, 이미지, 음성, 영상, PDF를 바탕으로 여러 질문의 선택지별 확률을 한 번에 계산합니다. 입력 토큰 100만 개당 0.10달러이며 출력 토큰에는 요금이 없습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+  },
+  "google-gemini-4-accelerating-science": {
+    "text": "Google이 연구자들이 Gemini 4와 Google Antigravity를 활용해 양자 분야의 증명을 검증하고 오픈소스 시뮬레이터의 속도를 높인 사례를 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+  },
+  "google-introducing-lyria-4": {
+    "text": "Google Flow Music에 Lyria 4를 도입했습니다. 참고 음원을 활용하고 악기별 트랙을 편집하거나 멜로디를 유지하며 가사를 번역할 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+  },
+  "google-lyria-4": {
+    "text": "Google DeepMind가 음악가와의 공동 제작을 지원하는 Lyria 4를 공개했습니다. 생성하거나 편집한 모든 곡에 SynthID 오디오 워터마크를 삽입합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+  },
+  "anthropic-disrupting-deceptive-recruitment-russia": {
+    "text": "Anthropic과 OpenAI, Meta가 러시아의 우크라이나 전쟁을 지원할 외국인을 속여 모집하는 활동을 각사 서비스에서 적발하고 차단한 사례를 공개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
+  "anthropic-policy-principles-embedded-evaluators": {
+    "text": "Anthropic은 독립 평가기관이 AI 기업 내부에서 안전성을 지속적으로 검증할 수 있도록 민감한 정보를 보호하면서 내부 안전 담당자와 비슷한 수준의 접근 권한을 부여하자고 제안합니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+  },
+  "google-gemini-titanium-frontier-cyber-defense": {
+    "text": "Google이 사이버 방어 모델 Gemini Titanium을 공개했습니다. 추가 심사와 강화된 보안 요건을 충족한 파트너에게 Fairwind Beacon을 통해 제공합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  "google-gemini-live-duplex-1": {
+    "text": "Google이 실시간 음성·영상 대화 모델 Gemini Live 1과 Gemini Live Duplex 1을 공개했습니다. Duplex 1은 말하는 중에도 상대방의 음성과 화면 변화를 동시에 파악합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+  },
+  "anthropic-model-hardware-standard-arm": {
+    "text": "Anthropic과 HHMI 자넬리아 연구소가 Arm과 함께 AI 에이전트의 장비 제어 표준인 MHS에 네트워크 기능을 추가했습니다. 연구용 프리뷰에서 장비별 안전 한도를 유지하며 센서와 로봇 등을 하나의 인터페이스로 제어할 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/news/model-hardware-standard-arm"
+  },
+  "google-2026-google-year-in-review": {
+    "text": "Google이 2026년 Gemini 모델과 자체 하드웨어, 과학 연구 도구의 발전을 돌아봅니다. 의료 연구와 재난 경보에 적용한 사례도 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+  },
+  "google-introducing-gemini-helium": {
+    "text": "Google이 대량의 작업을 빠르게 처리하는 Gemini Helium을 공개했습니다. 개발자는 Gemini API에서 최소 추론 단계를 선택해 응답 지연을 줄일 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  "openai-global-post-election-report": {
+    "text": "OpenAI가 2026년 각국 선거에서 유권자에게 정보를 제공하고 AI 악용에 대응한 경험과 선거 보안 담당자를 지원한 사례를 정리했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/global-post-election-report"
+  },
+  "openai-how-we-built-intelligent-ui": {
+    "text": "OpenAI가 질문에 맞춰 답변 화면과 상호작용 방식을 구성하는 ChatGPT의 Intelligent UI를 소개합니다. 새 응답 형식을 지원하기 위해 서버 컴파일러와 기기별 렌더러를 개발했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui"
+  },
+  "openai-introducing-gpt-live-1-2": {
+    "text": "GPT‑Live‑1.2는 말하면서 사용자의 목소리와 실시간 영상을 함께 처리합니다. ChatGPT Plus·Pro·Business·Enterprise의 기본 음성 모델이며 Free와 Go에는 Quip이 기본 적용됩니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2"
+  },
+  "openai-market-beyond-your-means": {
+    "text": "OpenAI가 고객 조사와 브랜드 지침, 과거 캠페인을 바탕으로 마케팅 기획부터 제작과 성과 측정까지 지원하는 ChatGPT용 Marketing 플러그인을 공개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/market-beyond-your-means"
+  },
+  "openai-human-oversight-of-ai-research": {
+    "text": "OpenAI가 AI 연구 과정에서 에이전트가 어떤 중요한 결정을 내리는지, 연구자가 그 결정을 어떻게 감독하고 사용 중인 시스템을 얼마나 이해하는지 조사했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research"
+  },
+  "anthropic-expanding-safeguards-ai-research": {
+    "text": "Anthropic은 다음 Opus 모델부터 대규모 언어 모델의 사전학습에 관한 연구에 Claude를 사용하는 것을 차단할 예정입니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  "google-research-activation-fund": {
+    "text": "Google.org와 Google DeepMind가 과학 연구팀 9곳에 연구비와 컴퓨팅 자원, 고급 AI 모델 이용 기회를 제공합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
+  },
+  "google-embeddinggemma-biomed": {
+    "text": "Google이 생의학 분야 데이터 검색과 표현을 위한 EmbeddingGemma for Biomedicine을 소개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+  },
+  "anthropic-conjectures": {
+    "text": "Anthropic이 Claude로 공개 과학 데이터를 분석해 찾은 생물학 가설을 목록으로 공개했습니다. 연구자들이 가설을 검증할 수 있도록 총 1억 달러까지 지원합니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/conjectures"
+  },
+  "google-ai-creativity-artists-lessons-2026": {
+    "text": "Google이 영화 제작자와 음악가, 박물관 큐레이터 등과 협업한 경험을 공유합니다. 창작자의 화풍을 유지하며 손그림을 애니메이션으로 만든 사례 등을 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+  },
+  "google-google-ai-tips-2026": {
+    "text": "Google이 여행 계획부터 앱 제작까지 Gemini와 Google 검색 등을 활용하는 요령과 프롬프트 70가지를 정리했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+  },
+  "openai-gpt-ada-physics": {
+    "text": "물리학자들이 GPT-Ada를 활용한 연구 두 편을 사전 공개했습니다. 한 편은 우주의 가속 팽창을 설명하는 모형을, 다른 한 편은 기본 입자의 시간에 따른 변화를 모의실험하는 방법을 다룹니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/gpt-ada-physics"
+  },
+  "openai-introducing-gpt-6-2-cyber": {
+    "text": "OpenAI가 보안 취약점의 수정과 패치 검증을 지원하는 GPT‑6.2 Cyber를 일부 Daybreak Red 고객에게 제공합니다. Amazon Bedrock을 통해서도 이용할 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber"
+  },
+  "openai-voyager": {
+    "text": "OpenAI가 일부 기업과 연구기관에 새로운 AI 모델을 먼저 제공하고 공동 연구를 진행하는 Voyager 프로그램을 시작했습니다. 첫 제공 모델은 GPT-Ada입니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/voyager"
+  },
+  "openai-next-generation-game-development": {
+    "text": "OpenAI가 GPT-Ada로 편집 가능한 3D 환경을 만들고 게임 두 편을 제작한 과정을 소개합니다. 캐릭터의 움직임과 조명을 조정하며 여러 아이디어를 시험했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/next-generation-game-development"
+  },
+  "anthropic-claude-opus-5-6-and-sonnet-5-6": {
+    "text": "Anthropic이 코딩과 분석, 디자인을 위한 Claude Opus 5.6과 Sonnet 5.6을 출시했습니다. Opus 5.6은 이전 버전과 가격이 같고 Sonnet 5.6의 API 토큰당 가격은 Opus 5.6의 절반입니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  "anthropic-piloting-a-speed-limit": {
+    "text": "Anthropic이 새 AI 모델을 14일간 AI 역량 개선 연구에 사용하지 않는 방식으로 자체 개선 속도를 제한해 본 결과를 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/news/piloting-a-speed-limit"
+  },
+  "anthropic-updating-claudes-constitution": {
+    "text": "Anthropic이 Claude의 학습 기준을 담은 행동 원칙 2판을 공개했습니다. 다른 AI 에이전트와 협업할 때의 지침을 구체화했으며 일상적인 동작에는 큰 변화가 없다고 설명합니다.",
+    "basis": "article",
+    "sourceUrl": "https://www.anthropic.com/news/updating-claudes-constitution"
+  },
+  "openai-firmware-vulnerability-research-with-codex": {
+    "text": "OpenAI가 펌웨어 소스 코드가 없는 상황에서 보안팀이 Codex를 활용해 의심되는 취약점이 실제 기기에 영향을 미치는지 검토하는 사례를 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex"
+  },
+  "openai-chatgpt-financial-services-updates": {
+    "text": "OpenAI가 금융기관용 ChatGPT에 투자 조건에 맞는 기업을 찾는 기능을 추가하고 금융 검색을 개선했습니다. LSEG의 시장 전망치와 Grata Intelligence의 비상장기업 데이터도 추가했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates"
+  },
+  "google-gemini-post-training-qa-melvin-johnson": {
+    "text": "Google DeepMind의 멜빈 존슨 부사장이 Gemini Neon과 Helium의 사후 학습 과정과 에이전트 안전성을 높이는 방법, Google 엔지니어 10만 명과 모델을 테스트하는 방식을 소개합니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+  },
+  "openai-openai-safety-cases-update": {
+    "text": "OpenAI가 새로운 연구 작업을 시작하기 전에 안전 대책의 타당성을 설명하는 문서를 승인받도록 하는 절차와 중앙 관리 시스템 Control Room을 소개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/openai-safety-cases-update"
+  },
+  "openai-opening-an-openai-office-in-canada": {
+    "text": "OpenAI가 캐나다 토론토에 새 사무소를 연다고 발표했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/opening-an-openai-office-in-canada"
+  },
+  "google-security-oversight-ai-agents": {
+    "text": "Google DeepMind가 AI 에이전트가 실행하려는 행동을 사전에 검사하는 보안 기능의 초기 평가 결과를 공개했습니다.",
+    "basis": "article",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"
+  },
+  "openai-animating-worlds": {
+    "text": "OpenAI가 GPT‑Ada로 애니메이션을 제작하는 사례를 공개했습니다. GPT‑Ada가 코드와 전문 3D 도구로 캐릭터와 배경, 카메라 움직임을 만들면 제작자가 각 요소를 따로 수정할 수 있습니다.",
+    "basis": "article",
+    "sourceUrl": "https://openai.com/index/animating-worlds"
   }
 }
