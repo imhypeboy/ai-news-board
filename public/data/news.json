@@ -1,5 +1,15 @@
 [
  {
+  "id": "deepseek-2026-12-25-search-api-now-supports-image-search",
+  "company": "deepseek",
+  "title": "Search API now supports image search",
+  "url": "https://api-docs.deepseek.com/updates#search-api-now-supports-image-search",
+  "date": "2026-12-25",
+  "kind": "feature",
+  "source": "deepseek-updates",
+  "summary": null
+ },
+ {
   "id": "openai-surprising-agent-behavior-in-eim1",
   "company": "openai",
   "title": "A Sonnet for Another Machine",
@@ -2027,46 +2037,6 @@
   "date": "2026-10-27",
   "kind": "feature",
   "source": "xai-release-notes",
-  "summary": null
- },
- {
-  "id": "openai-chatgpt-expanding-world-of-work",
-  "company": "openai",
-  "title": "ChatGPT’s expanding world of work",
-  "url": "https://openai.com/index/chatgpt-expanding-world-of-work",
-  "date": "2026-10-26",
-  "kind": "research",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-gpt-6-1-sol-coderabbit-code-security",
-  "company": "openai",
-  "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-  "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-  "date": "2026-10-26",
-  "kind": "policy",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "openai-building-scientific-understanding-with-academic-communities",
-  "company": "openai",
-  "title": "Working with academic communities to build scientific understanding",
-  "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-  "date": "2026-10-26",
-  "kind": "research",
-  "source": "openai-news",
-  "summary": null
- },
- {
-  "id": "anthropic-s1-sec",
-  "company": "anthropic",
-  "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
-  "url": "https://www.anthropic.com/news/s1-sec",
-  "date": "2026-10-26",
-  "kind": "company",
-  "source": "anthropic-news",
   "summary": null
  }
 ]
