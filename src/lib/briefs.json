@@ -1430,7 +1430,7 @@
     "sourceUrl": "https://openai.com/index/is-insurance-the-answer"
   },
   "openai-meet-skydive": {
-    "text": "OpenAI가 말이나 글로 지시하면 컴퓨터 화면을 보고 클릭·입력하는 새 인터페이스 Skydive를 공개했습니다. ChatGPT macOS 데스크톱 앱에서 제공하며 기존 컴퓨터 사용 기능보다 10배 이상 빠르다고 밝혔습니다.",
+    "text": "OpenAI가 말이나 글로 지시하면 컴퓨터 화면을 보고 클릭·입력하는 Skydive를 공개했습니다. macOS에 이어 12월 18일부터 Windows용 ChatGPT 데스크톱 앱에도 제공한다고 밝혔습니다.",
     "basis": "article",
     "sourceUrl": "https://openai.com/index/meet-skydive"
   },

@@ -447,7 +447,7 @@ export const changes:Record<string,ChangeDetail> = {
   'openai-meet-skydive': {
     product:'ChatGPT',productId:'chatgpt',label:'Skydive 공개',
     changed:'말이나 글로 지시하면 컴퓨터에서 작업을 실행합니다.',
-    audience:'Pro 및 Business Premium 사용자',where:'macOS용 ChatGPT 데스크톱 앱',condition:'Business Premium은 전 세계에, Pro는 유럽경제지역·영국·스위스를 제외한 지역에 순차 제공합니다.',
+    audience:'Pro 및 Business Premium 사용자',where:'macOS·Windows용 ChatGPT 데스크톱 앱',condition:'12월 18일 원문에서 Windows 지원 추가를 확인했습니다. 출시 당시 Business Premium은 전 세계, Pro는 유럽경제지역·영국·스위스를 제외한 지역에 순차 제공했습니다.',
     status:'limited',sourceUrl:'https://openai.com/index/meet-skydive',reviewedAt:'2026-12-26'
   },
   'google-new-gemini-agent': {
@@ -495,7 +495,7 @@ export const changes:Record<string,ChangeDetail> = {
   'google-introducing-gemini-helium': {
     product:'Gemini 모델',productId:'gemini-models',label:'Gemini Helium 공개',
     changed:'다단계 작업을 빠르게 처리하며 API에서 최소 추론 단계를 선택할 수 있습니다.',
-    audience:'개발자와 기업 사용자',where:'Gemini API, Google AI Studio, Google Antigravity 및 일부 Workspace 기능',condition:'Workspace에서는 지원 대상 기업 구독에 한해 순차 제공합니다.',
+    audience:'개발자·기업·Gemini 앱 이용자',where:'Gemini API·Google AI Studio·Google Antigravity·Gemini 앱·일부 Workspace 기능',condition:'Gemini 앱 모든 이용자에게 순차 제공하며 Search AI Mode는 Google AI Pro·Ultra 가입자 대상입니다. Workspace는 대상 구독에 한해 순차 제공됩니다.',
     status:'available',sourceUrl:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/',reviewedAt:'2026-12-26'
   },
   'openai-introducing-gpt-live-1-2': {
@@ -513,7 +513,7 @@ export const changes:Record<string,ChangeDetail> = {
   'anthropic-conjectures': {
     product:'Anthropic Conjectures',productId:'anthropic-conjectures',label:'과학 가설 목록 공개',
     changed:'Claude와 연구진이 찾은 가설을 공개하고 검증 연구비 신청을 받습니다.',
-    audience:'관련 분야의 전문성을 갖춘 연구자',where:'Anthropic Conjectures 공개 목록',condition:'각 가설에 연결된 양식으로 신청하며 가설당 한 건을 지원합니다.',
+    audience:'관련 분야의 전문성을 갖춘 연구자',where:'Anthropic Conjectures 공개 목록',condition:'학술 또는 비영리 기관 소속이며 기관 승인이 필요합니다. 가설별 양식으로 신청하고 공식 신청 요건을 충족해야 합니다.',
     status:'available',sourceUrl:'https://www.anthropic.com/conjectures',reviewedAt:'2026-12-26'
   },
   'openai-introducing-gpt-6-2-cyber': {
